@@ -1,0 +1,46 @@
+{
+"text": "81. As per provisions of the Constitution of India, which one of the following is correct?\n\n(a) Only Parliament has the power to legislate over a subject under the Concurrent List\n\n(b) Both Parliament and State Legislatures have the power to legislate over a subject under the Concurrent List\n\n(c) A legislation made under the Concurrent List by Parliament should be ratified by half of the State Legislatures so as to become a law of the country\n\n(d) Only State Legislatures are empowered to make laws under Concurrent List\n\n82. Which of the following statement(s) regarding passing a law under the State List is/are correct?\n\n1. Even in the sphere (State List) exclusively reserved for the States, Parliament can legislate under certain circumstances\n\n2. Parliament cannot legislate a subject under the State List under any circumstances\n\n3. A resolution supported by two-thirds of the members present and voting is required to be passed by Rajya Sabha to pass a law under the State List\n\nSelect the correct answer using the code given below:\n\n(a) 1, 2 and 3\n\n(b) 2 and 3 only\n\n(c) 1 and 3 only\n\n(d) 1 only\n\n83. Which of the following statement(s) regarding promulgation of ordinance is/are correct?\n\n1. President can promulgate ordinances which are of temporary duration\n\n2. An ordinance promulgated by the President has to be ratified by Parliament within six weeks of its re-assembly\n\nSelect the correct answer using the code given below:\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n84. Match List I with List II and select the correct answer using the code given below the Lists:\n\n<table>\n  <tr>\n    <th>List I<br>(Name of Shifting Cultivation)</th>\n    <th>List II<br>(Country)</th>\n  </tr>\n  <tr>\n    <td>A. Milpa</td>\n    <td>1. Zaire</td>\n  </tr>\n  <tr>\n    <td>B. Ladang</td>\n    <td>2. Brazil</td>\n  </tr>\n  <tr>\n    <td>C. Rocca</td>\n    <td>3. Malaysia</td>\n  </tr>\n  <tr>\n    <td>D. Masole</td>\n    <td>4. Mexico</td>\n  </tr>\n</table>\n\nCode:\n\n<table>\n  <tr>\n    <th></th>\n    <th>A</th>\n    <th>B</th>\n    <th>C</th>\n    <th>D</th>\n  </tr>\n  <tr>\n    <td>(a)</td>\n    <td>4</td>\n    <td>3</td>\n    <td>2</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>(b)</td>\n    <td>4</td>\n    <td>2</td>\n    <td>3</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>(c)</td>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n  </tr>\n  <tr>\n    <td>(d)</td>\n    <td>1</td>\n    <td>3</td>\n    <td>2</td>\n    <td>4</td>\n  </tr>\n</table>",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 793,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+199,
+"?\n\n",
+0.612
+],
+[
+1153,
+":\n\n",
+0.819
+],
+[
+1717,
+"<table",
+0.543
+],
+[
+1746,
+"<br",
+0.895
+],
+[
+2085,
+":\n\n",
+0.783
+],
+[
+2088,
+"<table",
+0.855
+],
+[
+2110,
+"></",
+0.864
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n81. As per provisions of the Constitution of India, which one of the following is correct?\n\n(a) Only Parliament has the power to legislate over a subject under the Concurrent List\n\n(b) Both Parliament and State Legislatures have the power to legislate over a subject under the Concurrent List\n\n(c) A legislation made under the Concurrent List by Parliament should be ratified by half of the State Legislatures so as to become a law of the country\n\n(d) Only State Legislatures are empowered to make laws under Concurrent List\n\n82. Which of the following statement(s) regarding passing a law under the State List is/are correct?\n\n1. Even in the sphere (State List) exclusively reserved for the States, Parliament can legislate under certain circumstances\n\n2. Parliament cannot legislate a subject under the State List under any circumstances\n\n3. A resolution supported by two-thirds of the members present and voting is required to be passed by Rajya Sabha to pass a law under the State List\n\nSelect the correct answer using the code given below:\n\n(a) 1, 2 and 3\n\n(b) 2 and 3 only\n\n(c) 1 and 3 only\n\n(d) 1 only\n\n83. Which of the following statement(s) regarding promulgation of ordinance is/are correct?\n\n1. President can promulgate ordinances which are of temporary duration\n\n2. An ordinance promulgated by the President has to be ratified by Parliament within six weeks of its re-assembly\n\nSelect the correct answer using the code given below:\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n84. Match List I with List II and select the correct answer using the code given below the Lists:\n\n<table>\n  <tr>\n    <th>List I<br>(Name of Shifting Cultivation)</th>\n    <th>List II<br>(Country)</th>\n  </tr>\n  <tr>\n    <td>A. Milpa</td>\n    <td>1. Zaire</td>\n  </tr>\n  <tr>\n    <td>B. Ladang</td>\n    <td>2. Brazil</td>\n  </tr>\n  <tr>\n    <td>C. Rocca</td>\n    <td>3. Malaysia</td>\n  </tr>\n  <tr>\n    <td>D. Masole</td>\n    <td>4. Mexico</td>\n  </tr>\n</table>\n\nCode:\n\n<table>\n  <tr>\n    <th></th>\n    <th>A</th>\n    <th>B</th>\n    <th>C</th>\n    <th>D</th>\n  </tr>\n  <tr>\n    <td>(a)</td>\n    <td>4</td>\n    <td>3</td>\n    <td>2</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>(b)</td>\n    <td>4</td>\n    <td>2</td>\n    <td>3</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>(c)</td>\n    <td>1</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n  </tr>\n  <tr>\n    <td>(d)</td>\n    <td>1</td>\n    <td>3</td>\n    <td>2</td>\n    <td>4</td>\n  </tr>\n</table>"
+}

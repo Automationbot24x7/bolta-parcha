@@ -1,0 +1,26 @@
+{
+"text": "Q1. Distinguish between the Human Development Index (HDI) and the Inequality-adjusted Human Development Index (IHDI) with special reference to India. Why is the IHDI considered a better indicator of inclusive growth?\n\n(Answer in 150 words)\n\nQ2. What are the challenges before the Indian economy when the world is moving away from free trade and multilateralism to protectionism and bilateralism? How can these challenges be met?\n\n(Answer in 150 words)\n\nQ3. Explain the factors influencing the decision of the farmers on the selection of high value crops in India.\n\n(Answer in 150 words)\n\nQ4. Elaborate the scope and significance of supply chain management of agricultural commodities in India.\n\n(Answer in 150 words)\n\nQ5. The fusion energy programme in India has steadily evolved over the past few decades. Mention India’s contributions to the international fusion energy project – International Thermonuclear Experimental Reactor (ITER). What will be the implications of the success of this project for the future of global energy?\n\n(Answer in 150 words)",
+"stop": "stop",
+"tokens_in": 1694,
+"tokens_out": 259,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+325,
+"?\n\n",
+0.401
+],
+[
+328,
+"(",
+0.434
+],
+[
+930,
+"’s",
+0.743
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nQ1. Distinguish between the Human Development Index (HDI) and the Inequality-adjusted Human Development Index (IHDI) with special reference to India. Why is the IHDI considered a better indicator of inclusive growth?\n\n(Answer in 150 words)\n\nQ2. What are the challenges before the Indian economy when the world is moving away from free trade and multilateralism to protectionism and bilateralism? How can these challenges be met?\n\n(Answer in 150 words)\n\nQ3. Explain the factors influencing the decision of the farmers on the selection of high value crops in India.\n\n(Answer in 150 words)\n\nQ4. Elaborate the scope and significance of supply chain management of agricultural commodities in India.\n\n(Answer in 150 words)\n\nQ5. The fusion energy programme in India has steadily evolved over the past few decades. Mention India’s contributions to the international fusion energy project – International Thermonuclear Experimental Reactor (ITER). What will be the implications of the success of this project for the future of global energy?\n\n(Answer in 150 words)"
+}

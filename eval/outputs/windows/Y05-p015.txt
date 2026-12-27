@@ -1,0 +1,41 @@
+38. If tana + tanß= 1 \u2014 tana.tanß, where
+tana.tanß* 1, then which of the
+following is one of the values of
+(a)
+(c)
+39. If (1 + + tan90) = 2,
+is the value of tan(100) ?
+then what
+(d) Infinite
+40. What is the value of
+sin00 + sin100 + sin200 + sin300 +
+sin3600 ?
+41. Consider all the subsets of the set
+A = {1, 2, 3, 4}. How many of them are
+supersets of the set {4} ?
+42. Consider the following statements in
+respect of two non-empty sets A and B :
+1. xe(AUB) xeA or xeB
+2. xeA and XEB
+Which of the above statements is/are
+correct ?
+(a) 1 only
+(b) 2 only
+(c) Both 1 and 2
+(d) Neither 1 nor 2
+43. Consider the following statements in
+respect of two non-empty sets A and B :
+1. AUB=AnB iffA=B
+2. AAB= piff A
+Which of the above statements is/are
+correct ?
+(a)
+(b)
+(c)
+(d)
+15
+1 only
+2 only
+Both 1 and 2
+Neither 1 nor 2
+A - SDFR-S-HTM

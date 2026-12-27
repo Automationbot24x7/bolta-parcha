@@ -1,0 +1,36 @@
+{
+"text": "SECTION\u2014A\n\n1. (a) Write down the symmetry elements required for different crystallographic systems. Corresponding to each system, give suitable examples of minerals. 8\n\n(b) For mafic igneous rocks, draw labelled sketches for corona structure and porphyritic texture. Comment briefly on their petrogenetic significance. 8\n\n(c) What do you mean by birefringence and twinning in minerals? Give some common examples of twinning found in quartz. 8\n\n(d) Write briefly on retrograde metamorphism. 8\n\n(e) What are turbidites? Give the sequence of bed-forms produced by turbidity currents. 8\n\n2. (a) Give a systematic account of the pyroxene group of minerals highlighting their types, crystal structure, mineralogy, composition, physical and optical characters. 15\n\n(b) Draw a neat labelled sketch of the Diopside-Anorthite phase diagram (1 atm; dry). Trace the course of crystallization in this system for an initial liquid (P) having a composition Di$_{80}$An$_{20}$. For this system, deduce the degree of freedom (F) at the eutectic point. Comment on the petrogenetic significance of this system. 15\n\n(c) Define a sedimentary facies model. Illustrate with neat sketches the sedimentary facies likely to develop in a meandering fluvial depositional environment. 10\n\n3. (a) Give a detailed petrogenetic account of anorthosites. Give any two well-known examples of anorthosite occurrences of India. 15\n\n(b) Write short notes on the following :\n    (i) Poikilitic texture\n    (ii) Intergranular texture\n    (iii) Pleochroism 15\n\n(c) Which factors control the composition and texture of sandstones? Give the classification of sandstone. 10\n\n4. (a) (i) Write down the diagnostic physical properties of the following minerals :\n        Sphalerite, Dolomite, Stibnite 9\n    (ii) Give the characteristic optical properties for the following minerals :\n        Garnet, Hornblende 6",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 496,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+274,
+".",
+0.856
+],
+[
+909,
+"op",
+0.867
+],
+[
+1054,
+"$_",
+0.396
+],
+[
+1543,
+" :\n",
+0.613
+],
+[
+1823,
+" :\n",
+0.49
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION\u2014A\n\n1. (a) Write down the symmetry elements required for different crystallographic systems. Corresponding to each system, give suitable examples of minerals. 8\n\n(b) For mafic igneous rocks, draw labelled sketches for corona structure and porphyritic texture. Comment briefly on their petrogenetic significance. 8\n\n(c) What do you mean by birefringence and twinning in minerals? Give some common examples of twinning found in quartz. 8\n\n(d) Write briefly on retrograde metamorphism. 8\n\n(e) What are turbidites? Give the sequence of bed-forms produced by turbidity currents. 8\n\n2. (a) Give a systematic account of the pyroxene group of minerals highlighting their types, crystal structure, mineralogy, composition, physical and optical characters. 15\n\n(b) Draw a neat labelled sketch of the Diopside-Anorthite phase diagram (1 atm; dry). Trace the course of crystallization in this system for an initial liquid (P) having a composition Di$_{80}$An$_{20}$. For this system, deduce the degree of freedom (F) at the eutectic point. Comment on the petrogenetic significance of this system. 15\n\n(c) Define a sedimentary facies model. Illustrate with neat sketches the sedimentary facies likely to develop in a meandering fluvial depositional environment. 10\n\n3. (a) Give a detailed petrogenetic account of anorthosites. Give any two well-known examples of anorthosite occurrences of India. 15\n\n(b) Write short notes on the following :\n    (i) Poikilitic texture\n    (ii) Intergranular texture\n    (iii) Pleochroism 15\n\n(c) Which factors control the composition and texture of sandstones? Give the classification of sandstone. 10\n\n4. (a) (i) Write down the diagnostic physical properties of the following minerals :\n        Sphalerite, Dolomite, Stibnite 9\n    (ii) Give the characteristic optical properties for the following minerals :\n        Garnet, Hornblende 6"
+}

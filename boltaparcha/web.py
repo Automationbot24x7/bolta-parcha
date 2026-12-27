@@ -10,12 +10,24 @@ import argparse, json, os, re, shutil, tempfile, threading, time, traceback, uui
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
-from .__main__ import PICTURES, make_exam, nothing_found, pictures
+from .__main__ import PICTURES, make_exam, nothing_found, pictures, fingerprint
 from .player import FOOTER, build, count, fill_page
 from .readings import Readings, Server
 
 STAGES = {"read": "Reading the columns", "hindi": "Comparing with the Hindi pages", "close": "Looking closer where something is not sure"}
 MOST = 200 * 2 ** 20
+SAMPLE = os.path.join(os.path.dirname(os.path.dirname(__file__)), "sample")
+DEMOS = {"model-paper-scan.pdf": "model-paper-exam", "written-scan.pdf": "written-exam"}
+
+
+def demo_book(files):
+    if len(files) == 1:
+        identity = fingerprint(files[0])
+        for paper, base in DEMOS.items():
+            record = os.path.join(SAMPLE, base + ".readings.jsonl")
+            if os.path.exists(record) and identity == fingerprint(os.path.join(SAMPLE, paper)):
+                return record
+    raise ValueError("Replay mode recognises only the original model scans. For another paper, start the converter with --server.")
 
 
 class Desk:
@@ -56,8 +68,19 @@ class Desk:
             t = time.time()
             try:
                 j["says"] = "Looking at the pages."
-                images = [i for f in sorted(os.listdir(j["files"])) for i in pictures(os.path.join(j["files"], f))]
+                files = [os.path.join(j["files"], f) for f in sorted(os.listdir(j["files"]))]
+                demo = demo_book(files) if self.engine is None else None
+                if not files:
+                    raise ValueError("Choose a PDF or at least one page image.")
+                if demo:
+                    j["says"]="Replaying saved Patram readings. No model is running."
+                try:
+                    images = [i for f in files for i in pictures(f)]
+                except Exception as exc:
+                    raise ValueError("Could not open the scan. Choose a readable PDF or pictures of the pages.") from exc
                 name = self._name(j["title"])
+                if demo:
+                    shutil.copyfile(demo,os.path.join(self.folder,name+".readings.jsonl"))
                 readings = Readings(os.path.join(self.folder, name + ".readings.jsonl"), self.engine)
                 readings.report = lambda kind, done, all_: self._told(j, kind, done, all_)
                 exam, facts = make_exam(images, readings, title=j["title"], minutes=j["minutes"], minus=j["minus"])
@@ -125,7 +148,21 @@ class Page(BaseHTTPRequestHandler):
         path, q = self._asked()
         m = re.fullmatch(r"/papers/([a-z0-9-]+)\.html", path)
         if path == "/":
-            self._send(fill_page("convert.html", footer=FOOTER), "text/html; charset=utf-8")
+            if self.desk.engine is None:
+                notice = '<p><b>Offline replay.</b> Select a sample below or upload the same scan. The converter uses saved Patram readings.</p>'
+                for (paper, name), label, title in zip(DEMOS.items(), ("multiple-choice", "written"),
+                        ("General Ability and Mathematics", "Water and the environment")):
+                    if os.path.isfile(os.path.join(SAMPLE, name + ".readings.jsonl")):
+                        notice += (f'<p><button type="button" data-paper="{paper}" data-title="{title}">'
+                                   f'Use the {label} paper</button> '
+                                   f'<a href="/sample/{paper}" download>Download {label} scan</a></p>')
+                notice += '<p role="status" id="selection"></p>'
+            else:
+                notice = '<p>Use only public, synthetic or permitted papers. The configured model server receives page images.</p>'
+            self._send(fill_page("convert.html", footer=FOOTER, notice=notice), "text/html; charset=utf-8")
+        elif path in {"/sample/" + name for name in DEMOS}:
+            with open(os.path.join(SAMPLE,os.path.basename(path)), "rb") as f:
+                self._send(f.read(),"application/pdf")
         elif path == "/papers":
             self._send(self.desk.papers())
         elif path == "/job" and q.get("job") in self.desk.jobs:
@@ -163,12 +200,14 @@ class Page(BaseHTTPRequestHandler):
 
 def main():
     ap = argparse.ArgumentParser(prog="boltaparcha.web", description=__doc__.split("\n")[0])
-    ap.add_argument("--server", required=True, help="address of the model, for example http://localhost:8000/v1")
+    source=ap.add_mutually_exclusive_group(required=True)
+    source.add_argument("--server", help="address of the model, for example http://localhost:8000/v1")
+    source.add_argument("--demo", action="store_true", help="replay only the bundled scans with no GPU")
     ap.add_argument("--model", default="patram"); ap.add_argument("--key", default=os.environ.get("MODEL_KEY", "none")); ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--host", default="127.0.0.1", help="0.0.0.0 to let other computers in"); ap.add_argument("--port", type=int, default=8080)
     ap.add_argument("--folder", default="papers", help="where the finished exams are kept")
     a = ap.parse_args()
-    Page.desk = Desk(a.folder, Server(a.server, a.model, a.key, a.threads))
+    Page.desk = Desk(a.folder, None if a.demo else Server(a.server, a.model, a.key, a.threads))
     print(f"Open http://localhost:{a.port} in a browser. Finished exams are kept in {os.path.abspath(a.folder)}. Stop with Ctrl+C.", flush=True)
     ThreadingHTTPServer((a.host, a.port), Page).serve_forever()
 

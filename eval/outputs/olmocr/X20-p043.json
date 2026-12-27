@@ -1,0 +1,26 @@
+{
+"text": "115. 'SAGAR SAMRIDDHI' is an initiative of which Union Ministry?\n\n(a) Ministry of Defence\n(b) Ministry of Jal Shakti\n(c) Ministry of Ports, Shipping and Waterways\n(d) Ministry of External Affairs\n\n116. An outreach programme named \"Julley Ladakh\" was organized by which organization?\n\n(a) Indian Navy\n(b) ISRO\n(c) Indian Oil Limited\n(d) Google\n\n117. What is the name of the mascot of National Water Mission?\n\n(a) Jal Girl\n(b) Piku\n(c) Tintu\n(d) Mojo\n\n118. High Courts of Allahabad and Delhi affirmed that the right to change one's name is a Fundamental Right under which one of the following Articles of the Constitution of India?\n\n(a) Article 13\n(b) Article 18\n(c) Article 21\n(d) Article 23\n\n119. Which is the regulatory authority for civil aviation security in India?\n\n(a) BCAS\n(b) NITI Aayog\n(c) DRDO\n(d) ISRO\n\n120. Which one of the following Union Ministries launched the 'LEAN Scheme'?\n\n(a) Ministry of Civil Aviation\n(b) Ministry of MSME\n(c) Ministry of Defence\n(d) Ministry of Commerce and Industry",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 312,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+173,
+"?\n\n",
+0.533
+],
+[
+339,
+" \"",
+0.767
+],
+[
+341,
+"Jul",
+0.791
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n115. 'SAGAR SAMRIDDHI' is an initiative of which Union Ministry?\n\n(a) Ministry of Defence\n(b) Ministry of Jal Shakti\n(c) Ministry of Ports, Shipping and Waterways\n(d) Ministry of External Affairs\n\n116. An outreach programme named \"Julley Ladakh\" was organized by which organization?\n\n(a) Indian Navy\n(b) ISRO\n(c) Indian Oil Limited\n(d) Google\n\n117. What is the name of the mascot of National Water Mission?\n\n(a) Jal Girl\n(b) Piku\n(c) Tintu\n(d) Mojo\n\n118. High Courts of Allahabad and Delhi affirmed that the right to change one's name is a Fundamental Right under which one of the following Articles of the Constitution of India?\n\n(a) Article 13\n(b) Article 18\n(c) Article 21\n(d) Article 23\n\n119. Which is the regulatory authority for civil aviation security in India?\n\n(a) BCAS\n(b) NITI Aayog\n(c) DRDO\n(d) ISRO\n\n120. Which one of the following Union Ministries launched the 'LEAN Scheme'?\n\n(a) Ministry of Civil Aviation\n(b) Ministry of MSME\n(c) Ministry of Defence\n(d) Ministry of Commerce and Industry"
+}

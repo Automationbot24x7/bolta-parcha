@@ -1,0 +1,46 @@
+{
+"text": "SECTION A\n\nQ1. Write short notes with a sociological perspective on the following, in about 150 words each:\n\n(a) Salient features of A.R. Desai’s Marxist Sociology\n\n(b) Significance of Village Studies in Indian Sociology\n\n(c) ‘Isolationism’ as a dominant feature of colonial tribal policy\n\n(d) Anti-Brahmanical movements during the colonial period\n\n(e) Patriarchy as a form of dominance\n\nQ2. (a) How has B.R. Ambedkar identified the features of caste system? How is it different from the mainstream treatment of caste features?\n\n(b) Discuss Andre Beteille’s account of the relationship between caste, class and power as a change from symmetrical to asymmetrical one.\n\n(c) Analyse the major components of Land Reform Acts. Show their effectiveness in curbing rural inequality.",
+"stop": "stop",
+"tokens_in": 1602,
+"tokens_out": 206,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+21,
+" en",
+0.768
+],
+[
+124,
+" Write",
+0.897
+],
+[
+216,
+":\n\n",
+0.325
+],
+[
+253,
+"’s",
+0.719
+],
+[
+335,
+" ‘",
+0.773
+],
+[
+500,
+".",
+0.815
+],
+[
+656,
+" B",
+0.878
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION A\n\nQ1. Write short notes with a sociological perspective on the following, in about 150 words each:\n\n(a) Salient features of A.R. Desai’s Marxist Sociology\n\n(b) Significance of Village Studies in Indian Sociology\n\n(c) ‘Isolationism’ as a dominant feature of colonial tribal policy\n\n(d) Anti-Brahmanical movements during the colonial period\n\n(e) Patriarchy as a form of dominance\n\nQ2. (a) How has B.R. Ambedkar identified the features of caste system? How is it different from the mainstream treatment of caste features?\n\n(b) Discuss Andre Beteille’s account of the relationship between caste, class and power as a change from symmetrical to asymmetrical one.\n\n(c) Analyse the major components of Land Reform Acts. Show their effectiveness in curbing rural inequality."
+}

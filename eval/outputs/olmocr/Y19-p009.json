@@ -1,0 +1,31 @@
+{
+"text": "34. The Indian Standard (IS) code used for design of prestressed concrete is\n\n(a) IS 4326 : 2013\n(b) IS 3920 : 2012\n(c) IS 6512 : 2013\n(d) IS 1343 : 2012\n\n35. Which one of the following statements is NOT correct related to the earthquake resistant design?\n\n(a) Overall depth of a beam should not be greater than one-fourth of the clear span\n(b) The percentage tensile reinforcement should not exceed 2.5\n(c) The reinforcement resisting positive moments at a joint face must be less than half the negative moment reinforcement\n(d) The width to depth ratio should be more than 0.30 to avoid lateral instability\n\n36. Consider the following statements related to isolation concepts in earthquake resistant design:\n\n1. Development of shock-isolation concepts are generally applied to earthquake resistant structures.\n2. The shock-isolation concept is a radical departure from current seismic design practice.\n3. The successful implementation of shock-isolation concept will ensure the simplification in the design of tall reinforced concrete structures\n\nWhich of the above statements are correct?\n\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3\n\n37. Dozer primarily is\n\n(a) a pushing unit\n(b) a lifting unit\n(c) a digging unit\n(d) a pulling unit\n\n38. The process of breaking a major project into its major and sub systems and discrete activities which can be identified easily is called\n\n(a) Line of balance technique\n(b) Work break system\n(c) Milestone chart technique\n(d) PERT technique\n\n39. Which one of the following statements is NOT correct in respect of stages of construction?\n\n(a) Conceptual stage is before study and evaluation\n(b) Construction stage is after tendering stage\n(c) Design stage is after tendering stage\n(d) Study and evaluation stage is before design stage",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 470,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+265,
+"3",
+0.515
+],
+[
+364,
+"?\n\n",
+0.727
+],
+[
+511,
+".",
+0.537
+],
+[
+1200,
+"?\n\n",
+0.558
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n34. The Indian Standard (IS) code used for design of prestressed concrete is\n\n(a) IS 4326 : 2013\n(b) IS 3920 : 2012\n(c) IS 6512 : 2013\n(d) IS 1343 : 2012\n\n35. Which one of the following statements is NOT correct related to the earthquake resistant design?\n\n(a) Overall depth of a beam should not be greater than one-fourth of the clear span\n(b) The percentage tensile reinforcement should not exceed 2.5\n(c) The reinforcement resisting positive moments at a joint face must be less than half the negative moment reinforcement\n(d) The width to depth ratio should be more than 0.30 to avoid lateral instability\n\n36. Consider the following statements related to isolation concepts in earthquake resistant design:\n\n1. Development of shock-isolation concepts are generally applied to earthquake resistant structures.\n2. The shock-isolation concept is a radical departure from current seismic design practice.\n3. The successful implementation of shock-isolation concept will ensure the simplification in the design of tall reinforced concrete structures\n\nWhich of the above statements are correct?\n\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3\n\n37. Dozer primarily is\n\n(a) a pushing unit\n(b) a lifting unit\n(c) a digging unit\n(d) a pulling unit\n\n38. The process of breaking a major project into its major and sub systems and discrete activities which can be identified easily is called\n\n(a) Line of balance technique\n(b) Work break system\n(c) Milestone chart technique\n(d) PERT technique\n\n39. Which one of the following statements is NOT correct in respect of stages of construction?\n\n(a) Conceptual stage is before study and evaluation\n(b) Construction stage is after tendering stage\n(c) Design stage is after tendering stage\n(d) Study and evaluation stage is before design stage"
+}

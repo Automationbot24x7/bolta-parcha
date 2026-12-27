@@ -1,0 +1,61 @@
+{
+ "page": "Y17-p002",
+ "questions": [
+  {
+   "n": 1,
+   "before": "",
+   "text": "Which of the following are the elements of TQM ?\n1. Teamwork and Employee empowerment\n2. Feedback mechanisms\n3. Strong division of labour\n4. Result oriented management\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "3 and 4 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "before": "",
+   "text": "The quality characteristics can be categorized in which of the following groupings ?\n1. Sensory characteristics\n2. Structural characteristics\n3. Statistical characteristics\n4. Time oriented characteristics\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2, 3 and 4",
+    "b": "1 and 4 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 4 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "before": "",
+   "text": "What are the major categories for quality costs ?\n1. Prevention costs\n2. Appraisal costs\n3. Production costs\n4. Internal failure costs\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3 only",
+    "b": "1, 2 and 4 only",
+    "c": "3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 4,
+   "before": "",
+   "text": "Consider the following statements regarding evaluating sampling plans :\n1. If rectifying inspection is conducted for lots rejected by the sampling plan is the average total inspection.\n2. The average number of items inspected for a series of lots in order to make a decision is the average sample number.\n3. The average quality level of a series of batches that leave the inspection station after coming in for inspection at a certain quality level is the average outgoing quality limit.\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

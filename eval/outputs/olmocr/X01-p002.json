@@ -1,0 +1,31 @@
+{
+"text": "SECTION 'A'\n\n1. Answer the following in about 150 words each : 8×5=40\n1. (a) Differentiate between IAA and IBA. Give their role in Agriculture. 8\n1. (b) Describe testing, release and notification of crop varieties. 8\n1. (c) Describe meristem culture and production of virus-free plants. 8\n1. (d) Describe the role of micro and macromutations in crop improvement. 8\n1. (e) Give the importance of 'economic threshold' and 'economic injury level' in integrated pest management. 8\n\n2. Distinguish between the following : 10×4=40\n2. (a) Gametogenesis and sporogenesis. 10\n2. (b) Photoperiodism and vernalization. 10\n2. (c) Isolation and Roguing in seed plots. 10\n2. (d) Interspecific and intergeneric hybrids. 10\n\n3. Answer the following : 10×4=40\n3. (a) Enlist various types of male sterility. Describe briefly about cytoplasmic male sterility. 10\n3. (b) Discuss engineering plants for tolerance to insect damage. 10\n3. (c) Discuss food grain procurement and distribution constraints in India. 10\n3. (d) What are vascular wilts? Give main pathogens associated with this disease. 10",
+"stop": "stop",
+"tokens_in": 1602,
+"tokens_out": 354,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+170,
+" :",
+0.485
+],
+[
+173,
+"8",
+0.609
+],
+[
+174,
+"×",
+0.713
+],
+[
+180,
+"1",
+0.839
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION 'A'\n\n1. Answer the following in about 150 words each : 8×5=40\n1. (a) Differentiate between IAA and IBA. Give their role in Agriculture. 8\n1. (b) Describe testing, release and notification of crop varieties. 8\n1. (c) Describe meristem culture and production of virus-free plants. 8\n1. (d) Describe the role of micro and macromutations in crop improvement. 8\n1. (e) Give the importance of 'economic threshold' and 'economic injury level' in integrated pest management. 8\n\n2. Distinguish between the following : 10×4=40\n2. (a) Gametogenesis and sporogenesis. 10\n2. (b) Photoperiodism and vernalization. 10\n2. (c) Isolation and Roguing in seed plots. 10\n2. (d) Interspecific and intergeneric hybrids. 10\n\n3. Answer the following : 10×4=40\n3. (a) Enlist various types of male sterility. Describe briefly about cytoplasmic male sterility. 10\n3. (b) Discuss engineering plants for tolerance to insect damage. 10\n3. (c) Discuss food grain procurement and distribution constraints in India. 10\n3. (d) What are vascular wilts? Give main pathogens associated with this disease. 10"
+}

@@ -1,0 +1,46 @@
+{
+"text": "ORDERING OF SENTENCES\n\nDirections:\nIn this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.\n\n1. S1: Egypt lies in the north-east corner of Africa.\nS6: The whole country depends on the water of the Nile.\nP: Most of it is desert or semi-desert.\nQ: It has very little rainfall.\nR: It is four times as big as Great Britain in size.\nS: Only a twenty-fifth of the total area is cultivable.\nThe correct sequence should be\n(a) P Q R S\n(b) S R P Q\n(c) R P S Q\n(d) Q P R S\n\n2. S1: In mechanical efforts, you improve by perpetual practice.\nS6: There is neither excuse nor temptation for the latter.\nP: He cannot go on shooting wide or falling short, and still fancy that he is making progress.\nQ: This is so because the object to be attained is a matter of actual experiment in which you either succeed or fail.\nR: He must either correct his aim, or persevere in his error with his eyes open.\nS: If a man aims at a mark with bow and arrow, he must either hit it or aim it.\nThe correct sequence should be\n(a) P S Q R\n(b) R P S Q\n(c) S Q R P\n(d) Q S P R\n\n3. S1: Isaac's mother married again.\nS6: He had a set of little tools and saw of various sizes made by himself.\nP: But he was known to be very clever at making things.\nQ: She sent him to school.\nR: Isaac was left to the care of his good old grandmother.\nS: In his early years Isaac did not appear to be a very bright student.\nThe correct sequence should be\n(a) R Q S P\n(b) Q R S P\n(c) S Q R P\n(d) R P Q S",
+"stop": "stop",
+"tokens_in": 1602,
+"tokens_out": 491,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+143,
+":\n",
+0.709
+],
+[
+494,
+":",
+0.709
+],
+[
+543,
+"S",
+0.852
+],
+[
+597,
+".\n",
+0.852
+],
+[
+778,
+".\n",
+0.74
+],
+[
+860,
+"2",
+0.855
+],
+[
+1450,
+"'s",
+0.854
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nORDERING OF SENTENCES\n\nDirections:\nIn this section each item consists of six sentences of a passage. The first and sixth sentences are given in the beginning as S1 and S6. The middle four sentences in each have been jumbled up and labelled P, Q, R and S. You are required to find the proper sequence of the four sentences and mark your response accordingly on the Answer Sheet.\n\n1. S1: Egypt lies in the north-east corner of Africa.\nS6: The whole country depends on the water of the Nile.\nP: Most of it is desert or semi-desert.\nQ: It has very little rainfall.\nR: It is four times as big as Great Britain in size.\nS: Only a twenty-fifth of the total area is cultivable.\nThe correct sequence should be\n(a) P Q R S\n(b) S R P Q\n(c) R P S Q\n(d) Q P R S\n\n2. S1: In mechanical efforts, you improve by perpetual practice.\nS6: There is neither excuse nor temptation for the latter.\nP: He cannot go on shooting wide or falling short, and still fancy that he is making progress.\nQ: This is so because the object to be attained is a matter of actual experiment in which you either succeed or fail.\nR: He must either correct his aim, or persevere in his error with his eyes open.\nS: If a man aims at a mark with bow and arrow, he must either hit it or aim it.\nThe correct sequence should be\n(a) P S Q R\n(b) R P S Q\n(c) S Q R P\n(d) Q S P R\n\n3. S1: Isaac's mother married again.\nS6: He had a set of little tools and saw of various sizes made by himself.\nP: But he was known to be very clever at making things.\nQ: She sent him to school.\nR: Isaac was left to the care of his good old grandmother.\nS: In his early years Isaac did not appear to be a very bright student.\nThe correct sequence should be\n(a) R Q S P\n(b) Q R S P\n(c) S Q R P\n(d) R P Q S"
+}

@@ -1,0 +1,86 @@
+{
+"text": "(b) एक घटक केन्द्र खराद अथवा टरेट खराद पर निर्मित किया जा सकता है। घटक के प्रक्रम की लागत एवं समय की जानकारी नीचे दी गई है:\n\n<table>\n  <tr>\n    <th>विवरण</th>\n    <th>केन्द्र खराद</th>\n    <th>टरेट खराद</th>\n  </tr>\n  <tr>\n    <td>व्यवस्थापन समय</td>\n    <td>30 मिनट</td>\n    <td>120 मिनट</td>\n  </tr>\n  <tr>\n    <td>प्रक्रम समय</td>\n    <td>10 मिनट</td>\n    <td>5 मिनट</td>\n  </tr>\n  <tr>\n    <td>औजार विन्यास लागत (₹)</td>\n    <td>200</td>\n    <td>500</td>\n  </tr>\n  <tr>\n    <td>श्रमिक लागत प्रति घंटा</td>\n    <td>₹ 2</td>\n    <td>₹ 2</td>\n  </tr>\n  <tr>\n    <td>मूल्यांक एवं अन्य लागत प्रति घंटा</td>\n    <td>₹ 10</td>\n    <td>₹ 20</td>\n  </tr>\n</table>\n\nऔजार विन्यास लागत की भराई एक वर्ष में की जाती है तथा आदेशों का कोई पुनरावर्तन नहीं है। आवश्यकताओं को दो चयन (लॉट) में पूरा किया जाता है।\n\n(i) ऐसी मात्रा की गणना कीजिए जिसमें दोनों विकल्प बराबर लागत का परिणाम देते हों। (BEP)\n\n(ii) खरादों के चयन के संबंध में निर्णायक नियम दीजिए।\n\n(iii) यदि 800 मात्रा प्रति वर्ष की आवश्यकता है, तो आप कौन-सी मशीन प्रस्तावित करेंगे?\n\nA component can be manufactured either on a centre lathe or on a turret lathe. The cost and time information to process a component is given below:\n\n<table>\n  <tr>\n    <th>Particulars</th>\n    <th>Centre lathe</th>\n    <th>Turret lathe</th>\n  </tr>\n  <tr>\n    <td>Set-up time</td>\n    <td>30 minutes</td>\n    <td>120 minutes</td>\n  </tr>\n  <tr>\n    <td>Processing time</td>\n    <td>10 minutes</td>\n    <td>5 minutes</td>\n  </tr>\n  <tr>\n    <td>Tooling-up cost (₹)</td>\n    <td>200</td>\n    <td>500</td>\n  </tr>\n  <tr>\n    <td>Labour cost/hr</td>\n    <td>₹ 2</td>\n    <td>₹ 2</td>\n  </tr>\n  <tr>\n    <td>Depreciation and other costs per hour</td>\n    <td>₹ 10</td>\n    <td>₹ 20</td>\n  </tr>\n</table>\n\nThe tooling-up cost is to be recovered within a year and there are no repeat orders. The requirements are to be met in two lots.\n\n(i) Calculate the quantity at which both alternatives result in equal cost. (BEP)\n\n(ii) Give the decision rule regarding the choice of lathes.\n\n(iii) If the quantity required is 800 nos/year, which of the machines do you propose?",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 1160,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+21,
+" en",
+0.852
+],
+[
+122,
+"ेन",
+0.838
+],
+[
+140,
+"र",
+0.439
+],
+[
+175,
+"।",
+0.784
+],
+[
+232,
+":\n\n",
+0.738
+],
+[
+341,
+"व",
+0.549
+],
+[
+527,
+"₹",
+0.842
+],
+[
+812,
+"ात",
+0.518
+],
+[
+841,
+"ाव",
+0.873
+],
+[
+899,
+"ात",
+0.506
+],
+[
+984,
+"ो",
+0.517
+],
+[
+992,
+")\n\n",
+0.672
+],
+[
+1281,
+":\n\n",
+0.82
+],
+[
+1660,
+">",
+0.856
+],
+[
+1962,
+".\n\n",
+0.871
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n(b) एक घटक केन्द्र खराद अथवा टरेट खराद पर निर्मित किया जा सकता है। घटक के प्रक्रम की लागत एवं समय की जानकारी नीचे दी गई है:\n\n<table>\n  <tr>\n    <th>विवरण</th>\n    <th>केन्द्र खराद</th>\n    <th>टरेट खराद</th>\n  </tr>\n  <tr>\n    <td>व्यवस्थापन समय</td>\n    <td>30 मिनट</td>\n    <td>120 मिनट</td>\n  </tr>\n  <tr>\n    <td>प्रक्रम समय</td>\n    <td>10 मिनट</td>\n    <td>5 मिनट</td>\n  </tr>\n  <tr>\n    <td>औजार विन्यास लागत (₹)</td>\n    <td>200</td>\n    <td>500</td>\n  </tr>\n  <tr>\n    <td>श्रमिक लागत प्रति घंटा</td>\n    <td>₹ 2</td>\n    <td>₹ 2</td>\n  </tr>\n  <tr>\n    <td>मूल्यांक एवं अन्य लागत प्रति घंटा</td>\n    <td>₹ 10</td>\n    <td>₹ 20</td>\n  </tr>\n</table>\n\nऔजार विन्यास लागत की भराई एक वर्ष में की जाती है तथा आदेशों का कोई पुनरावर्तन नहीं है। आवश्यकताओं को दो चयन (लॉट) में पूरा किया जाता है।\n\n(i) ऐसी मात्रा की गणना कीजिए जिसमें दोनों विकल्प बराबर लागत का परिणाम देते हों। (BEP)\n\n(ii) खरादों के चयन के संबंध में निर्णायक नियम दीजिए।\n\n(iii) यदि 800 मात्रा प्रति वर्ष की आवश्यकता है, तो आप कौन-सी मशीन प्रस्तावित करेंगे?\n\nA component can be manufactured either on a centre lathe or on a turret lathe. The cost and time information to process a component is given below:\n\n<table>\n  <tr>\n    <th>Particulars</th>\n    <th>Centre lathe</th>\n    <th>Turret lathe</th>\n  </tr>\n  <tr>\n    <td>Set-up time</td>\n    <td>30 minutes</td>\n    <td>120 minutes</td>\n  </tr>\n  <tr>\n    <td>Processing time</td>\n    <td>10 minutes</td>\n    <td>5 minutes</td>\n  </tr>\n  <tr>\n    <td>Tooling-up cost (₹)</td>\n    <td>200</td>\n    <td>500</td>\n  </tr>\n  <tr>\n    <td>Labour cost/hr</td>\n    <td>₹ 2</td>\n    <td>₹ 2</td>\n  </tr>\n  <tr>\n    <td>Depreciation and other costs per hour</td>\n    <td>₹ 10</td>\n    <td>₹ 20</td>\n  </tr>\n</table>\n\nThe tooling-up cost is to be recovered within a year and there are no repeat orders. The requirements are to be met in two lots.\n\n(i) Calculate the quantity at which both alternatives result in equal cost. (BEP)\n\n(ii) Give the decision rule regarding the choice of lathes.\n\n(iii) If the quantity required is 800 nos/year, which of the machines do you propose?"
+}

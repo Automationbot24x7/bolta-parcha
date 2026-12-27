@@ -4,6 +4,7 @@
   python eval/score.py --errors NAME   every wrong question of one system, with what was printed and what was read
   python eval/score.py --photos        the same pages as phone photos (see eval/make_photos.py)
   python eval/score.py --practice      the 16 practice pages, on which prompts and checks were tuned
+  python eval/score.py --fresh         one page from each of 24 new papers, drawn, typed and run once after the test set had been looked at and faults had been repaired
   python eval/score.py --others        a second set: one page from each of 20 papers of other exams, most of them answered in writing
 
 What counts: a question is READ RIGHT when every word, number and sign of its text, of its four options and of the
@@ -15,6 +16,7 @@ import argparse, collections, glob, json, os, random, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
+from boltaparcha.bare import code_grid
 from boltaparcha.compare import judge, tokens
 
 
@@ -30,7 +32,7 @@ def kind_of(group, q=None, both=False):
     return "General studies"
 
 
-SETS = {"test": "testset.json", "practice": "devset.json", "others": "others.json"}
+SETS = {"test": "testset.json", "practice": "devset.json", "others": "others.json", "fresh": "fresh.json"}
 
 
 def load_set(which="test"):
@@ -44,13 +46,31 @@ def printed(q):
     return "\n".join(p for p in parts if p.strip() and not p.strip().startswith("[figure]") or "\n" in p.strip())
 
 
+def side_by_side(text):
+    """Two lists beside each other can be read row by row, or first the left one and then the right one, with both headings first or each above its list."""
+    lines = text.split("\n")
+    at = [i for i, l in enumerate(lines) if l.count("|") == 1]
+    if len(at) < 4 or at[-1] - at[0] + 1 != len(at):
+        return [text]
+    left, right = zip(*(lines[i].split("|") for i in at))
+    k = next((i for i, l in enumerate(left) if re.match(r"\s*A\s*[.)]", l)), 0)
+    top, end = lines[:at[0]], lines[at[-1] + 1:]
+    return ["\n".join(top + [x.strip() for x in block] + end) for block in ([*left, *right], [*left[:k], *right[:k], *left[k:], *right[k:]])] + [text]
+
+
 def forms(q, passage=""):
-    """What counts as reading the question in the printed order. Two kinds of questions have more than one such order: parts of a sentence
+    """What counts as reading the question in the printed order. Three kinds of questions have more than one such order: parts of a sentence
     with the letters P, Q, R, S beneath them (letter first, part first and row by row are all accepted), and choices that stand inside the
     lines of a passage (the words that go on in the line may follow option (a), as they do in print)."""
     gap = re.search(rf"_+\(?{q.get('n')}\)?_+([^_]*)", passage)
     if gap and not q["text"].strip() and q["options"].get("a"):
-        return [printed(q), printed({**q, "options": {**q["options"], "a": q["options"]["a"] + " " + gap[1].strip()}})]
+        words = gap[1].split()                                     # as many of them as stand in the same line; the others follow below the options
+        return [printed(q)] + [printed({**q, "options": {**q["options"], "a": " ".join([q["options"]["a"], *words[:k]])}, "after": " ".join(words[k:])}) for k in range(len(words) + 1)]
+    grids = [code_grid(q["options"].get(o, "")) for o in "abcd"]
+    if all(grids):                                                 # A B C D stands above 2 4 1 3 in print: letter by letter, line by line, and the figures alone are all accepted
+        pairs = [" ".join(f"{x} {y}" for x, y in zip("ABCDE", g.split())) for g in grids]
+        rows = [" ".join("ABCDE"[:len(g.split())]) + " " + g for g in grids]
+        return [form for t in side_by_side(q["text"]) for form in (printed({**q, "text": t}), *(printed({**q, "text": t, "options": dict(zip("abcd", o))}) for o in (grids, pairs, rows)))]
     m = re.fullmatch(r"(?s)(.*?)\[P\] (.*?) \[Q\] (.*?) \[R\] (.*?) \[S\] ([^\n]*)(.*)", q["text"])
     if not m:
         return [printed(q)]
@@ -96,6 +116,7 @@ def load_output(system, page):
     if os.path.exists(base + ".json"):
         return json.load(open(base + ".json", encoding="utf-8"))
     if os.path.exists(base + ".txt"):
+        # Plain-text OCR records use the same Unicode escape for U+2014 as the JSON records.
         return {"text": open(base + ".txt", encoding="utf-8").read().replace(r"\u2014",chr(8212))}
     return None
 
@@ -121,7 +142,8 @@ def run(system, pages):
             passage = shared or passage
             r = fairest(q, said, numbers, passage)
             if shared:                                      # laid along the page by itself, since the question number stands in between
-                b = judge(shared, said, numbers)
+                inside = not q["text"].strip() and re.search(rf"_+\(?{q['n']}\)?_+", shared)      # the choices stand inside the passage: what follows them is judged with them
+                b = judge(shared[:inside.start()] if inside else shared, said, numbers)
                 r = {"level": max(r["level"], b["level"], key=["right", "slip", "wrong"].index), "errors": b["errors"] + r["errors"]}
             rows.append({"page": page, "paper": paper["id"], "n": q["n"], "letter": q.get("letter", ""), "kind": kind_of(paper["group"], q, paper["drawn"][0].get("both", False)), "figure": bool(q["figure"].strip()),
                          "formula": "$" in printed(q), "shared": bool(shared), "level": r["level"], "errors": r["errors"], "marks": marks_in_place(q, said, numbers) if "marks" in q else None, "sure": flags.get(q["n"], True), "read": out is not None})
@@ -163,12 +185,12 @@ def table(head, lines, title=""):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--errors"); ap.add_argument("--practice", action="store_true"); ap.add_argument("--others", action="store_true"); ap.add_argument("--photos", action="store_true"); ap.add_argument("--json")
+    ap.add_argument("--errors"); ap.add_argument("--practice", action="store_true"); ap.add_argument("--others", action="store_true"); ap.add_argument("--fresh", action="store_true"); ap.add_argument("--photos", action="store_true"); ap.add_argument("--json")
     ap.add_argument("--only", help="names of systems, separated by commas")
     a = ap.parse_args(argv)
     global OUTPUTS
     OUTPUTS = "outputs_photos" if a.photos else "outputs"
-    which = "practice" if a.practice else "others" if a.others else "test"
+    which = "practice" if a.practice else "others" if a.others else "fresh" if a.fresh else "test"
     pages = load_set(which)
     info = json.load(open(os.path.join(HERE, "systems.json"), encoding="utf-8"))
     names = [a.errors] if a.errors else [s for s in info if (not a.only or s in a.only.split(",")) and has_pages(s, pages)]
@@ -181,7 +203,7 @@ def main(argv=None):
                     print(f"     {e['kind']}: printed [{e['printed'][:90]}] read [{e['read'][:90]}]")
         return
     n = len(next(iter(result.values()))) if result else 0
-    title = f"{ {'practice': 'PRACTICE SET', 'others': 'SECOND SET, PAPERS OF OTHER EXAMS, MOST OF THEM ANSWERED IN WRITING', 'test': 'TEST SET'}[which]}{', PHONE PHOTOS' if a.photos else ''}: {len(pages)} pages, {n} questions{' and parts of questions with marks of their own' if a.others else ''}, {len({p['id'] for _, p in pages})} papers"
+    title = f"{ {'practice': 'PRACTICE SET', 'others': 'SECOND SET, PAPERS OF OTHER EXAMS, MOST OF THEM ANSWERED IN WRITING', 'fresh': 'FRESH SET, RUN ONCE AFTER THE REPAIRS', 'test': 'TEST SET'}[which]}{', PHONE PHOTOS' if a.photos else ''}: {len(pages)} pages, {n} questions{' and parts of questions with marks of their own' if a.others else ''}, {len({p['id'] for _, p in pages})} papers"
     print("\n" + title + "\n")
     right = lambda r: r["level"] == "right"
     silent = lambda r: r["level"] == "wrong" and r["sure"]
@@ -190,21 +212,22 @@ def main(argv=None):
         rows = result[s]; lo, hi = interval(rows, right); l2, h2 = interval(rows, silent)
         lines.append([info[s]["name"], f"{pct(rows, right):.1f}", f"{lo:.0f} to {hi:.0f}", f"{pct(rows, lambda r: r['level'] != 'wrong'):.1f}",
                       f"{pct(rows, silent):.1f}", f"{l2:.0f} to {h2:.0f}", f"{pct(rows, lambda r: not r['sure']):.1f}"] + [f"{pct([r for r in rows if r['marks'] is not None], lambda r: r['marks']):.1f}"] * a.others)
-    table(["% of questions", "read right", "95 % interval", "right or a slip", "wrong, student not told", "95 % interval", "announced as not sure"] + [f"marks in their place ({sum(r['marks'] is not None for r in next(iter(result.values()), []))})"] * a.others, lines, ("others" if a.others else "main") + ("-photos" if a.photos else ""))
+    table(["% of questions", "read right", "95 % interval", "right or a slip", "wrong, student not told", "95 % interval", "announced as not sure"] + [f"marks in their place ({sum(r['marks'] is not None for r in next(iter(result.values()), []))})"] * a.others, lines, ({"others": "others", "fresh": "fresh"}.get(which, "main")) + ("-photos" if a.photos else ""))
     kinds = ["In writing, English page", "In writing, both languages on the page", "Multiple choice"] if a.others else ["General studies", "English", "Mathematics", "Engineering"]
     lines = [[info[s]["name"]] + [f"{pct([r for r in result[s] if r['kind'] == k], right):.1f}" for k in kinds]
              + [f"{pct([r for r in result[s] if r['formula']], right):.1f}", f"{pct([r for r in result[s] if r['figure']], right):.1f}", f"{pct([r for r in result[s] if r['shared']], right):.1f}"] for s in names]
     first = result[names[0]] if names else []
     table(["read right, by paper"] + [f"{k} ({sum(r['kind'] == k for r in first)})" for k in kinds]
-          + [f"with formulas ({sum(r['formula'] for r in first)})", f"with a figure, text only ({sum(r['figure'] for r in first)})", f"with a passage or data above ({sum(r['shared'] for r in first)})"], lines, ("others-papers" if a.others else "papers") + ("-photos" if a.photos else ""))
+          + [f"with formulas ({sum(r['formula'] for r in first)})", f"with a figure, text only ({sum(r['figure'] for r in first)})", f"with a passage or data above ({sum(r['shared'] for r in first)})"], lines, ({"others": "others-papers", "fresh": "fresh-papers"}.get(which, "papers")) + ("-photos" if a.photos else ""))
     ek = ["a number", "a sign or symbol", "a word", "a 'not' or 'only'", "missing words", "extra words", "scrambled or missing part"]
     lines = []
     for s in names:
         c = collections.Counter(k for r in result[s] if r["level"] == "wrong" for k in {e["kind"] for e in r["errors"]})
         lines.append([info[s]["name"]] + [c[k] for k in ek])
-    table(["questions with this error"] + ek, lines, ("others-errors" if a.others else "errors") + ("-photos" if a.photos else ""))
+    table(["questions with this error"] + ek, lines, ({"others": "others-errors", "fresh": "fresh-errors"}.get(which, "errors")) + ("-photos" if a.photos else ""))
     if a.json:
         json.dump(result, open(a.json, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    return result
 
 
 if __name__ == "__main__":

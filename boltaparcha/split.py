@@ -225,12 +225,17 @@ def _bracketed(text):
     text = re.sub(r"(?m)^(\s*A ?[.)] .+?)\s+(B ?[.)] .+?)\s+(C ?[.)] .+?)\s+(\(?D ?[.)] .+)$", r"\1\n\2\n\3\n\4", text)
     text = re.sub(r"(?m)^(\s*(A|C) ?[.)] .+?)[ \t\xa0]{2,}([BD] ?[.)] .+)$", r"\1\n\3", text)      # two to a line
     marks = list(re.finditer(r"(?m)^[ \t]*\(?([A-D]) ?[.)][ \t]+(?=\S)", text))
+    number = re.compile(r"(?m)^\s*(\d{1,3})(?:\s*[.)]\s|\s+(?=[A-Z]))")
     for i in range(len(marks) - 4, -1, -1):
         run = marks[i: i + 4]
         if "".join(m.group(1) for m in run) != "ABCD" or _OPTION.search(text[run[0].end(): run[3].start()]):
             continue
         after = text[run[3].end():]
-        end = min([m.start() for m in [re.search(r"(?m)^\s*\d{1,3}(?:\s*[.)]\s|\s+(?=[A-Z]))", after), *(m for m in re.finditer(r"(?m)^.+$", after) if _SHARED.match(m[0]))] if m] or [len(after)])
+        heads = list(number.finditer(after))
+        two = next((k for k, h in enumerate(heads) if int(h[1]) != k + 1), len(heads))      # List II, 1. to 4., below List I
+        if two > 1 and _OPTION.search(after[heads[two - 1].end(): heads[two].start() if two < len(heads) else len(after)]):
+            heads = heads[two:]
+        end = min([m.start() for m in [heads[0] if heads else None, *(m for m in re.finditer(r"(?m)^.+$", after) if _SHARED.match(m[0]))] if m] or [len(after)])
         four = text[run[0].start(): run[3].end()] + after[:end]
         if len(re.findall(r"(?m)\?\W*(?:\(\d+\)\W*)?$", four)) > 1 or re.search(r"(?m)^\W*OR\W*$|\bAttempt (?:either|any)\b", four):
             continue                                               # four tasks, not four answers
@@ -239,6 +244,25 @@ def _bracketed(text):
         for m in reversed(run):
             text = text[:m.start()] + f"({m.group(1).lower()}) " + text[m.end():]
     return text
+
+
+def _codes_in_rows(text):
+    """The answers to a matching question printed as a small table, A B C D above and (a) 2 1 3 4 below: its rows become lines."""
+    if "|" not in text:
+        return text
+    out = []
+    for l in text.split("\n"):
+        cells = [c.strip() for c in l.strip().strip("|").split("|")] if "|" in l else []
+        while len(cells) > 2 and not cells[0]:
+            cells = cells[1:]
+        m = re.fullmatch(r"[(\[]\s*([a-eA-E])\s*[)\]]", cells[0]) if len(cells) > 2 else None
+        if m and all(re.fullmatch(r"[A-Za-z0-9]{0,3}", c) for c in cells[1:]) and any(cells[1:]):
+            while out and "|" in out[-1] and (_RULE.fullmatch(out[-1]) or re.fullmatch(r"[\s|]*(?:[A-EP-T][\s|]*){2,5}", out[-1])):
+                out.pop()
+            out.append(f"({m[1].lower()}) " + " ".join(c for c in cells[1:] if c))
+        else:
+            out.append(l)
+    return "\n".join(out)
 
 
 def _table_options(stem):
@@ -444,7 +468,7 @@ def split_questions(text, first: int | None = None, least: int = 2, written: boo
     `first` is the number the page should start with, when it is known. A question whose number was not
     read gets the number that the order on the page gives, and "counted": True. `written` says that the questions
     of this page are known to be answered in writing: (a), (b), (c) are their parts, not options."""
-    columns = [_bracketed(_ANGLED.sub(r"\1. ", _without_summary(_unboxed((_second_language if written or in_writing(t) else _in_english)(_TALK.sub("", _options_in_math(_TWO_HEADINGS.sub("", tidy_markup(from_layout(t)))))))))) for t in ([text] if isinstance(text, str) else text)]
+    columns = [_bracketed(_ANGLED.sub(r"\1. ", _codes_in_rows(_without_summary(_unboxed((_second_language if written or in_writing(t) else _in_english)(_TALK.sub("", _options_in_math(_TWO_HEADINGS.sub("", tidy_markup(from_layout(t))))))))))) for t in ([text] if isinstance(text, str) else text)]
     columns = [re.sub(r"\n\s*(?:\d{1,3} ?/ ?\d{1,3}|[Pp]age \d+(?: of \d+)?|P\. ?T\. ?O\.?)\s*$", "", t).strip("\n") for t in columns]      # the foot of the page
     written = written or in_writing("\n".join(columns))
     text, kept = _protect("\n".join(columns))
@@ -489,7 +513,7 @@ def split_questions(text, first: int | None = None, least: int = 2, written: boo
         carry = shared
     if carry and out:
         out.append({"n": None, "before": carry, "text": "", "options": {}})
-    show = lambda t: _show(t, kept).replace("\ue010", "(").replace("\ue011", ")")
+    show = lambda t: re.sub(NEW_STRIP + r"\s*", "", _show(t, kept)).replace("\ue010", "(").replace("\ue011", ")")
     for q in out:
         q["before"], q["text"] = show(q["before"]), show(q["text"])
         q["options"] = {o: show(v).strip() for o, v in q["options"].items()}
@@ -596,13 +620,16 @@ def _inside(earlier, n):
     return low > 1
 
 
+NEW_STRIP = "\ue020"                # put in front of a strip of the page that has no question number of its own: it does not go on with the option above it
+
+
 def _cut_shared(body, had_options):
     """Directions or a passage printed after option (d) belong to the questions that follow."""
     lines = body.split("\n")
     seen = 0
     for i, l in enumerate(lines):
         seen += len(_OPTION.findall(l))
-        if i > 0 and (seen >= 4 and _SHARED.match(l) and not _OPTION.match(l) or _SECTION.match(l)):
+        if i > 0 and (seen >= 4 and (l.startswith(NEW_STRIP) or _SHARED.match(l)) and not _OPTION.match(l) or _SECTION.match(l)):
             return "\n".join(lines[:i]).strip(), "\n".join(lines[i:]).strip()
     return body, ""
 

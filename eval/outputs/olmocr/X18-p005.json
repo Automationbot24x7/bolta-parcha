@@ -1,0 +1,56 @@
+{
+"text": "SECTION B\n\nQ5. (a) In EDM process, why is the rate of material removal from the cathode comparatively less than that from anode? State the basic requirements of an ideal dielectric fluid used in EDM process.\n\n(b) Enlist the difficulties encountered in conventional NC machines. Also, discuss the advantages of Computer Numerical Control (CNC) over conventional Numerical Control (NC).\n\n(c) The inter-arrival time of passengers at a railway ticket booking counter is exponentially distributed and is equal to 12 minutes. The ticket booking time for each passenger is 3 minutes and is exponentially distributed.\n(i) What is the probability that a passenger arriving at the ticket counter will have to wait?\n(ii) The management will start a second ticket booking counter when each arrival would expect waiting for at least 3 minutes for ticket booking. By how much should the arrival rate of passengers increase to justify the second counter?\n(iii) What is the average length of the queue?\n(iv) What is the probability that the queue size will exceed 2?\n\n(d) The annual demand and unit price of some inventory items are given below:\n\n<table>\n  <tr>\n    <th>Item No.</th>\n    <th>Annual Demand</th>\n    <th>Unit Price (₹)</th>\n    <th>Item No.</th>\n    <th>Annual Demand</th>\n    <th>Unit Price (₹)</th>\n  </tr>\n  <tr>\n    <td>1001</td>\n    <td>500</td>\n    <td>3·00</td>\n    <td>1009</td>\n    <td>500</td>\n    <td>1·20</td>\n  </tr>\n  <tr>\n    <td>1002</td>\n    <td>125</td>\n    <td>1·00</td>\n    <td>1010</td>\n    <td>300</td>\n    <td>1·80</td>\n  </tr>\n  <tr>\n    <td>1003</td>\n    <td>75</td>\n    <td>7·00</td>\n    <td>1011</td>\n    <td>15</td>\n    <td>30·00</td>\n  </tr>\n  <tr>\n    <td>1004</td>\n    <td>150</td>\n    <td>1·00</td>\n    <td>1012</td>\n    <td>5</td>\n    <td>20·00</td>\n  </tr>\n  <tr>\n    <td>1005</td>\n    <td>50</td>\n    <td>1·50</td>\n    <td>1013</td>\n    <td>500</td>\n    <td>5·00</td>\n  </tr>\n  <tr>\n    <td>1006</td>\n    <td>350</td>\n    <td>1·60</td>\n    <td>1014</td>\n    <td>1500</td>\n    <td>3·00</td>\n  </tr>\n  <tr>\n    <td>1007</td>\n    <td>250</td>\n    <td>7·00</td>\n    <td>1015</td>\n    <td>50</td>\n    <td>0·80</td>\n  </tr>\n  <tr>\n    <td>1008</td>\n    <td>10</td>\n    <td>5·00</td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n</table>\n\nBased on ABC analysis, classify these items in Class-A, Class-B and Class-C, considering A – 60 to 70%, B – 71 to 90%, C – 91 to 100%.",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 939,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+237,
+"?",
+0.715
+],
+[
+316,
+".\n\n",
+0.738
+],
+[
+718,
+".\n",
+0.78
+],
+[
+720,
+"(i",
+0.462
+],
+[
+1263,
+">",
+0.83
+],
+[
+1323,
+" (",
+0.819
+],
+[
+1469,
+"·",
+0.544
+],
+[
+2328,
+"></",
+0.647
+],
+[
+2471,
+" –",
+0.681
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION B\n\nQ5. (a) In EDM process, why is the rate of material removal from the cathode comparatively less than that from anode? State the basic requirements of an ideal dielectric fluid used in EDM process.\n\n(b) Enlist the difficulties encountered in conventional NC machines. Also, discuss the advantages of Computer Numerical Control (CNC) over conventional Numerical Control (NC).\n\n(c) The inter-arrival time of passengers at a railway ticket booking counter is exponentially distributed and is equal to 12 minutes. The ticket booking time for each passenger is 3 minutes and is exponentially distributed.\n(i) What is the probability that a passenger arriving at the ticket counter will have to wait?\n(ii) The management will start a second ticket booking counter when each arrival would expect waiting for at least 3 minutes for ticket booking. By how much should the arrival rate of passengers increase to justify the second counter?\n(iii) What is the average length of the queue?\n(iv) What is the probability that the queue size will exceed 2?\n\n(d) The annual demand and unit price of some inventory items are given below:\n\n<table>\n  <tr>\n    <th>Item No.</th>\n    <th>Annual Demand</th>\n    <th>Unit Price (₹)</th>\n    <th>Item No.</th>\n    <th>Annual Demand</th>\n    <th>Unit Price (₹)</th>\n  </tr>\n  <tr>\n    <td>1001</td>\n    <td>500</td>\n    <td>3·00</td>\n    <td>1009</td>\n    <td>500</td>\n    <td>1·20</td>\n  </tr>\n  <tr>\n    <td>1002</td>\n    <td>125</td>\n    <td>1·00</td>\n    <td>1010</td>\n    <td>300</td>\n    <td>1·80</td>\n  </tr>\n  <tr>\n    <td>1003</td>\n    <td>75</td>\n    <td>7·00</td>\n    <td>1011</td>\n    <td>15</td>\n    <td>30·00</td>\n  </tr>\n  <tr>\n    <td>1004</td>\n    <td>150</td>\n    <td>1·00</td>\n    <td>1012</td>\n    <td>5</td>\n    <td>20·00</td>\n  </tr>\n  <tr>\n    <td>1005</td>\n    <td>50</td>\n    <td>1·50</td>\n    <td>1013</td>\n    <td>500</td>\n    <td>5·00</td>\n  </tr>\n  <tr>\n    <td>1006</td>\n    <td>350</td>\n    <td>1·60</td>\n    <td>1014</td>\n    <td>1500</td>\n    <td>3·00</td>\n  </tr>\n  <tr>\n    <td>1007</td>\n    <td>250</td>\n    <td>7·00</td>\n    <td>1015</td>\n    <td>50</td>\n    <td>0·80</td>\n  </tr>\n  <tr>\n    <td>1008</td>\n    <td>10</td>\n    <td>5·00</td>\n    <td></td>\n    <td></td>\n    <td></td>\n  </tr>\n</table>\n\nBased on ABC analysis, classify these items in Class-A, Class-B and Class-C, considering A – 60 to 70%, B – 71 to 90%, C – 91 to 100%."
+}

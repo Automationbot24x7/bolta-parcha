@@ -1,0 +1,66 @@
+{
+"text": "16. Which one of the following statements regarding B(OH)3 is correct?\n(a) It is a hydroxide and a strong Brønsted base.\n(b) It is a tribasic acid.\n(c) It is a weak Lewis acid.\n(d) It is a strong Brønsted acid.\n\n17. The correct order of reducing nature of the oxy acids is:\n(a) H3PO4 > H3PO3 > H3PO2\n(b) H3PO2 > H3PO3 > H3PO4\n(c) H3PO3 > H3PO4 > H3PO2\n(d) H3PO2 > H3PO4 > H3PO3\n\n18. A salt with the stoichiometry AB2, where r(A4+) = 63 pm and r(B2-) = 140 pm adopts:\n(a) Rutile structure\n(b) Rock salt structure\n(c) Fluorite structure\n(d) Zinc Blende\n\n19. In ZnS crystal lattice, S2- ions form two different close-packed arrays in which Zn2+ occupies tetrahedral holes. Two structures adopted by ZnS will be:\n(a) Zinc Blende (ccp), Wurtzrite (hcp)\n(b) Zinc Blende (ccp), Wurtzrite (bcc)\n(c) Zinc Blende (bcc), Wurtzrite (hcp)\n(d) Zinc Blende (ccp), Wurtzrite (fcc)\n\n20. The cations A+ will form the most ionic halide and A3+ the most covalent halide with:\n(a) I- and F- respectively\n(b) F- and I- respectively\n(c) F- and F- respectively\n(d) I- and I- respectively\n\n21. Doping NiO with Li2O in presence of air/O2 increases the electrical conductivity due to:\n(a) Formation of F centres in the NiO lattice\n(b) Formation of a Schottky defect in the NiO lattice\n(c) Formation of excess holes in the NiO lattice\n(d) Formation of a Frenkel defect in the NiO lattice\n\n22. Which one of the following statements regarding ligand field theory is correct?\n(a) It considers which atomic orbitals on the metal are used for bonding and predicts the shape and stability of the complex. However, it fails to explain electronic spectra and variation of magnetic properties with temperature.\n(b) It considers that bonding in coordination compounds is purely electrostatic in nature arising due to ion-ion or ion-dipole attractions which remarkably explains the electronic spectra and magnetism in transition metal complexes.\n(c) It provides some allowance for the possibility of some covalent interactions between the orbitals on the metal and ligand in form of \\( \\sigma \\) overlap of orbitals, \\( \\pi \\) overlap of orbitals or \\( d\\pi - p\\pi \\) bonding (back bonding) due to \\( \\pi \\) overlap of full d orbitals on the metal and with empty p orbitals on the ligands.\n(d) It provides full allowance of both covalent and ionic contributions and much of the qualitative descriptions require symmetry and group theory approaches.\n\n23. The hybridization of boron and oxygen atoms in boric acid (H3BO3) are respectively:\n(a) sp3 and sp2\n(b) sp3 and sp3\n(c) sp2 and sp2\n(d) sp2 and sp3\n\n24. How many resonating structures are possible for CO3^{2-}?\n(a) 2\n(b) 3\n(c) 4\n(d) 5\n\n25. Which one of the following statements is not correct with respect to geometry and magnetism of the given complexes?\n(a) [Ni(CN)4]^{2-} is square planar and diamagnetic.\n(b) [Ni(Cl)4]^{2-} is tetrahedral and paramagnetic.\n(c) [Fe(CN)6]^{4-} is octahedral and diamagnetic.\n(d) Ni(CO)4 is tetrahedral and paramagnetic.",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 900,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+166,
+")",
+0.501
+],
+[
+167,
+"3",
+0.525
+],
+[
+382,
+":\n",
+0.781
+],
+[
+389,
+"3",
+0.846
+],
+[
+526,
+",",
+0.615
+],
+[
+537,
+"4",
+0.78
+],
+[
+691,
+"2",
+0.865
+],
+[
+847,
+"rite",
+0.806
+],
+[
+2153,
+" \\(",
+0.517
+],
+[
+2220,
+" \\(",
+0.568
+],
+[
+2729,
+"^{",
+0.512
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n16. Which one of the following statements regarding B(OH)3 is correct?\n(a) It is a hydroxide and a strong Brønsted base.\n(b) It is a tribasic acid.\n(c) It is a weak Lewis acid.\n(d) It is a strong Brønsted acid.\n\n17. The correct order of reducing nature of the oxy acids is:\n(a) H3PO4 > H3PO3 > H3PO2\n(b) H3PO2 > H3PO3 > H3PO4\n(c) H3PO3 > H3PO4 > H3PO2\n(d) H3PO2 > H3PO4 > H3PO3\n\n18. A salt with the stoichiometry AB2, where r(A4+) = 63 pm and r(B2-) = 140 pm adopts:\n(a) Rutile structure\n(b) Rock salt structure\n(c) Fluorite structure\n(d) Zinc Blende\n\n19. In ZnS crystal lattice, S2- ions form two different close-packed arrays in which Zn2+ occupies tetrahedral holes. Two structures adopted by ZnS will be:\n(a) Zinc Blende (ccp), Wurtzrite (hcp)\n(b) Zinc Blende (ccp), Wurtzrite (bcc)\n(c) Zinc Blende (bcc), Wurtzrite (hcp)\n(d) Zinc Blende (ccp), Wurtzrite (fcc)\n\n20. The cations A+ will form the most ionic halide and A3+ the most covalent halide with:\n(a) I- and F- respectively\n(b) F- and I- respectively\n(c) F- and F- respectively\n(d) I- and I- respectively\n\n21. Doping NiO with Li2O in presence of air/O2 increases the electrical conductivity due to:\n(a) Formation of F centres in the NiO lattice\n(b) Formation of a Schottky defect in the NiO lattice\n(c) Formation of excess holes in the NiO lattice\n(d) Formation of a Frenkel defect in the NiO lattice\n\n22. Which one of the following statements regarding ligand field theory is correct?\n(a) It considers which atomic orbitals on the metal are used for bonding and predicts the shape and stability of the complex. However, it fails to explain electronic spectra and variation of magnetic properties with temperature.\n(b) It considers that bonding in coordination compounds is purely electrostatic in nature arising due to ion-ion or ion-dipole attractions which remarkably explains the electronic spectra and magnetism in transition metal complexes.\n(c) It provides some allowance for the possibility of some covalent interactions between the orbitals on the metal and ligand in form of \\( \\sigma \\) overlap of orbitals, \\( \\pi \\) overlap of orbitals or \\( d\\pi - p\\pi \\) bonding (back bonding) due to \\( \\pi \\) overlap of full d orbitals on the metal and with empty p orbitals on the ligands.\n(d) It provides full allowance of both covalent and ionic contributions and much of the qualitative descriptions require symmetry and group theory approaches.\n\n23. The hybridization of boron and oxygen atoms in boric acid (H3BO3) are respectively:\n(a) sp3 and sp2\n(b) sp3 and sp3\n(c) sp2 and sp2\n(d) sp2 and sp3\n\n24. How many resonating structures are possible for CO3^{2-}?\n(a) 2\n(b) 3\n(c) 4\n(d) 5\n\n25. Which one of the following statements is not correct with respect to geometry and magnetism of the given complexes?\n(a) [Ni(CN)4]^{2-} is square planar and diamagnetic.\n(b) [Ni(Cl)4]^{2-} is tetrahedral and paramagnetic.\n(c) [Fe(CN)6]^{4-} is octahedral and diamagnetic.\n(d) Ni(CO)4 is tetrahedral and paramagnetic."
+}

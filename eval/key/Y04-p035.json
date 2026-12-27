@@ -1,0 +1,61 @@
+{
+ "page": "Y04-p035",
+ "questions": [
+  {
+   "n": 57,
+   "before": "",
+   "text": "24 men and 12 women can do a piece of work in 30 days. In how many days can 12 men and 24 women do the same piece of work?",
+   "options": {
+    "a": "30 days",
+    "b": "More than 30 days",
+    "c": "Less than 30 days or more than 30 days",
+    "d": "Data is inadequate to draw any conclusion"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 58,
+   "before": "",
+   "text": "What is the remainder when\n$91 \\times 92 \\times 93 \\times 94 \\times 95 \\times 96 \\times 97 \\times 98 \\times 99$\nis divided by 1261?",
+   "options": {
+    "a": "3",
+    "b": "2",
+    "c": "1",
+    "d": "0"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 59,
+   "before": "",
+   "text": "Consider the following statements in respect of a rectangular sheet of length 20 cm and breadth 8 cm :\n1. It is possible to cut the sheet exactly into 4 square sheets.\n2. It is possible to cut the sheet into 10 triangular sheets of equal area.\nWhich of the above statements is/are correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 60,
+   "before": "",
+   "text": "When 70% of a number $x$ is added to another number $y$, the sum becomes 165% of the value of $y$. When 60% of the number $x$ is added to another number $z$, then the sum becomes 165% of the value of $z$. Which one of the following is correct?",
+   "options": {
+    "a": "$z < x < y$",
+    "b": "$x < y < z$",
+    "c": "$y < x < z$",
+    "d": "$z < y < x$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

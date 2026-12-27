@@ -1,0 +1,36 @@
+{
+"text": "57. 24 men and 12 women can do a piece of work in 30 days. In how many days can 12 men and 24 women do the same piece of work?\n\n(a) 30 days\n\n(b) More than 30 days\n\n(c) Less than 30 days or more than 30 days\n\n(d) Data is inadequate to draw any conclusion\n\n58. What is the remainder when\n\\[ 91 \\times 92 \\times 93 \\times 94 \\times 95 \\times 96 \\times 97 \\times 98 \\times 99 \\]\nis divided by 1261?\n\n(a) 3\n\n(b) 2\n\n(c) 1\n\n(d) 0\n\n59. Consider the following statements in respect of a rectangular sheet of length 20 cm and breadth 8 cm:\n\n1. It is possible to cut the sheet exactly into 4 square sheets.\n\n2. It is possible to cut the sheet into 10 triangular sheets of equal area.\n\nWhich of the above statements is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n60. When 70% of a number \\( x \\) is added to another number \\( y \\), the sum becomes 165% of the value of \\( y \\). When 60% of the number \\( x \\) is added to another number \\( z \\), then the sum becomes 165% of the value of \\( z \\). Which one of the following is correct?\n\n(a) \\( z < x < y \\)\n\n(b) \\( x < y < z \\)\n\n(c) \\( y < x < z \\)\n\n(d) \\( z < y < x \\)",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 428,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+235,
+"?\n\n",
+0.892
+],
+[
+396,
+"\\[",
+0.426
+],
+[
+638,
+":\n\n",
+0.899
+],
+[
+704,
+".\n\n",
+0.842
+],
+[
+918,
+" \\(",
+0.738
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n57. 24 men and 12 women can do a piece of work in 30 days. In how many days can 12 men and 24 women do the same piece of work?\n\n(a) 30 days\n\n(b) More than 30 days\n\n(c) Less than 30 days or more than 30 days\n\n(d) Data is inadequate to draw any conclusion\n\n58. What is the remainder when\n\\[ 91 \\times 92 \\times 93 \\times 94 \\times 95 \\times 96 \\times 97 \\times 98 \\times 99 \\]\nis divided by 1261?\n\n(a) 3\n\n(b) 2\n\n(c) 1\n\n(d) 0\n\n59. Consider the following statements in respect of a rectangular sheet of length 20 cm and breadth 8 cm:\n\n1. It is possible to cut the sheet exactly into 4 square sheets.\n\n2. It is possible to cut the sheet into 10 triangular sheets of equal area.\n\nWhich of the above statements is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n60. When 70% of a number \\( x \\) is added to another number \\( y \\), the sum becomes 165% of the value of \\( y \\). When 60% of the number \\( x \\) is added to another number \\( z \\), then the sum becomes 165% of the value of \\( z \\). Which one of the following is correct?\n\n(a) \\( z < x < y \\)\n\n(b) \\( x < y < z \\)\n\n(c) \\( y < x < z \\)\n\n(d) \\( z < y < x \\)"
+}

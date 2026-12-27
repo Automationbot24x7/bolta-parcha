@@ -120,10 +120,9 @@ dialog h2{font-size:1.8rem;margin-bottom:.6rem}
 #walk-tree>ul{padding:0}
 #walk-tree li{margin:.2rem 0}
 #walk-tree li>span{display:inline-block;padding:.15rem .5rem;border-left:6px solid transparent}
-#walk-tree li:focus{outline:none}
-#walk-tree li:focus>span{background:var(--tile);color:var(--on-tile);border-color:var(--ink)}
-#walk-tree li[aria-expanded=false]>ul{display:none}
-#walk-tree li[aria-expanded=false]>span::after{content:" +";font-weight:800}
+#walk-tree [role=treeitem]:focus{background:var(--tile);color:var(--on-tile);border-color:var(--ink)}
+#walk-tree [aria-expanded=false]+ul{display:none}
+#walk-tree [aria-expanded=false]::after{content:" +";font-weight:800}
 #tiles{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(4rem,1fr));gap:.5rem}
 #tiles button{width:100%;min-height:4rem;border:3px solid var(--rule);background:var(--bars);background-size:4rem 4rem;color:#0c0c0d;font-size:1.35rem;font-weight:800;padding:0;display:grid;place-items:center}
 #tiles button>b{background:#ffc20e;padding:.05em .3em}

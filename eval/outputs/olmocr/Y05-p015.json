@@ -1,0 +1,71 @@
+{
+"text": "38. If \\( \\tan \\alpha + \\tan \\beta = 1 - \\tan \\alpha \\tan \\beta \\), where \\( \\tan \\alpha \\tan \\beta \\neq 1 \\), then which of the following is one of the values of \\( (\\alpha + \\beta) \\)?\n\n(a) \\( \\frac{\\pi}{6} \\)\n\n(b) \\( \\frac{\\pi}{4} \\)\n\n(c) \\( \\frac{\\pi}{3} \\)\n\n(d) \\( \\frac{\\pi}{2} \\)\n\n39. If \\( (1 + \\tan \\theta)(1 + \\tan 9\\theta) = 2 \\), then what is the value of \\( \\tan(10\\theta) \\)?\n\n(a) 0\n\n(b) 1\n\n(c) 2\n\n(d) Infinite\n\n40. What is the value of \\( \\sin 0^\\circ + \\sin 10^\\circ + \\sin 20^\\circ + \\sin 30^\\circ + ... + \\sin 360^\\circ \\)?\n\n(a) -1\n\n(b) 0\n\n(c) 1\n\n(d) 2\n\n41. Consider all the subsets of the set \\( A = \\{1, 2, 3, 4\\} \\). How many of them are supersets of the set \\( \\{4\\} \\)?\n\n(a) 6\n\n(b) 7\n\n(c) 8\n\n(d) 9\n\n42. Consider the following statements in respect of two non-empty sets \\( A \\) and \\( B \\):\n\n1. \\( x \\notin (A \\cup B) \\Rightarrow x \\notin A \\) or \\( x \\notin B \\)\n\n2. \\( x \\notin (A \\cap B) \\Rightarrow x \\notin A \\) and \\( x \\notin B \\)\n\nWhich of the above statements is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n43. Consider the following statements in respect of two non-empty sets \\( A \\) and \\( B \\):\n\n1. \\( A \\cup B = A \\cap B \\) iff \\( A = B \\)\n\n2. \\( A \\Delta B = \\varphi \\) iff \\( A = B \\)\n\nWhich of the above statements is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 568,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+116,
+" \\(",
+0.486
+],
+[
+124,
+" \\",
+0.778
+],
+[
+294,
+")?\n\n",
+0.615
+],
+[
+320,
+")\n\n",
+0.866
+],
+[
+436,
+"\\",
+0.856
+],
+[
+485,
+"(",
+0.518
+],
+[
+570,
+"^\\",
+0.853
+],
+[
+626,
+" ...",
+0.697
+],
+[
+656,
+" -",
+0.537
+],
+[
+975,
+")",
+0.873
+],
+[
+995,
+")\n\n",
+0.721
+],
+[
+1344,
+"phi",
+0.79
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n38. If \\( \\tan \\alpha + \\tan \\beta = 1 - \\tan \\alpha \\tan \\beta \\), where \\( \\tan \\alpha \\tan \\beta \\neq 1 \\), then which of the following is one of the values of \\( (\\alpha + \\beta) \\)?\n\n(a) \\( \\frac{\\pi}{6} \\)\n\n(b) \\( \\frac{\\pi}{4} \\)\n\n(c) \\( \\frac{\\pi}{3} \\)\n\n(d) \\( \\frac{\\pi}{2} \\)\n\n39. If \\( (1 + \\tan \\theta)(1 + \\tan 9\\theta) = 2 \\), then what is the value of \\( \\tan(10\\theta) \\)?\n\n(a) 0\n\n(b) 1\n\n(c) 2\n\n(d) Infinite\n\n40. What is the value of \\( \\sin 0^\\circ + \\sin 10^\\circ + \\sin 20^\\circ + \\sin 30^\\circ + ... + \\sin 360^\\circ \\)?\n\n(a) -1\n\n(b) 0\n\n(c) 1\n\n(d) 2\n\n41. Consider all the subsets of the set \\( A = \\{1, 2, 3, 4\\} \\). How many of them are supersets of the set \\( \\{4\\} \\)?\n\n(a) 6\n\n(b) 7\n\n(c) 8\n\n(d) 9\n\n42. Consider the following statements in respect of two non-empty sets \\( A \\) and \\( B \\):\n\n1. \\( x \\notin (A \\cup B) \\Rightarrow x \\notin A \\) or \\( x \\notin B \\)\n\n2. \\( x \\notin (A \\cap B) \\Rightarrow x \\notin A \\) and \\( x \\notin B \\)\n\nWhich of the above statements is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n43. Consider the following statements in respect of two non-empty sets \\( A \\) and \\( B \\):\n\n1. \\( A \\cup B = A \\cap B \\) iff \\( A = B \\)\n\n2. \\( A \\Delta B = \\varphi \\) iff \\( A = B \\)\n\nWhich of the above statements is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2"
+}

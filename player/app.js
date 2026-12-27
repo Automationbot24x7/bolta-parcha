@@ -8,7 +8,7 @@ const label = o => D.labels["abcde".indexOf(o)];                /* the options a
 const KEY = "bolta-parcha:" + D.id;
 const store = {
   get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
-  put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private window: works without saving */ } },
+  put(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { $("#storage-error").hidden = false; } },
 };
 
 const fresh = () => ({ mode: "", clock: true, extra: true, used: 0, cur: 0, a: {}, m: {}, over: false, begun: false });
@@ -27,7 +27,7 @@ const Voice = {
   works: "speechSynthesis" in window,
   load() {
     if (!this.works) return;
-    const all = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang));
+    const all = speechSynthesis.getVoices().filter(v => /^en/i.test(v.lang) && v.localService);
     const rank = v => (/en.IN/i.test(v.lang) ? 0 : /en.GB/i.test(v.lang) ? 1 : 2) + (v.localService ? 0 : .5);
     this.voices = all.sort((a, b) => rank(a) - rank(b));
     const s = $("#s-voice");
@@ -46,12 +46,18 @@ const Voice = {
     light(p && p.el);
     if (!p) { this.on = false; button(); if (this.then) this.then(); return; }
     button();
-    if (!this.works) return;
+    if (!this.works || !this.pick()) {
+      this.on = false; button();
+      $("#voice-error").hidden = false;
+      return;
+    }
+    $("#voice-error").hidden = true;
     const u = new SpeechSynthesisUtterance(p.t);
     const v = this.pick();
     if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-IN";
     u.rate = P.rate;
-    u.onend = u.onerror = () => { if (turn === this.turn && this.on) { this.at++; this.next(); } };
+    u.onend = () => { if (turn === this.turn && this.on) { this.at++; this.next(); } };
+    u.onerror = () => { if (turn === this.turn && this.on) { this.on = false; button(); $("#voice-error").hidden = false; } };
     window.__spoken = (window.__spoken || []); window.__spoken.push(p.t);
     speechSynthesis.speak(u);
   },
@@ -74,6 +80,7 @@ function pieces(t) {
     let k = Math.max(t.lastIndexOf(". ", 190), t.lastIndexOf("; ", 190), t.lastIndexOf("? ", 190));
     if (k < 60) k = t.lastIndexOf(", ", 190);
     if (k < 60) k = t.lastIndexOf(" ", 190);
+    if (k < 0) k = 189;
     out.push(t.slice(0, k + 1).trim()); t = t.slice(k + 1);
   }
   if (t.trim()) out.push(t.trim());
@@ -111,6 +118,17 @@ function sayQuestion(i, from) {
 }
 const read = from => { window.__spoken = []; Voice.say(sayQuestion(S.cur, from)); };
 const tell = (t, then) => Voice.say([{ t }], then);
+$("#switch-reader").onclick = () => {
+  Voice.stop(); $("#voice-error").hidden = true;
+  S.mode = "reader"; go(S.cur);
+};
+function passage() {
+  const q = Q[S.cur], el = $(".shared", sec[S.cur]);
+  const lines = q.v.passage || q.v.shared;
+  if (!lines.length) return tell("There is no shared passage for this question.");
+  if (el?.tagName === "DETAILS") el.open = true;
+  Voice.say(lines.map(t => ({ t, el })));
+}
 
 /* ---------------------------------------------------------------- moving and answering */
 function show() {
@@ -164,14 +182,14 @@ function tick() {
   $("#clock .say").textContent = S.clock ? "Time left: " : "Time used: ";
 }
 setInterval(() => {
-  const now = Date.now(), d = Math.min(5, (now - last) / 1000); last = now;
+  const now = Date.now(), d = Math.max(0, (now - last) / 1000); last = now;
   if (!S.begun || S.over) return;
   const before = left(); S.used += d;
   if (S.clock) {
     for (const m of [30, 10, 5, 1]) if (before > m * 60 && left() <= m * 60) { const t = `${m} minute${m > 1 ? "s" : ""} left.`; if (S.mode === "voice") { const go = Voice.on; Voice.pause(); tell(t, () => go && read()); } else $("#now").textContent = t; }
-    if (before > 0 && left() === 0) { finish("The time is over."); return; }
+    if (before > 0 && left() === 0) { S.used = total(); finish("Time is up. You can still review your answers."); return; }
   }
-  if (Math.floor(S.used) % 5 === 0) save();
+  if (Math.floor(S.used / 5) !== Math.floor((S.used-d) / 5)) save();
   tick();
 }, 1000);
 const timeWords = () => S.clock ? `${words(left())} left.` : `${words(S.used)} used. There is no clock running.`;
@@ -181,43 +199,48 @@ let walkIds = [], walkAt = 0;
 function openWalk(ids, at = 0) {
   if (!ids.length) return S.mode === "voice" ? tell("There is no formula to walk through in this question.") : status("There is no formula to walk through in this question.");
   walkIds = ids; walkAt = at; Voice.stop(); drawWalk(); if (!$("#d-walk").open) $("#d-walk").showModal();
-  $("#walk-tree li").focus();
+  $("#walk-tree [role=treeitem]").focus();
 }
 function drawWalk() {
   const f = D.formulas[walkIds[walkAt]];
   $("#walk-where").textContent = walkIds.length > 1 ? `Formula ${walkAt + 1} of ${walkIds.length} in question ${Q[S.cur].n}` : `Question ${Q[S.cur].n}`;
   $("#walk-see").innerHTML = f.mathml;
+  let groupId = 0;
   const make = (node, level, n, k) => {
-    const li = document.createElement("li"), s = document.createElement("span");
-    s.textContent = node.say; li.append(s);
+    const row = document.createElement("li"), li = document.createElement("span");
+    row.setAttribute("role","none"); row.append(li);
+    li.textContent = node.say;
     li.setAttribute("role", "treeitem"); li.setAttribute("aria-label", node.say); li.setAttribute("aria-level", level);
     li.setAttribute("aria-setsize", n); li.setAttribute("aria-posinset", k + 1); li.tabIndex = -1; li.dataset.k = node.k;
     if (node.parts) {
       li.setAttribute("aria-expanded", "false");
       const ul = document.createElement("ul"); ul.setAttribute("role", "group");
-      ul.append(...node.parts.map((p, i) => make(p, level + 1, node.parts.length, i))); li.append(ul);
+      ul.id = "formula-group-" + groupId++;
+      li.setAttribute("aria-owns",ul.id);
+      ul.append(...node.parts.map((p, i) => make(p, level + 1, node.parts.length, i))); row.append(ul);
     }
-    return li;
+    return row;
   };
   const tree = document.createElement("ul"); tree.setAttribute("role", "tree"); tree.setAttribute("aria-label", "Parts of the formula");
   tree.append(make(f.steps || { k: 0, say: f.say }, 1, 1, 0));
-  $("li", tree).tabIndex = 0;
+  $("[role=treeitem]", tree).tabIndex = 0;
   $("#walk-tree").replaceChildren(tree);
   $("#walk-prev").disabled = walkAt === 0; $("#walk-next").disabled = walkAt === walkIds.length - 1;
 }
 $("#walk-tree").addEventListener("focusin", e => {
-  const li = e.target.closest("li"); if (!li) return;
-  $$("#walk-tree li").forEach(x => { x.tabIndex = x === li ? 0 : -1; });
+  const li = e.target.closest("[role=treeitem]"); if (!li) return;
+  $$("#walk-tree [role=treeitem]").forEach(x => { x.tabIndex = x === li ? 0 : -1; });
   $$("#walk-see .lit").forEach(x => x.classList.remove("lit"));
   if (li.dataset.k !== "0") $$("#walk-see [data-k]").filter(x => x.dataset.k.split(" ").includes(li.dataset.k)).forEach(x => x.classList.add("lit"));
   if (S.mode === "voice") tell(li.getAttribute("aria-label") + (li.getAttribute("aria-expanded") === "false" ? ". Has parts." : ""));
 });
 $("#walk-tree").addEventListener("keydown", e => {
-  const li = e.target.closest("li"), all = $$("#walk-tree li").filter(x => !x.parentElement.closest("li[aria-expanded=false]")), i = all.indexOf(li);
+  const li = e.target.closest("[role=treeitem]"), all = $$("#walk-tree [role=treeitem]").filter(x => x.getClientRects().length), i = all.indexOf(li);
+  if (!li) return;
   const to = x => x && x.focus();
   const k = e.key, open = li.getAttribute("aria-expanded");
-  if (k === "ArrowRight") { if (open === "false") { li.setAttribute("aria-expanded", "true"); if (S.mode === "voice") to($("li", li)); } else if (open) to($("li", li)); }
-  else if (k === "ArrowLeft") { if (open === "true") { li.setAttribute("aria-expanded", "false"); if (S.mode === "voice") { li.blur(); li.focus(); } } else to(li.parentElement.closest("li")); }
+  if (k === "ArrowRight") { if (open === "false") li.setAttribute("aria-expanded","true"); if (open && (open==="true" || S.mode==="voice")) to($("[role=treeitem]",li.nextElementSibling)); }
+  else if (k === "ArrowLeft") { if (open === "true") { li.setAttribute("aria-expanded", "false"); if (S.mode === "voice") { li.blur(); li.focus(); } } else to(li.closest("[role=group]")?.previousElementSibling); }
   else if (k === "ArrowDown") to(all[i + 1]);
   else if (k === "ArrowUp") to(all[i - 1]);
   else if (k === "Home") to(all[0]);
@@ -225,7 +248,7 @@ $("#walk-tree").addEventListener("keydown", e => {
   else return;
   e.preventDefault(); e.stopPropagation();
 });
-$("#walk-tree").addEventListener("click", e => { const li = e.target.closest("li"); if (li) { if (li.hasAttribute("aria-expanded")) li.setAttribute("aria-expanded", li.getAttribute("aria-expanded") === "false"); li.focus(); } });
+$("#walk-tree").addEventListener("click", e => { const li = e.target.closest("[role=treeitem]"); if (li) { if (li.hasAttribute("aria-expanded")) li.setAttribute("aria-expanded", li.getAttribute("aria-expanded") === "false"); li.focus(); } });
 $("#walk-prev").onclick = () => openWalk(walkIds, walkAt - 1);
 $("#walk-next").onclick = () => openWalk(walkIds, walkAt + 1);
 
@@ -242,19 +265,45 @@ function tiles() {
     b.onclick = () => { $("#d-list").close(); go(i); };
     li.append(b); return li;
   }));
-  status(`${rows.length} question${rows.length !== 1 ? "s" : ""}`);
+  $("#tile-count").textContent = rows.length ? rows.length + (rows.length === 1 ? " question" : " questions") : "No questions match this filter.";
 }
 $("#show").onchange = tiles;
 function openList() { tiles(); dialog("#d-list"); if (S.mode === "voice") { const open = N - Object.keys(S.a).length; tell(`List of questions. ${open} not answered, ${Object.keys(S.m).length} marked for later. Type a number and press Enter, or Escape to go back.`); typed = ""; } }
 function openHelp() {
   const rows = S.mode === "voice" ? [["Right arrow or N", "next question"], ["Left arrow or P", "question before"], ["Down and up arrow", "one sentence on, one sentence back"], ["Space", "pause and go on"], ["R", "read the question again"], ["O", "read only the options"], ["A, B, C, D", "choose this option"], ["Backspace", "take the answer back"], ["M", "mark for later"], ["F", "walk through the formulas of this question"], ["T", "time left"], ["Q", "list of questions; type a number and press Enter to go there"], ["Plus and minus", "faster, slower"], ["H", "this help"]]
     : [["H or 2 in your screen reader", "next heading: every question is a heading at level 2"], ["Arrow keys in the options", "choose an answer"], ["Mark for later, Take the answer back", "buttons under each question"], ["Walk through the formulas", "a button under questions with long formulas: a tree you explore with the arrow keys"], ["Questions, at the top", "list of all questions with their state"], ["Time left, at the top", "says the time that is left"]];
+  if (S.mode === "voice") {
+    rows.push(["S","read the shared passage"],["W","next question with a warning"],["End","finish or review"]);
+    if (Q.some(q=>q.w)) rows.push(["Enter, then Escape", "write an answer and return to navigation"]);
+  }
   $("#help-text").innerHTML = "<table><thead><tr><th scope=col>Key</th><th scope=col>What it does</th></tr></thead><tbody>" + rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("") + "</tbody></table>";
   dialog("#d-help");
   if (S.mode === "voice") Voice.say(rows.map((r, i) => ({ t: `${r[0]}: ${r[1]}.`, el: $$("#help-text tbody tr")[i] })));
 }
 function ask(title, text, yes) { $("#ask-title").textContent = title; $("#ask-text").textContent = text; $("#ask-yes").onclick = () => { $("#d-ask").close(); yes(); }; dialog("#d-ask"); if (S.mode === "voice") tell(`${title} ${text} Press Enter on Yes, or Escape for no.`); $("#ask-yes").focus(); }
-function finish(why) { S.over = true; save(); Voice.stop(); show(); const t = summary(why); $("#sum").textContent = t; scrollTo(0, 0); $("#end-title").focus(); if (S.mode === "voice") tell("Finished. " + t); }
+function finish(why) {
+  S.over = true; save(); Voice.stop();
+  $$("dialog[open]").forEach(d => d.close());
+  show(); const t = summary(why); $("#sum").textContent = t;
+  $("#report").hidden = !Q.some(q => q.v.doubt || S.m[q.n]);
+  scrollTo(0, 0); $("#end-title").focus();
+  if (S.mode === "voice") tell("Finished. " + t);
+}
+function download(name, text) {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
+  a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+}
+$("#review").onclick = () => {
+  const items = Q.flatMap((q,i) => q.v.doubt || S.m[q.n] ?
+    ["Question " + q.n, $(".place",sec[i])?.textContent || "", q.v.doubt || "Please check this question.", ""] : []);
+  download("check-the-print.txt",["Please compare these readings with the printed paper.", "", ...items].join("\r\n"));
+};
+if (D.sampleKey) {
+  $("#sample-key").hidden = false;
+  $("#key-help").textContent = "This practice paper has a built-in key. You can also enter a key below.";
+  $("#sample-key").onclick = () => { $("#key").value = D.sampleKey; $("#mark").click(); };
+}
 function summary(why) {
   const n = Object.keys(S.a).length, d = Q.filter(q => q.v.doubt).map(q => q.n);
   return `${why ? why + " " : ""}You answered ${n} of ${N} questions in ${words(S.used)}.` + (d.length ? ` Questions with a part that is not sure: ${d.join(", ")}.` : "");
@@ -267,7 +316,7 @@ $("#back").onclick = () => { S.over = false; save(); show(); go(S.cur); };
 $("#again").onclick = () => ask("Start again?", "All answers on this device are deleted.", () => { S = fresh(); save(); show(); first(); scrollTo(0, 0); $("#title").focus(); });
 $("#save").onclick = () => {
   const t = [D.title, summary(), "", ...Q.map(q => `${q.n}. ${!S.a[q.n] ? "-" : q.w ? S.a[q.n] : named(S.a[q.n])}${S.m[q.n] ? "  (marked)" : ""}`)].join("\r\n");
-  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([t], { type: "text/plain" })); a.download = "my-answers.txt"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  download("my-answers.txt",t);
 };
 $("#mark").onclick = () => {
   const key = {}, digits = D.labels[0] === "1", form = digits ? /(\d{1,3})\s*[.:)\-,\s]\s*\(?([1-5])\)?(?!\d)/g : /(\d{1,3})\s*[.:)\-,]?\s*\(?([a-eA-E](?:(?:\s*[,&]\s*|\s+and\s+)?[a-eA-E])*)\)?(?![a-zA-Z])/g;
@@ -277,6 +326,10 @@ $("#mark").onclick = () => {
   const f = $("#minus").value.match(/(\d+)\s*\/\s*(\d+)/), minus = f ? f[1] / f[2] : parseFloat($("#minus").value) || 0;
   const good = [], bad = [], none = [];
   Q.forEach((q, i) => { if (!(q.n in key) || q.w) return; (S.a[q.n] ? S.a[q.n] === key[q.n] ? good : bad : none).push([q, i, key[q.n]]); });
+  if (!Number.isFinite(minus) || minus < 0 || !/^\s*(?:\d+(?:\.\d+)?|\d+\s*\/\s*\d+)\s*$/.test($("#minus").value)) {
+    box.textContent = "Enter a penalty such as 0 or 1/3."; box.focus(); return;
+  }
+  if (!good.length && !bad.length && !none.length) { box.textContent = "No question numbers in this key match this paper."; box.focus(); return; }
   const marks = good.length - minus * bad.length;
   box.innerHTML = `<h3>${marks.toFixed(2)} of ${good.length + bad.length + none.length} marks</h3><p>${good.length} right, ${bad.length} wrong, ${none.length} not answered.</p>` +
     (bad.length ? `<h3>Wrong answers</h3><ul>${bad.map(([q, i, k]) => `<li><button data-i="${i}">Question ${q.n}</button> you chose ${named(S.a[q.n])}, the key says ${named(k)}</li>`).join("")}</ul>` : "");
@@ -284,7 +337,7 @@ $("#mark").onclick = () => {
   box.focus(); if (S.mode === "voice") tell(box.textContent);
 };
 $$("dialog .close").forEach(b => { b.onclick = () => b.closest("dialog").close(); });
-$$("dialog").forEach(d => d.addEventListener("close", () => { if (S.mode === "voice" && !$("dialog[open]")) Voice.stop(); }));
+$$("dialog").forEach(d => d.addEventListener("cancel", () => { if (S.mode === "voice") Voice.stop(); }));
 
 /* ---------------------------------------------------------------- settings */
 function apply() {
@@ -346,6 +399,15 @@ document.addEventListener("keydown", e => {
   };
   if (Q[S.cur].v.options.e) letters.e = () => answer(S.cur, "e", true);
   if (D.labels[0] === "1") "12345".split("").forEach((x, i) => { letters[x] = () => answer(S.cur, "abcde"[i], true); });
+  keys.End = () => $("#b-end").click();
+  letters.s = passage;
+  letters.w = () => {
+    for (let step=1;step<=N;step++) {
+      const i = (S.cur+step)%N;
+      if (Q[i].v.doubt) return go(i);
+    }
+    tell("No reading warnings in this paper.");
+  };
   const act = keys[k] || P.keys && letters[k];
   if (act) { e.preventDefault(); act(); }
 });
@@ -360,8 +422,12 @@ function first() {
 }
 $$(".way").forEach(b => { b.onclick = () => {
   S.mode = b.dataset.mode; S.begun = true; S.clock = $("#use-clock").checked; S.extra = $("#use-extra").checked; last = Date.now(); save(); show();
-  if (S.mode === "voice") { go(S.cur, true); tell(`${words(total())} on the clock. H for help. `.replace(/^.*?clock\. /, S.clock ? "$&" : ""), () => read()); } else go(S.cur);
+  if (S.mode === "voice") {
+    go(S.cur, true);
+    tell((S.clock ? timeWords() : "Untimed practice.") + " H for help. End to finish.", () => read());
+  } else go(S.cur);
 }; });
+addEventListener("pagehide", () => { if (S.begun) save(); });
 S.begun = false; S.over = false;
 if (Voice.works) { Voice.load(); speechSynthesis.onvoiceschanged = () => Voice.load(); addEventListener("pagehide", () => speechSynthesis.cancel()); }
 /* a table or a formula that is wider than the screen moves inside its own box, with the arrow keys as well */

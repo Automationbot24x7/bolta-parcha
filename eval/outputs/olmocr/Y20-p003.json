@@ -1,0 +1,81 @@
+{
+"text": "Directions for the following two (02) items:\nRead the following information and answer the two items that follow:\nA four-cylinder diesel engine of 4-stroke type has stroke to bore-stroke ratio as 1:2 and the cylinder diameter is 12 cm. Based on the indicator card, the area of 30 cm^2 and length as half of stroke is given. The indicator spring constant is given as 20 \\times 10^3 \\text{ kN/m}^2 and engine is running at 2000 rpm.\n\n8. What is the mean effective pressure of the engine?\n(a) 2.33 \\times 10^5 \\text{ N/m}^2\n(b) 4.33 \\times 10^5 \\text{ N/m}^2\n(c) 6.33 \\times 10^5 \\text{ N/m}^2\n(d) 8.33 \\times 10^5 \\text{ N/m}^2\n\n9. What is the indicated power for one cylinder?\n(a) 22.6 \\text{ kW}\n(b) 38.4 \\text{ kW}\n(c) 41.2 \\text{ kW}\n(d) 54.5 \\text{ kW}\n\n10. A double-acting reciprocating pump has indicator diagram with area 40 cm^2 and length 8 cm. The bore diameter and stroke of the pump are 15 cm and 20 cm respectively. The pump motor runs at 100 rpm and the indicator spring constant is given as 1.5 \\times 10^8 \\text{ Pa/m}. What is the power required to drive a double acting reciprocating pump?\n(a) 33.45 \\text{ kW}\n(b) 44.36 \\text{ kW}\n(c) 66.35 \\text{ kW}\n(d) 88.36 \\text{ kW}\n\nDirections for the following two (02) items:\nRead the following information and answer the two items that follow:\nFor the atmospheric air at room temperature of 30°C and relative humidity of 60%, the saturation pressure at 30°C is given as 0.0425 bar.\n\n11. What is the partial pressure of air?\n(a) 0.4255 bar\n(b) 0.6755 bar\n(c) 0.7895 bar\n(d) 0.9875 bar\n\n12. What is the humidity ratio?\n(a) 0.1606 kg/kg of dry air\n(b) 0.01606 kg/kg of dry air\n(c) 0.2606 kg/kg of dry air\n(d) 0.02606 kg/kg of dry air\n\nDirections for the following two (02) items:\nRead the following information and answer the two items that follow:\nA Pelton turbine is driven by two jets, generating 4.0 MW at 375 rev/min. The effective head at the nozzles is 200 m of water and the nozzle velocity coefficient, K_N = 0.98. The axes of the jets are tangent to a circle 1.5 m in diameter. The relative velocity of the flow across the buckets is decreased by 15 percent and the water is deflected through an angle of 150° neglecting bearing and windage losses.\n\n13. What is the Jet speed ratio?\n(a) 0.2798\n(b) 0.4798\n(c) 0.6798\n(d) 0.8798\n\n14. What is the runner efficiency of the Pelton turbine?\n(a) 62.55%\n(b) 76.46%\n(c) 86.66%\n(d) 92.46%\n\n15. The following data refers to an axial flow compressor:\n\\( \\beta_1 = 60^\\circ \\), turning angle = 30°, degree of reaction 50%, speed 36000 rpm, mean diameter = 140 mm, inlet pressure = 2 bar and inlet temperature = 57°C. What is the blade mean speed?\n(a) 140.36 m/s\n(b) 263.89 m/s\n(c) 313.85 m/s\n(d) 413.85 m/s",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 1015,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+307,
+":",
+0.474
+],
+[
+392,
+"^",
+0.705
+],
+[
+478,
+" \\",
+0.831
+],
+[
+490,
+" \\",
+0.835
+],
+[
+496,
+"{",
+0.565
+],
+[
+539,
+".\n\n",
+0.863
+],
+[
+601,
+".",
+0.675
+],
+[
+794,
+" \\",
+0.644
+],
+[
+1465,
+"°C",
+0.858
+],
+[
+1606,
+" bar",
+0.757
+],
+[
+1657,
+"1",
+0.835
+],
+[
+2568,
+"\\(",
+0.511
+],
+[
+2589,
+" \\",
+0.761
+],
+[
+2770,
+".",
+0.846
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nDirections for the following two (02) items:\nRead the following information and answer the two items that follow:\nA four-cylinder diesel engine of 4-stroke type has stroke to bore-stroke ratio as 1:2 and the cylinder diameter is 12 cm. Based on the indicator card, the area of 30 cm^2 and length as half of stroke is given. The indicator spring constant is given as 20 \\times 10^3 \\text{ kN/m}^2 and engine is running at 2000 rpm.\n\n8. What is the mean effective pressure of the engine?\n(a) 2.33 \\times 10^5 \\text{ N/m}^2\n(b) 4.33 \\times 10^5 \\text{ N/m}^2\n(c) 6.33 \\times 10^5 \\text{ N/m}^2\n(d) 8.33 \\times 10^5 \\text{ N/m}^2\n\n9. What is the indicated power for one cylinder?\n(a) 22.6 \\text{ kW}\n(b) 38.4 \\text{ kW}\n(c) 41.2 \\text{ kW}\n(d) 54.5 \\text{ kW}\n\n10. A double-acting reciprocating pump has indicator diagram with area 40 cm^2 and length 8 cm. The bore diameter and stroke of the pump are 15 cm and 20 cm respectively. The pump motor runs at 100 rpm and the indicator spring constant is given as 1.5 \\times 10^8 \\text{ Pa/m}. What is the power required to drive a double acting reciprocating pump?\n(a) 33.45 \\text{ kW}\n(b) 44.36 \\text{ kW}\n(c) 66.35 \\text{ kW}\n(d) 88.36 \\text{ kW}\n\nDirections for the following two (02) items:\nRead the following information and answer the two items that follow:\nFor the atmospheric air at room temperature of 30°C and relative humidity of 60%, the saturation pressure at 30°C is given as 0.0425 bar.\n\n11. What is the partial pressure of air?\n(a) 0.4255 bar\n(b) 0.6755 bar\n(c) 0.7895 bar\n(d) 0.9875 bar\n\n12. What is the humidity ratio?\n(a) 0.1606 kg/kg of dry air\n(b) 0.01606 kg/kg of dry air\n(c) 0.2606 kg/kg of dry air\n(d) 0.02606 kg/kg of dry air\n\nDirections for the following two (02) items:\nRead the following information and answer the two items that follow:\nA Pelton turbine is driven by two jets, generating 4.0 MW at 375 rev/min. The effective head at the nozzles is 200 m of water and the nozzle velocity coefficient, K_N = 0.98. The axes of the jets are tangent to a circle 1.5 m in diameter. The relative velocity of the flow across the buckets is decreased by 15 percent and the water is deflected through an angle of 150° neglecting bearing and windage losses.\n\n13. What is the Jet speed ratio?\n(a) 0.2798\n(b) 0.4798\n(c) 0.6798\n(d) 0.8798\n\n14. What is the runner efficiency of the Pelton turbine?\n(a) 62.55%\n(b) 76.46%\n(c) 86.66%\n(d) 92.46%\n\n15. The following data refers to an axial flow compressor:\n\\( \\beta_1 = 60^\\circ \\), turning angle = 30°, degree of reaction 50%, speed 36000 rpm, mean diameter = 140 mm, inlet pressure = 2 bar and inlet temperature = 57°C. What is the blade mean speed?\n(a) 140.36 m/s\n(b) 263.89 m/s\n(c) 313.85 m/s\n(d) 413.85 m/s"
+}

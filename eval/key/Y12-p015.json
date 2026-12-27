@@ -1,0 +1,117 @@
+{
+ "page": "Y12-p015",
+ "questions": [
+  {
+   "n": 41,
+   "before": "",
+   "text": "Which one among the following substances is a compound ?",
+   "options": {
+    "a": "Sugar",
+    "b": "Air",
+    "c": "Milk",
+    "d": "Tea"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 42,
+   "before": "",
+   "text": "What is the total number of naturally occurring elements ?",
+   "options": {
+    "a": "114",
+    "b": "94",
+    "c": "86",
+    "d": "82"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 43,
+   "before": "",
+   "text": "Which one of the following statements regarding acids is not correct ?",
+   "options": {
+    "a": "Hydrochloric acid is present in the gastric juice secreted by the stomach.",
+    "b": "Acetic acid is the main constituent of vinegar.",
+    "c": "Oxalic acid is found in tamarind paste.",
+    "d": "Lemon and orange juices contain citric acid and ascorbic acid respectively."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 44,
+   "before": "",
+   "text": "Which one of the following is the correct combination of organelles and their functions ?",
+   "options": {
+    "a": "Mitochondria – Respiration; Chloroplast – Photosynthesis; Ribosome – Protein Synthesis; Rough endoplasmic reticulum – Transport of proteins",
+    "b": "Mitochondria – Respiration; Chloroplast – Photosynthesis; Ribosome – Transport of proteins; Rough endoplasmic reticulum – Protein synthesis",
+    "c": "Mitochondria – Respiration; Chloroplast – Protein synthesis; Ribosome – Photosynthesis; Rough endoplasmic reticulum – Transport of proteins",
+    "d": "Mitochondria – Photosynthesis; Chloroplast – Respiration; Ribosome – Protein synthesis; Rough endoplasmic reticulum – Transport of proteins"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 45,
+   "before": "",
+   "text": "Cell wall is absent in which one of the following organisms ?",
+   "options": {
+    "a": "Bacteria",
+    "b": "Diatom",
+    "c": "Mushroom",
+    "d": "Tapeworm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 46,
+   "before": "",
+   "text": "Water goes up through xylem vessels in tall trees. The process in plants and properties of water that help in upward movement are :",
+   "options": {
+    "a": "Respiration and cohesion",
+    "b": "Transpiration pull, cohesion and adhesion",
+    "c": "Root pressure, cohesion and adhesion",
+    "d": "Transpiration and adhesion"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 47,
+   "before": "",
+   "text": "Energy and nutrients flow from one trophic level to another in an ecosystem. Which one of the following statements correctly describes the direction of flow of energy and nutrients in an ecosystem ?",
+   "options": {
+    "a": "Energy flow is cyclic and nutrient flow is unidirectional.",
+    "b": "Energy flow is unidirectional and nutrient flow is cyclic.",
+    "c": "Both energy and nutrient flow are unidirectional.",
+    "d": "Both energy and nutrient flow are cyclic."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 48,
+   "before": "",
+   "text": "Which one of the following is a saprophyte ?",
+   "options": {
+    "a": "Cuscuta",
+    "b": "Rhizopus",
+    "c": "Spirogyra",
+    "d": "Grass"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

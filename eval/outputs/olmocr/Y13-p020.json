@@ -1,0 +1,21 @@
+{
+"text": "SYNONYMS\n\nDirections: Each item in this section consists of a sentence with an underlined word followed by four words/groups of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\n81. Winning the World Cup was the most exhilarating moment for the Indian cricket team.\n\n(a) peaceful\n(b) prominent\n(c) thrilling\n(d) eager\n\n82. Justice prevailed and the murderer was decapitated.\n\n(a) beheaded\n(b) dismissed\n(c) kidnapped\n(d) discharged\n\n83. The hotel room had dingy walls.\n\n(a) hazy\n(b) dark and dirty\n(c) pale\n(d) cloudy\n\n84. Keshav planned the event with fastidious care.\n\n(a) inattentive\n(b) boring\n(c) meticulous\n(d) uninteresting\n\n85. Her left leg was paralysed due to a debilitating disease.\n\n(a) crippling\n(b) sad\n(c) strange\n(d) critical",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 244,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+456,
+".\n\n",
+0.633
+],
+[
+659,
+".\n\n",
+0.877
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSYNONYMS\n\nDirections: Each item in this section consists of a sentence with an underlined word followed by four words/groups of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.\n\n81. Winning the World Cup was the most exhilarating moment for the Indian cricket team.\n\n(a) peaceful\n(b) prominent\n(c) thrilling\n(d) eager\n\n82. Justice prevailed and the murderer was decapitated.\n\n(a) beheaded\n(b) dismissed\n(c) kidnapped\n(d) discharged\n\n83. The hotel room had dingy walls.\n\n(a) hazy\n(b) dark and dirty\n(c) pale\n(d) cloudy\n\n84. Keshav planned the event with fastidious care.\n\n(a) inattentive\n(b) boring\n(c) meticulous\n(d) uninteresting\n\n85. Her left leg was paralysed due to a debilitating disease.\n\n(a) crippling\n(b) sad\n(c) strange\n(d) critical"
+}

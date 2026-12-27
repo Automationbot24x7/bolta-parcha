@@ -1,0 +1,89 @@
+{
+ "page": "Y06-p025",
+ "questions": [
+  {
+   "n": 65,
+   "before": "Direction : Consider the following for the two (02) items that follow :\nLet $2x^{2} + 2y^{2} + 2z^{2} + 3x + 3y + 3z - 6 = 0$ be a sphere.",
+   "text": "What is the diameter of the sphere?",
+   "options": {
+    "a": "$\\frac{5\\sqrt{3}}{4}$",
+    "b": "$\\frac{5\\sqrt{3}}{2}$",
+    "c": "$\\frac{3\\sqrt{5}}{4}$",
+    "d": "$\\frac{3\\sqrt{5}}{2}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 66,
+   "before": "",
+   "text": "The centre of the sphere lies on the plane",
+   "options": {
+    "a": "$2x + 2y + 2z - 3 = 0$",
+    "b": "$4x + 4y + 4z - 3 = 0$",
+    "c": "$4x + 8y + 8z - 15 = 0$",
+    "d": "$4x + 8y + 8z + 15 = 0$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 67,
+   "before": "Direction : Consider the following for the two (02) items that follow :\nLet $S$ be the line of intersection of two planes $x + y + z = 1$ and $2x + 3y - 4z = 8$.",
+   "text": "Which of the following are the direction ratios of $S$?",
+   "options": {
+    "a": "$\\langle -7, -6, 1 \\rangle$",
+    "b": "$\\langle -7, 6, 1 \\rangle$",
+    "c": "$\\langle -6, 5, 1 \\rangle$",
+    "d": "$\\langle 6, 5, 1 \\rangle$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 68,
+   "before": "",
+   "text": "If $\\langle l, m, n \\rangle$ are direction cosines of $S$, then what is the value of $43(l^{2} - m^{2} - n^{2})$?",
+   "options": {
+    "a": "6",
+    "b": "5",
+    "c": "4",
+    "d": "1"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "Direction : Consider the following for the two (02) items that follow :\nLet $L : x + y + z + 4 = 0 = 2x - y - z + 8$ be a line and $P : x + 2y + 3z + 1 = 0$ be a plane.",
+   "text": "What are the direction ratios of the line?",
+   "options": {
+    "a": "$\\langle 2, 1, -1 \\rangle$",
+    "b": "$\\langle 0, -1, 2 \\rangle$",
+    "c": "$\\langle 0, 1, -1 \\rangle$",
+    "d": "$\\langle 2, 3, -3 \\rangle$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 70,
+   "before": "",
+   "text": "What is the point of intersection of $L$ and $P$?",
+   "options": {
+    "a": "$(4, 3, -3)$",
+    "b": "$(4, -3, 3)$",
+    "c": "$(-4, -3, -3)$",
+    "d": "$(-4, -3, 3)$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

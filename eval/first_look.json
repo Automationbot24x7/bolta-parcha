@@ -1,0 +1,176 @@
+{
+ "what": "the first look at the test set, with frozen code: git checkout 3fabaef, then python evaluate.py",
+ "commit": "3fabaef",
+ "clean": {
+  "windows": {
+   "right": 23.3,
+   "right_95": "17 to 30",
+   "silent": 75.2,
+   "silent_95": "68 to 82",
+   "told": 0.0
+  },
+  "chrome": {
+   "right": 35.3,
+   "right_95": "28 to 43",
+   "silent": 62.1,
+   "silent_95": "54 to 70",
+   "told": 0.0
+  },
+  "windows_cols": {
+   "right": 34.6,
+   "right_95": "25 to 44",
+   "silent": 57.6,
+   "silent_95": "48 to 67",
+   "told": 0.0
+  },
+  "tesseract": {
+   "right": 29.7,
+   "right_95": "22 to 38",
+   "silent": 67.0,
+   "silent_95": "58 to 75",
+   "told": 0.0
+  },
+  "olmocr": {
+   "right": 98.2,
+   "right_95": "97 to 100",
+   "silent": 1.6,
+   "silent_95": "0 to 3",
+   "told": 0.0
+  },
+  "patram_plain": {
+   "right": 96.0,
+   "right_95": "94 to 98",
+   "silent": 2.4,
+   "silent_95": "1 to 4",
+   "told": 0.0
+  },
+  "patram_columns": {
+   "right": 94.0,
+   "right_95": "91 to 96",
+   "silent": 4.0,
+   "silent_95": "2 to 6",
+   "told": 0.0
+  },
+  "patram_select": {
+   "right": 92.0,
+   "right_95": "89 to 95",
+   "silent": 6.4,
+   "silent_95": "4 to 9",
+   "told": 0.0
+  },
+  "patram_hindi": {
+   "right": 92.0,
+   "right_95": "89 to 95",
+   "silent": 4.9,
+   "silent_95": "3 to 7",
+   "told": 5.3
+  },
+  "patram_print": {
+   "right": 92.0,
+   "right_95": "89 to 95",
+   "silent": 4.2,
+   "silent_95": "2 to 6",
+   "told": 6.2
+  },
+  "patram_twice": {
+   "right": 92.0,
+   "right_95": "89 to 95",
+   "silent": 1.1,
+   "silent_95": "0 to 2",
+   "told": 14.9
+  },
+  "patram_full": {
+   "right": 94.7,
+   "right_95": "93 to 97",
+   "silent": 2.0,
+   "silent_95": "1 to 3",
+   "told": 9.1
+  },
+  "patram-4bit_full": {
+   "right": 92.5,
+   "right_95": "87 to 96",
+   "silent": 4.0,
+   "silent_95": "1 to 9",
+   "told": 8.0
+  }
+ },
+ "photos": {
+  "windows": {
+   "right": 15.5,
+   "right_95": "10 to 22",
+   "silent": 83.1,
+   "silent_95": "76 to 89",
+   "told": 0.0
+  },
+  "chrome": {
+   "right": 32.2,
+   "right_95": "24 to 40",
+   "silent": 64.1,
+   "silent_95": "55 to 73",
+   "told": 0.0
+  },
+  "windows_cols": {
+   "right": 20.2,
+   "right_95": "14 to 27",
+   "silent": 78.0,
+   "silent_95": "70 to 85",
+   "told": 0.0
+  },
+  "olmocr": {
+   "right": 97.1,
+   "right_95": "95 to 99",
+   "silent": 2.4,
+   "silent_95": "1 to 5",
+   "told": 0.0
+  },
+  "patram_plain": {
+   "right": 95.1,
+   "right_95": "93 to 97",
+   "silent": 3.3,
+   "silent_95": "2 to 5",
+   "told": 0.0
+  },
+  "patram_columns": {
+   "right": 93.1,
+   "right_95": "91 to 95",
+   "silent": 4.9,
+   "silent_95": "3 to 7",
+   "told": 0.0
+  },
+  "patram_select": {
+   "right": 89.8,
+   "right_95": "87 to 93",
+   "silent": 8.0,
+   "silent_95": "6 to 11",
+   "told": 0.0
+  },
+  "patram_hindi": {
+   "right": 89.8,
+   "right_95": "87 to 93",
+   "silent": 6.9,
+   "silent_95": "4 to 10",
+   "told": 7.3
+  },
+  "patram_print": {
+   "right": 89.8,
+   "right_95": "87 to 93",
+   "silent": 5.5,
+   "silent_95": "3 to 8",
+   "told": 10.2
+  },
+  "patram_twice": {
+   "right": 89.8,
+   "right_95": "87 to 93",
+   "silent": 1.3,
+   "silent_95": "0 to 2",
+   "told": 19.7
+  },
+  "patram_full": {
+   "right": 93.8,
+   "right_95": "92 to 96",
+   "silent": 2.4,
+   "silent_95": "1 to 4",
+   "told": 10.0
+  }
+ }
+}

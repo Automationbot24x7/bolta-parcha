@@ -1,0 +1,21 @@
+{
+"text": "101. Which among the following Supreme Court Judgements established the principle that the 'basic structure' of the Constitution of India was unamendable?\n\n(a) Golaknath vs State of Punjab\n(b) Kesavananda Bharati vs State of Kerala\n(c) Sankari Prasad vs Union of India\n(d) Sajjan Singh vs State of Rajasthan\n\n102. Who among the following was the Chairman of the National Commission for Review of the Working of the Constitution (NCRWC)?\n\n(a) Justice Ranganath Misra\n(b) Justice J. S. Verma\n(c) Justice A. M. Ahmadi\n(d) Justice M. N. Venkatachaliah\n\n103. The S. R. Bommai and Others vs Union of India case relates to which one of the following issues?\n\n(a) Sexual harassment at workplace\n(b) Proclamation of Emergency in States\n(c) Issuing of Ordinances by the President of India\n(d) Power to amend the Constitution by the Parliament\n\n104. Which one of the following programmes is not a part of poverty alleviation programmes in India?\n\n(a) Integrated Rural Development Programme\n(b) Deendayal Antyodaya Yojana\n(c) Ayushman Bharat Yojana\n(d) National Family Benefit Scheme\n\n105. Which one of the following is not applicable to a writ of Habeas Corpus?\n\n(a) It is a powerful safeguard to citizens against arbitrary acts of the State\n(b) It can be invoked for the enforcement of Fundamental Rights\n(c) The writ may be addressed to any person, private or official, who has another person in his custody\n(d) It secures the release of a person who has been imprisoned by a court of law on a criminal charge\n\n106. Through which one of the following amendment acts were Fundamental Duties introduced to the Constitution of India?\n\n(a) The 44th Amendment Act\n(b) The 42nd Amendment Act\n(c) The 43rd Amendment Act\n(d) The 25th Amendment Act",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 468,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+263,
+"?\n\n",
+0.854
+],
+[
+989,
+" not",
+0.781
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n101. Which among the following Supreme Court Judgements established the principle that the 'basic structure' of the Constitution of India was unamendable?\n\n(a) Golaknath vs State of Punjab\n(b) Kesavananda Bharati vs State of Kerala\n(c) Sankari Prasad vs Union of India\n(d) Sajjan Singh vs State of Rajasthan\n\n102. Who among the following was the Chairman of the National Commission for Review of the Working of the Constitution (NCRWC)?\n\n(a) Justice Ranganath Misra\n(b) Justice J. S. Verma\n(c) Justice A. M. Ahmadi\n(d) Justice M. N. Venkatachaliah\n\n103. The S. R. Bommai and Others vs Union of India case relates to which one of the following issues?\n\n(a) Sexual harassment at workplace\n(b) Proclamation of Emergency in States\n(c) Issuing of Ordinances by the President of India\n(d) Power to amend the Constitution by the Parliament\n\n104. Which one of the following programmes is not a part of poverty alleviation programmes in India?\n\n(a) Integrated Rural Development Programme\n(b) Deendayal Antyodaya Yojana\n(c) Ayushman Bharat Yojana\n(d) National Family Benefit Scheme\n\n105. Which one of the following is not applicable to a writ of Habeas Corpus?\n\n(a) It is a powerful safeguard to citizens against arbitrary acts of the State\n(b) It can be invoked for the enforcement of Fundamental Rights\n(c) The writ may be addressed to any person, private or official, who has another person in his custody\n(d) It secures the release of a person who has been imprisoned by a court of law on a criminal charge\n\n106. Through which one of the following amendment acts were Fundamental Duties introduced to the Constitution of India?\n\n(a) The 44th Amendment Act\n(b) The 42nd Amendment Act\n(c) The 43rd Amendment Act\n(d) The 25th Amendment Act"
+}

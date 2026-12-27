@@ -151,15 +151,22 @@ def holds(long, short):
     return len(_plain(short)) > 15 and _plain(short)[:60] in _plain(long)
 
 
-def only_there(questions, second, places):
+def only_there(questions, second, places, geometry=None):
     """Questions that the plain reading of the page has and the first look has not. They are put into their place when the
-    numbers around them say that they belong there. Returns [(number, column)] like taken_up."""
-    out = []
-    for n in sorted(set(second) - {q["n"] for q in questions}):
-        known = [q["n"] for q in questions if q["n"] is not None]
-        if known != sorted(set(known)) or not (n - 1 in known or n + 1 in known) or not second[n]["options"]:
-            continue
-        i = next((i for i, q in enumerate(questions) if q["n"] is not None and q["n"] > n), len(questions))
-        near = places.get(n - 1) or places.get(n + 1)
-        questions.insert(i, dict(second[n])); out.append((n, near.column if near else 0))
+    numbers around them say that they belong there, one after the other: a whole column may be missing. Returns [(number, column)] like taken_up."""
+    out, more = [], True
+    without = sum(not any(s["options"].values()) for s in second.values()) > 0.6 * len(second)      # "Statement (I) ... Statement (II) ...": the options stand once, above all of them
+    while more:
+        more = False
+        for n in sorted(set(second) - {q["n"] for q in questions}):
+            known = [q["n"] for q in questions if q["n"] is not None]
+            if known != sorted(set(known)) or not (n - 1 in known or n + 1 in known) or not (second[n]["options"] or without):
+                continue
+            i = next((i for i, q in enumerate(questions) if q["n"] is not None and q["n"] > n), len(questions))
+            near = places.get(n - 1) or places.get(n + 1)
+            questions.insert(i, dict(second[n])); out.append((n, near.column if near else 0)); more = True
+    numbers = [q["n"] for q in questions if q["n"] is not None]
+    spots = sorted((s[0], s[2]) for s in (geometry or {}).get("spots", []))
+    if len(spots) == len(numbers):                                # as many numbers in the print as questions: the print says in which column each one stands
+        out = [(n, spots[numbers.index(n)][0]) for n, _ in out]
     return out

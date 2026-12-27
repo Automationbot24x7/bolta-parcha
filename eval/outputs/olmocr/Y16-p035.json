@@ -1,0 +1,36 @@
+{
+"text": "101. By selling an article for ₹ 2700, a man loses 10%. If he sells it for ₹ 3600, his gain per cent is\n\n(a) 15\n(b) 18\n(c) 20\n(d) 25\n\n102. The next term of the series BCYX, EFVU, HISR, KLPO, .......... is\n\n(a) NOML\n(b) NOLM\n(c) ONML\n(d) ONLM\n\n103. The least integer when multiplied by 2940 becomes a perfect square is\n\n(a) 10\n(b) 15\n(c) 20\n(d) 35\n\n104. When the digits of two-digit numbers are reversed, the number increases by 27, the sum of such two-digit numbers is\n\n(a) 235\n(b) 249\n(c) 213\n(d) 180\n\n105. If 5472 = 9, 6342 = 6 and 7584 = 6, then what is 9236 ?\n\n(a) 2\n(b) 3\n(c) 4\n(d) 5\n\n106. Which of the following are the essential requirements for a person to be appointed as a member of Finance Commission ?\n\n1. A Supreme Court judge or one qualified to be appointed as such\n2. A person having wide experience in financial matters and administration\n3. A person having special knowledge of economics\n\nSelect the correct answer using the code given below :\n\n(a) 1, 2 and 3\n(b) 1 and 2 only\n(c) 2 and 3 only\n(d) 1 and 3 only\n\n107. Which one of the following musicians served at the courts of Raja Man Singh Tomar and Bahadur Shah of Gujarat ?\n\n(a) Baiju Bawra\n(b) Tansen\n(c) Lal Kalawant\n(d) Rang Khan Kalawant",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 477,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+300,
+" ..........",
+0.564
+],
+[
+319,
+" NOM",
+0.766
+],
+[
+671,
+" ?\n\n",
+0.574
+],
+[
+821,
+" ?\n\n",
+0.686
+],
+[
+1069,
+" :\n\n",
+0.852
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n101. By selling an article for ₹ 2700, a man loses 10%. If he sells it for ₹ 3600, his gain per cent is\n\n(a) 15\n(b) 18\n(c) 20\n(d) 25\n\n102. The next term of the series BCYX, EFVU, HISR, KLPO, .......... is\n\n(a) NOML\n(b) NOLM\n(c) ONML\n(d) ONLM\n\n103. The least integer when multiplied by 2940 becomes a perfect square is\n\n(a) 10\n(b) 15\n(c) 20\n(d) 35\n\n104. When the digits of two-digit numbers are reversed, the number increases by 27, the sum of such two-digit numbers is\n\n(a) 235\n(b) 249\n(c) 213\n(d) 180\n\n105. If 5472 = 9, 6342 = 6 and 7584 = 6, then what is 9236 ?\n\n(a) 2\n(b) 3\n(c) 4\n(d) 5\n\n106. Which of the following are the essential requirements for a person to be appointed as a member of Finance Commission ?\n\n1. A Supreme Court judge or one qualified to be appointed as such\n2. A person having wide experience in financial matters and administration\n3. A person having special knowledge of economics\n\nSelect the correct answer using the code given below :\n\n(a) 1, 2 and 3\n(b) 1 and 2 only\n(c) 2 and 3 only\n(d) 1 and 3 only\n\n107. Which one of the following musicians served at the courts of Raja Man Singh Tomar and Bahadur Shah of Gujarat ?\n\n(a) Baiju Bawra\n(b) Tansen\n(c) Lal Kalawant\n(d) Rang Khan Kalawant"
+}

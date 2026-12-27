@@ -1,0 +1,61 @@
+{
+ "page": "Y23-p017",
+ "questions": [
+  {
+   "n": 85,
+   "before": "",
+   "text": "Which of the following are selective serotonin re-uptake inhibitors ?\n1. Escitalopram\n2. Amitriptyline\n3. Fluoxetine\n4. Sertraline\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 86,
+   "before": "",
+   "text": "Which of the following are First Rank Symptoms of acute schizophrenia?\n1. Auditory hallucinations\n2. Broadcasting of thoughts\n3. Delusional perceptions\n4. Delirium\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 87,
+   "before": "",
+   "text": "Consider the following statements regarding Wernicke-Korsakoff syndrome :\n1. It is a rare complication of chronic alcohol misuse characterised by opthalmoplegia, ataxia and delirium.\n2. There is damage to the mammillary bodies and dorsomedial nuclei of thalamus.\n3. The underlying cause is deficiency of Vitamin B12 (Cobalamin).\n4. The syndrome can also arise due to malabsorption or protracted vomiting.\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 88,
+   "before": "",
+   "text": "Which of the following are inherited causes of dementia ?\n1. Alzheimer's disease\n2. Huntington's disease\n3. Wilson's disease\n4. Punch-drunk syndrome\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

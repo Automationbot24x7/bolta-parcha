@@ -1,0 +1,117 @@
+{
+ "page": "Y20-p003",
+ "questions": [
+  {
+   "n": 8,
+   "before": "Directions for the following two (02) items :\nRead the following information and answer the two items that follow :\nA four-cylinder diesel engine of 4-stroke type has stroke to bore-stroke ratio as 1.2 and the cylinder diameter is 12 cm. Based on the indicator card, the area of 30 $cm^2$ and length as half of stroke is given. The indicator spring constant is given as $20 \\times 10^{3}$ $kN/m^2$ and engine is running at 2000 rpm.",
+   "text": "What is the mean effective pressure of the engine ?",
+   "options": {
+    "a": "$2.33 \\times 10^{5}$ $N/m^2$",
+    "b": "$4.33 \\times 10^{5}$ $N/m^2$",
+    "c": "$6.33 \\times 10^{5}$ $N/m^2$",
+    "d": "$8.33 \\times 10^{5}$ $N/m^2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 9,
+   "before": "",
+   "text": "What is the indicated power for one cylinder ?",
+   "options": {
+    "a": "22.6 kW",
+    "b": "38.4 kW",
+    "c": "41.2 kW",
+    "d": "54.5 kW"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 10,
+   "before": "",
+   "text": "A double-acting reciprocating pump has indicator diagram with area 40 $cm^2$ and length 8 cm. The bore diameter and stroke of the pump are 15 cm and 20 cm respectively. The pump motor runs at 100 rpm and the indicator spring constant is given as $1.5 \\times 10^{8}$ Pa/m. What is the power required to drive a double acting reciprocating pump ?",
+   "options": {
+    "a": "33.45 kW",
+    "b": "44.36 kW",
+    "c": "66.35 kW",
+    "d": "88.36 kW"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 11,
+   "before": "Directions for the following two (02) items :\nRead the following information and answer the two items that follow :\nFor the atmospheric air at room temperature of $30^\\circ$C and relative humidity of 60%, the saturation pressure at $30^\\circ$C is given as 0.0425 bar.",
+   "text": "What is the partial pressure of air ?",
+   "options": {
+    "a": "0.4255 bar",
+    "b": "0.6755 bar",
+    "c": "0.7895 bar",
+    "d": "0.9875 bar"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 12,
+   "before": "",
+   "text": "What is the humidity ratio ?",
+   "options": {
+    "a": "0.1606 kg/kg of dry air",
+    "b": "0.01606 kg/kg of dry air",
+    "c": "0.2606 kg/kg of dry air",
+    "d": "0.02606 kg/kg of dry air"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 13,
+   "before": "Directions for the following two (02) items :\nRead the following information and answer the two items that follow :\nA Pelton turbine is driven by two jets, generating 4.0 MW at 375 rev/min. The effective head at the nozzles is 200 m of water and the nozzle velocity coefficient, $K_N = 0.98$. The axes of the jets are tangent to a circle 1.5 m in diameter. The relative velocity of the flow across the buckets is decreased by 15 percent and the water is deflected through an angle of $150^\\circ$ neglecting bearing and windage losses.",
+   "text": "What is the Jet speed ratio ?",
+   "options": {
+    "a": "0.2798",
+    "b": "0.4798",
+    "c": "0.6798",
+    "d": "0.8798"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 14,
+   "before": "",
+   "text": "What is the runner efficiency of the Pelton turbine ?",
+   "options": {
+    "a": "62.55%",
+    "b": "76.46%",
+    "c": "86.66%",
+    "d": "92.46%"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 15,
+   "before": "",
+   "text": "The following data refers to an axial flow compressor :\n$\\beta_1 = 60^\\circ$, turning angle = $30^\\circ$, degree of reaction 50%, speed 36000 rpm, mean diameter = 140 mm, inlet pressure = 2 bar and inlet temperature = $57^\\circ$C. What is the blade mean speed ?",
+   "options": {
+    "a": "140.36 m/s",
+    "b": "263.89 m/s",
+    "c": "313.85 m/s",
+    "d": "413.85 m/s"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

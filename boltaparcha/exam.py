@@ -149,11 +149,25 @@ def _marks_add_up(questions):
             q["sure"] = False
 
 
+def _separate_footer(q):
+    """One look may put a sheet label between two copies of the final mark."""
+    match = re.search(r"(?<=[.?!])\s+([1-9]\d?)\s*\n\s*([^\n]{1,60}\s*/\s*(?:model|sample|practice|mock|question) paper)\s*\n\s*\1\s*\Z", q["text"],re.I)
+    if not match:
+        return
+    label = match[2].strip()
+    q["text"] = q["text"][:match.start()] + "\n" + match[1]
+    for d in q.get("doubts",[]):
+        if any(label in r for r in d.get("readings",[])):
+            d.update(why="a possible page footer was separated from the final mark. Please check the last line")
+            d.pop("readings",None)
+
+
 def _say_marks(questions):
     """'... control of soil erosion. 8' becomes '... (8 marks)' where a paper prints the marks behind its questions and their parts."""
     cut = {}
     for q in questions:
         if not any(q["options"].values()):
+            _separate_footer(q)
             at = [0] + [m.start() for m in re.finditer(r"(?m)^[ \t]*[(\[]\s*[a-h]\s*[)\]]", q["text"]) if m.start()] + [len(q["text"])]
             cut[id(q)] = [q["text"][a:b].strip() for a, b in zip(at, at[1:])]
     pieces = [p for ps in cut.values() for p in ps]

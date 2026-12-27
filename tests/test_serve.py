@@ -2,6 +2,15 @@
 import os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(HERE, "..", "runs")]
 import serve
+if os.name == "nt":
+    # Use the shell and cygpath from Git for Windows together. The WSL launcher
+    # also calls itself bash.exe but cannot open these native Windows paths.
+    import shutil
+    binary = shutil.which("git")
+    if binary:
+        tools = os.path.abspath(os.path.join(os.path.dirname(binary), "..", "usr", "bin"))
+        if os.path.isfile(os.path.join(tools, "cygpath.exe")):
+            os.environ["PATH"] = tools + os.pathsep + os.environ["PATH"]
 
 TWO_STEPS = '''#!/usr/bin/env bash
 set -euo pipefail

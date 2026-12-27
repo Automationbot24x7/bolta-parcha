@@ -87,7 +87,8 @@ def tidy_markup(s: str) -> str:
     s = re.sub(r"</(p|div|li|tr|h\d|table)>", "\n", s, flags=re.I)
     s = re.sub(r"</t[dh]>\s*(?=<t[dh])", " | ", s, flags=re.I)
     s = re.sub(r"</u>[ \t]*<u>", "  ", s, flags=re.I)                                  # two underlined parts side by side stay two parts
-    s = re.sub(r"</?[a-zA-Z][^<>]{0,200}>", "", s)
+    s = re.sub(r"</?(?:[ibuspaq]|[a-zA-Z][a-zA-Z0-9]+)(?:\s+[\w:-]+\s*=[^<>]{0,200})?\s*/?>", "", s)      # tags, and not $<l, m, n>$ or $<v^2>$
+    s = re.sub(r"(\$[^$\n]*?)<\s*([^<>$=,\n]{1,12}(?:,[^<>$=,\n]{1,12}){1,4}?)\s*>(?=[^$\n]*\$)", r"\1\\langle \2 \\rangle ", s)
     s = re.sub(r"(\*\*|__)(?=\S)(.+?)(?<=\S)\1", r"\2", s)
     s = re.sub(r"(?<![\w*])\*(?=\S)([^*\n]+?)(?<=\S)\*(?![\w*])", r"\1", s)
     s = re.sub(r"^\s{0,3}#{1,6}\s+", "", s, flags=re.M)
@@ -186,9 +187,19 @@ def _formula(src: str) -> str:
     return _case(s) if words else s
 
 
+_FUNCTION = re.compile(r"(?<![A-Za-z\\])(cosec|sec|cot|tan|sin|cos|log|ln) ?\$")
+
+
 def spaced(text: str):
     """Pieces of the text after clean-up, word gaps kept: [(piece, is it a formula?), ...]."""
-    s = tidy_markup(text or "")
+    s = tidy_markup(text or "").replace("\\csc", "\\cosec")
+    s = re.sub(r"\$([A-Z]{2,6})\$", r"\1", s)                       # decimal-to-$BCD$
+    if "$" in s and _FUNCTION.search(s):                           # cosec$\\theta$ - cot$\\theta$
+        cut = s.split("$")
+        for i in range(0, len(cut) - 1, 2) if len(cut) % 2 else ():
+            if m := _FUNCTION.search(cut[i] + "$"):
+                cut[i], cut[i + 1] = cut[i][:m.start()], "\\" + m[1] + " " + cut[i + 1]
+        s = "$".join(cut)
     out, last = [], 0
     for m in _MATH.finditer(s):
         out.append((_words(s[last:m.start()]), False))

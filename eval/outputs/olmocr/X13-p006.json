@@ -1,0 +1,116 @@
+{
+"text": "What do you mean by probabilistic inventory problems? Discuss the continuous case of a probabilistic inventory model with instantaneous demand and no set-up cost.\n\nLet the probability density of demand of a certain item during a day be\n\n\\[\nf(x) = \\begin{cases}\n0.1, & 0 \\leq x \\leq 10 \\\\\n0, & x > 10\n\\end{cases}\n\\]\n\nThe demand is assumed to occur with a uniform pattern during the whole day. Let the unit carrying cost of the item in inventory be ₹ 0.5 per day and the unit shortage cost be ₹ 4.5 per day. If ₹ 0.5 be the purchasing cost per unit, determine the optimum order level of the inventory.\n\n(b) प्रकार-I तथा प्रकार-II के खण्ड-वर्जित समकों (ऑँकड़ों) के आधार पर चरघातांकीय घनत्व \\( f(t) = \\lambda e^{-\\lambda t}; \\lambda > 0, t \\geq 0 \\) के लिए प्राचल के आकलन की समस्या का वर्णन कीजिए।\n\nDescribe the problem of estimation of the parameter for the exponential density \\( f(t) = \\lambda e^{-\\lambda t}; \\lambda > 0, t \\geq 0 \\) based on type-I and type-II censored data.\n\n(c) एल.पी.पी. में कृत्रिम चरों की उपयोगिता क्या है? निम्नलिखित एल.पी.पी. को हल करने के लिए कृत्रिम चर तकनीक का उपयोग कीजिए:\n\nन्यूनतमीकरण कीजिए \\( z = 12x_1 + 20x_2 \\)\nअन्तर्गत\n\\( 6x_1 + 8x_2 \\geq 100 \\)\n\\( 7x_1 + 12x_2 \\geq 120 \\)\n\\( x_1, x_2 \\geq 0 \\)\n\nWhat is the use of artificial variables in an LPP? Use the artificial variable technique to solve the following LPP:\n\nMinimize \\( z = 12x_1 + 20x_2 \\)\nsubject to \\( 6x_1 + 8x_2 \\geq 100 \\)\n\\( 7x_1 + 12x_2 \\geq 120 \\)\n\\( x_1, x_2 \\geq 0 \\)",
+"stop": "stop",
+"tokens_in": 1602,
+"tokens_out": 698,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+369,
+"}\n",
+0.863
+],
+[
+556,
+" ₹",
+0.815
+],
+[
+721,
+"-I",
+0.809
+],
+[
+755,
+"क",
+0.512
+],
+[
+756,
+"ो",
+0.388
+],
+[
+760,
+"ऑ",
+0.608
+],
+[
+761,
+"ँ",
+0.851
+],
+[
+765,
+"ो",
+0.86
+],
+[
+782,
+"घ",
+0.53
+],
+[
+796,
+" \\(",
+0.702
+],
+[
+828,
+"};",
+0.45
+],
+[
+902,
+"।",
+0.485
+],
+[
+1210,
+":\n\n",
+0.877
+],
+[
+1213,
+"न",
+0.899
+],
+[
+1217,
+"न",
+0.372
+],
+[
+1230,
+" \\(",
+0.849
+],
+[
+1253,
+")\n",
+0.526
+],
+[
+1256,
+"न",
+0.562
+],
+[
+1264,
+"\\(",
+0.683
+],
+[
+1491,
+")\n",
+0.878
+],
+[
+1503,
+" \\(",
+0.767
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nWhat do you mean by probabilistic inventory problems? Discuss the continuous case of a probabilistic inventory model with instantaneous demand and no set-up cost.\n\nLet the probability density of demand of a certain item during a day be\n\n\\[\nf(x) = \\begin{cases}\n0.1, & 0 \\leq x \\leq 10 \\\\\n0, & x > 10\n\\end{cases}\n\\]\n\nThe demand is assumed to occur with a uniform pattern during the whole day. Let the unit carrying cost of the item in inventory be ₹ 0.5 per day and the unit shortage cost be ₹ 4.5 per day. If ₹ 0.5 be the purchasing cost per unit, determine the optimum order level of the inventory.\n\n(b) प्रकार-I तथा प्रकार-II के खण्ड-वर्जित समकों (ऑँकड़ों) के आधार पर चरघातांकीय घनत्व \\( f(t) = \\lambda e^{-\\lambda t}; \\lambda > 0, t \\geq 0 \\) के लिए प्राचल के आकलन की समस्या का वर्णन कीजिए।\n\nDescribe the problem of estimation of the parameter for the exponential density \\( f(t) = \\lambda e^{-\\lambda t}; \\lambda > 0, t \\geq 0 \\) based on type-I and type-II censored data.\n\n(c) एल.पी.पी. में कृत्रिम चरों की उपयोगिता क्या है? निम्नलिखित एल.पी.पी. को हल करने के लिए कृत्रिम चर तकनीक का उपयोग कीजिए:\n\nन्यूनतमीकरण कीजिए \\( z = 12x_1 + 20x_2 \\)\nअन्तर्गत\n\\( 6x_1 + 8x_2 \\geq 100 \\)\n\\( 7x_1 + 12x_2 \\geq 120 \\)\n\\( x_1, x_2 \\geq 0 \\)\n\nWhat is the use of artificial variables in an LPP? Use the artificial variable technique to solve the following LPP:\n\nMinimize \\( z = 12x_1 + 20x_2 \\)\nsubject to \\( 6x_1 + 8x_2 \\geq 100 \\)\n\\( 7x_1 + 12x_2 \\geq 120 \\)\n\\( x_1, x_2 \\geq 0 \\)"
+}

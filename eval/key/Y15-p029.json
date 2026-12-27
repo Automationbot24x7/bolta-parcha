@@ -1,0 +1,61 @@
+{
+ "page": "Y15-p029",
+ "questions": [
+  {
+   "n": 81,
+   "before": "",
+   "text": "As per provisions of the Constitution of India, which one of the following is correct ?",
+   "options": {
+    "a": "Only Parliament has the power to legislate over a subject under the Concurrent List",
+    "b": "Both Parliament and State Legislatures have the power to legislate over a subject under the Concurrent List",
+    "c": "A legislation made under the Concurrent List by Parliament should be ratified by half of the State Legislatures so as to become a law of the country",
+    "d": "Only State Legislatures are empowered to make laws under Concurrent List"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 82,
+   "before": "",
+   "text": "Which of the following statement(s) regarding passing a law under the State List is/are correct ?\n1. Even in the sphere (State List) exclusively reserved for the States, Parliament can legislate under certain circumstances\n2. Parliament cannot legislate a subject under the State List under any circumstances\n3. A resolution supported by two-thirds of the members present and voting is required to be passed by Rajya Sabha to pass a law under the State List\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 83,
+   "before": "",
+   "text": "Which of the following statement(s) regarding promulgation of ordinance is/are correct ?\n1. President can promulgate ordinances which are of temporary duration\n2. An ordinance promulgated by the President has to be ratified by Parliament within six weeks of its re-assembly\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 84,
+   "before": "",
+   "text": "Match List I with List II and select the correct answer using the code given below the Lists :\nList I | List II\n(Name of Shifting Cultivation) | (Country)\nA. Milpa | 1. Zaire\nB. Ladang | 2. Brazil\nC. Rocca | 3. Malaysia\nD. Masole | 4. Mexico\nCode :",
+   "options": {
+    "a": "4 3 2 1",
+    "b": "4 2 3 1",
+    "c": "1 2 3 4",
+    "d": "1 3 2 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

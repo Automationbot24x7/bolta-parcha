@@ -1,7 +1,7 @@
 """Every number of this project, from one command.
 
   python evaluate.py                                      replays what the models answered (kept in eval/readings) and prints all tables.
-                                                          No graphics card, no download, about three minutes.
+                                                          Once dependencies are installed, no GPU or download is needed.
   python evaluate.py --live http://localhost:8000/v1      reads the 80 test pages again with your own server, then prints the same tables.
                                                           Needs the page pictures: python eval/get_pages.py fetches the papers from the official site.
                                                           --steps full --clean asks only the complete converter, on the clean scans.
@@ -14,8 +14,8 @@ import argparse, glob, json, os, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "eval"), os.path.join(HERE, "runs")]
-import copies, score
-from boltaparcha.convert import STEPS, convert
+import copies, score, evidence
+from boltaparcha.convert import STEPS, Plan, convert
 from boltaparcha.readings import Readings, Server
 from run_pipeline import page_list, pictures, save
 
@@ -74,42 +74,89 @@ def print_public():
 
 
 def write_readme():
-    """Put the tables that were just printed between the marks <!-- table: NAME --> and <!-- end --> of README.md."""
+    """Regenerate the evidence appendix without rewriting the narrative."""
     import re
-    path = os.path.join(HERE, "README.md"); text = open(path, encoding="utf-8").read()
+    path = os.path.join(HERE, "eval", "RESULTS.md"); text = open(path, encoding="utf-8").read()
     for name, head, lines in score.TABLES:
         rows = [head, ["---"] + ["---:"] * (len(head) - 1)] + [[re.sub(r"^  \\+ ", "&nbsp;&nbsp;+ ", str(c)) for c in x] for x in lines]
         body = "\n".join("| " + " | ".join(str(c) for c in r) + " |" for r in rows)
         text = re.sub(rf"(<!-- table: {name} -->\n).*?(<!-- end -->)", lambda m: m.group(1) + body + "\n" + m.group(2), text, flags=re.S)
-    open(path, "w", encoding="utf-8", newline="\n").write(text); print("README.md now holds these tables.")
+    open(path, "w", encoding="utf-8", newline="\n").write(text); print("eval/RESULTS.md now holds these tables.")
+
+
+def scored(which, photos, systems):
+    """Select fresh outputs explicitly. The previous score call may have been for photos."""
+    score.OUTPUTS = "outputs_photos" if photos else "outputs"
+    pages = score.load_set(which)
+    for name in ("windows", "chrome", "windows_cols", "tesseract", "olmocr"):
+        if all(score.load_output(name, p) is not None for p, _ in pages):
+            systems.append(name)
+    return score.main(["--only", ",".join(systems)] + ["--photos"] * photos +
+                      (["--" + which] if which != "test" else []))
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__)
     ap.add_argument("--live", help="address of a server with Patram, for example http://localhost:8000/v1"); ap.add_argument("--model", default="patram", help="its name on that server")
     ap.add_argument("--pages", default=os.path.join(HERE, "data", "pages"), help="folder with the page pictures (only for --live)")
-    ap.add_argument("--readme", action="store_true", help="also write the tables into README.md"); ap.add_argument("--errors"); ap.add_argument("--photos", action="store_true"); ap.add_argument("--practice", action="store_true"); ap.add_argument("--others", action="store_true", help="only the second set: 20 pages of other exams, most of them answered in writing")
+    ap.add_argument("--readme", action="store_true", help="also write the tables into eval/RESULTS.md"); ap.add_argument("--errors"); ap.add_argument("--photos", action="store_true"); ap.add_argument("--practice", action="store_true"); ap.add_argument("--others", action="store_true", help="only the second set: 20 pages of other exams, most of them answered in writing"); ap.add_argument("--fresh", action="store_true", help="only the fresh set: 24 pages of new papers")
     ap.add_argument("--steps", help="with --live: only these steps, separated by commas, for example plain,full"); ap.add_argument("--clean", action="store_true", help="with --live: leave out the pages made to look like photos")
+    ap.add_argument("--json", help="write counts, costs and tables to this file")
+    ap.add_argument("--no-copies", action="store_true", help="skip the separate damaged-copy experiment")
+    ap.add_argument("--require-complete", action="store_true", help="fail if release evidence is missing")
     a = ap.parse_args()
     if a.errors:
-        return score.main(["--errors", a.errors] + ["--photos"] * a.photos + ["--practice"] * a.practice + ["--others"] * a.others)
-    t, which = time.time(), "practice" if a.practice else "others" if a.others else "test"
-    models = sorted(os.path.basename(d.rstrip("/\\")) for d in glob.glob(os.path.join(READ, "*", "")))
-    if a.live:
-        models = ["live"]
-        for photos in (False, True)[: 1 if a.clean else 2]:
-            replay(which, photos, Server(a.live, a.model, threads=8), a.pages, "live", [p for p in STEPS if not a.steps or p.name in a.steps.split(",")])
-    else:
-        for m in models:
-            for photos in (False, True):                       # the smaller versions of the model ran the complete converter only
-                replay(which, photos, model=m, steps=[p for p in STEPS if m == "patram" or p.name == "full"])
-    for photos in (False, True)[: 1 if a.others or a.live and a.clean else 2]:
-        score.main(["--photos"] * photos + ["--practice"] * a.practice + ["--others"] * a.others)
-    if which == "test" and not a.live and os.path.exists(os.path.join(READ, "patram", "others.jsonl")):
-        replay("others", False, steps=[p for p in STEPS if p.name in ("plain", "full")])
-        score.main(["--others"])
-    if which == "test" and not a.live:
-        print_speed(); print_public(); copies.main()
+        which = "practice" if a.practice else "others" if a.others else "fresh" if a.fresh else "test"
+        model, _, step = a.errors.partition("_")
+        if model in ("patram","patram-4bit"):
+            plans = [p for p in [*STEPS, Plan("review")] if p.name==step]
+            if not plans or not replay(which,a.photos,model=model,steps=plans):
+                ap.error("No saved readings for this step and set.")
+        return score.main(["--errors", a.errors] + ["--photos"] * a.photos + ["--practice"] * a.practice + ["--others"] * a.others + ["--fresh"] * a.fresh)
+    t, which = time.time(), "practice" if a.practice else "others" if a.others else "fresh" if a.fresh else "test"
+    full = which == "test" and not a.live
+    sets = [(which, False)]
+    if which in ("test","practice") and not (a.live and a.clean):
+        sets.append((which,True))
+    if full:
+        sets.extend([("fresh",False),("others",False)])
+    results = {}
+    score.TABLES.clear()
+    for subset, photos in sets:
+        steps = [p for p in STEPS if subset in ("test","practice") or p.name in ("plain","full")]
+        if a.live:
+            done = replay(subset, photos, Server(a.live, a.model, threads=8), a.pages, "live",
+                          [Plan() if p.name=="full" else p for p in steps if not a.steps or p.name in a.steps.split(",")])
+            if not done:
+                ap.error("No matching steps were run.")
+        else:
+            done = replay(subset, photos, steps=steps + [Plan("review")])
+            done += replay(subset, photos, model="patram-4bit", steps=[STEPS[-1]])
+        rows = scored(subset,photos,done)
+        if not a.live and subset != "practice":
+            results["photos" if photos else subset] = evidence.record(subset,rows)
+    report = {}
+    if full:
+        report = evidence.report(results)
+        print_speed()
+        print_public()
+        if not a.no_copies:
+            copies.main()
+    if a.require_complete:
+        if not full or a.no_copies or len(results)!=4:
+            ap.error("Run the full offline evaluation for a release check.")
+        for subset, d in results.items():
+            missing = set(evidence.READERS) - set(d["systems"])
+            if missing:
+                raise ValueError(f"{subset}: missing {missing}")
+        if not any("Patram" in r["name"] for r in on_file("public.json")["systems"]):
+            raise ValueError("Patram benchmark is missing")
+        assert len(next(lines for k,h,lines in score.TABLES if k=="copies"))==len(copies.COPIES)
+    if a.json:
+        report["sets"] = results
+        report["tables"] = {k: [h,*lines] for k,h,lines in score.TABLES}
+        with open(a.json,"w",encoding="utf8") as f:
+            json.dump(report,f,ensure_ascii=False,indent=2,allow_nan=False)
     print(f"All tables printed in {time.time() - t:.0f} s.")
     if a.readme:
         write_readme()

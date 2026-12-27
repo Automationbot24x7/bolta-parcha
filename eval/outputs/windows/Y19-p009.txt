@@ -1,0 +1,75 @@
+34. The Indian Standard (IS) code used for
+design of prestressed concrete is
+(a) IS 4326 : 2013
+(b) IS 3920 : 2012
+(c) IS 6512 : 2013
+(d) IS 1343 : 2012
+35. Which one of the following state-
+ments is NOT correct related to the
+earthquake resistant design ?
+(a) Overall depth of a beam should
+not be greater than one-fourth of
+the clear span
+(b) The percentage tensile reinforce-
+ment should not exceed
+(c) The reinforcement resisting posi-
+tive moments at a joint face must
+be less than half the negative
+moment reinforcement
+(d) The width to depth ratio should be
+more than 0•30 to avoid lateral
+instability
+36. Consider the following statements
+related to isolation concepts in earth-
+quake resistant design :
+1. Development of shock-isolation
+concepts are generally applied to
+earthquake resistant structures.
+2. The shock-isolation concept is
+a radical departure from current
+seismic design practice.
+3. The successful implementation
+of shock-isolation concept will
+ensure the simplification in the
+design of tall reinforced concrete
+structures
+37.
+38.
+39.
+Which of the above statements are
+correct ?
+(a) 1 and 2 only
+(b) 2 and 3 only
+(c) 1 and 3 only
+(d) 1, 2 and 3
+Dozer primarily is
+(a) a pushing unit
+(b) a lifting unit
+(c) a digging unit
+(d) a pulling unit
+The process of breaking a major
+project into its major and sub systems
+and discrete activities which can be
+identified easily is called
+(a) Line of balance technique
+(b) Work break system
+(c) Milestone chart technique
+(d) PERT technique
+Which one of the following statements
+is NOT correct in respect of stages of
+construction ?
+(a)
+(b)
+(c)
+(d)
+9
+Conceptual stage is before study
+and evaluation
+is after
+Construction stage
+tendering stage
+Design stage is after tendering
+stage
+Study and evaluation stage is
+before design stage
+A - PKL-D-CVL

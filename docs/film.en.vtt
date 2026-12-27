@@ -1,0 +1,189 @@
+WEBVTT
+
+1
+00:00:00.500 --> 00:00:02.502
+[Screen reader] This PDF is inaccessible.
+
+2
+00:00:02.552 --> 00:00:06.522
+This is a scanned exam paper, the way a blind candidate gets it.
+
+3
+00:00:06.542 --> 00:00:11.381
+[Screen reader] C3Hg  plus x02  right arrow  3C02  plus 4H20
+
+4
+00:00:11.531 --> 00:00:14.781
+An eight became a g. And water became H twenty.
+
+5
+00:00:15.181 --> 00:00:19.661
+India's civil service commission has over 2,000 old papers online.
+
+6
+00:00:19.701 --> 00:00:21.921
+We opened 59, picked at random.
+
+7
+00:00:21.961 --> 00:00:23.751
+58 have no text at all.
+
+8
+00:00:24.001 --> 00:00:26.941
+A big practice site has typed the popular exams.
+
+9
+00:00:26.981 --> 00:00:28.911
+Most of these papers, it has not.
+
+10
+00:00:31.411 --> 00:00:34.901
+Bolta Parcha. The exam paper that speaks.
+
+11
+00:00:36.851 --> 00:00:39.241
+Give it the scan, or photos of the pages.
+
+12
+00:00:41.391 --> 00:00:45.521
+You get back one file: a practice exam that a screen reader understands.
+
+13
+00:00:45.971 --> 00:00:48.353
+[Screen reader] Question 6. Heading level 2.
+
+14
+00:00:48.393 --> 00:00:55.165
+[Screen reader] Propane burns completely in oxygen: C 3 H 8 plus x O 2 gives 3 C O 2 plus 4 H 2 O.
+
+15
+00:00:55.215 --> 00:00:58.365
+The same screen reader. Now it says what is printed.
+
+16
+00:00:58.715 --> 00:01:02.195
+Or the page reads itself, and you answer with one key.
+
+17
+00:01:02.235 --> 00:01:04.985
+The clock adds the extra time you are entitled to.
+
+18
+00:01:05.635 --> 00:01:10.435
+The reading is done by Patram, the open document model from BharatGen.
+
+19
+00:01:10.475 --> 00:01:12.465
+But we never trust one answer.
+
+20
+00:01:12.915 --> 00:01:15.675
+Every page is read twice, in two ways.
+
+21
+00:01:15.715 --> 00:01:17.655
+Column by column, told what to look for.
+
+22
+00:01:17.695 --> 00:01:19.925
+And the whole page, with one plain sentence.
+
+23
+00:01:20.875 --> 00:01:24.805
+The Hindi page prints the same numbers, so we ask for those too.
+
+24
+00:01:25.755 --> 00:01:27.535
+Then we measure the ink.
+
+25
+00:01:27.575 --> 00:01:30.065
+Print that brought back no words is read again.
+
+26
+00:01:31.115 --> 00:01:33.555
+Here, one reading lost a minus sign.
+
+27
+00:01:33.595 --> 00:01:37.265
+So the place is cut out, enlarged, and read again. Then they vote.
+
+28
+00:01:38.515 --> 00:01:40.435
+The worst mistake looks right.
+
+29
+00:01:40.475 --> 00:01:44.155
+On this bad copy, the model did not read the question. It solved it.
+
+30
+00:01:44.195 --> 00:01:45.445
+The x became 5.
+
+31
+00:01:45.795 --> 00:01:49.505
+But the Hindi page still says x. So the exam gives a warning.
+
+32
+00:01:49.705 --> 00:01:55.457
+[Screen reader] Not sure. In the text of the question the English page has 5, and the Hindi page has x.
+
+33
+00:01:56.907 --> 00:02:02.777
+Does it work? 451 questions, from 40 official papers, every word compared.
+
+34
+00:02:03.127 --> 00:02:07.587
+What Chrome reads out of the scan is right for 35 out of 100.
+
+35
+00:02:07.627 --> 00:02:10.477
+62 are wrong, and nothing tells you which.
+
+36
+00:02:11.327 --> 00:02:14.687
+Patram, asked once for the whole page: 97.
+
+37
+00:02:14.727 --> 00:02:16.597
+2 are wrong, and nothing says so.
+
+38
+00:02:17.547 --> 00:02:23.377
+With Bolta Parcha, one single question of all 451 is wrong without a warning.
+
+39
+00:02:23.627 --> 00:02:29.217
+And on 24 new papers, that nobody had looked at before: five of 133.
+
+40
+00:02:30.067 --> 00:02:33.947
+A library or a school converts a paper once, on one graphics card.
+
+41
+00:02:33.987 --> 00:02:36.747
+That takes 15 minutes and 13 rupees.
+
+42
+00:02:36.787 --> 00:02:39.097
+The file then works offline, for everyone.
+
+43
+00:02:39.847 --> 00:02:42.567
+It cannot read papers printed only in Hindi yet.
+
+44
+00:02:42.607 --> 00:02:45.057
+And a drawing is described, not shown.
+
+45
+00:02:45.407 --> 00:02:49.047
+The code, the tests and every answer of the model are open.
+
+46
+00:02:49.087 --> 00:02:50.877
+Anyone can run the numbers again.
+
+47
+00:02:51.377 --> 00:02:54.847
+Bolta Parcha. Old papers, open to everyone.

@@ -1,0 +1,36 @@
+{
+"text": "SECTION C\n\nAnswer any four out of the following six questions in about 300 words each:\n20×4=80\n\nQ11. State the policy implications of Phillips curve and explain the dilemma faced by the policy-makers. Discuss how the government can contribute to economic stability. 20\n\nQ12. Discuss the 'development of underdevelopment' thesis by Frank and Amin. Is the thesis seeded in the Marxian framework of capitalism? Substantiate. 20\n\nQ13. (a) What was the rationale behind the development of endogenous growth models?\n(b) Use a basic model of endogenous growth to exhibit its superiority over the exogenous growth model. 6+14\n\nQ14. Examine the importance of the latest issues addressed by G-20. What role and responsibilities does G-20 have in today's world? 20\n\nQ15. State and explain the H-O theorem and factor-price equalisation theorem. Explain how the prevalence of Factor Intensity Reversal would result in the rejection of both theorems. 20\n\nQ16. (a) Following Baumol-Tobin approach, find out the transaction demand for money and examine its interest rate sensitivity.\n(b) Show and interpret that such a transaction demand for money is homogeneous of degree zero in real income and rate of interest. 15+5",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 321,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+195,
+":\n",
+0.477
+],
+[
+199,
+"×",
+0.678
+],
+[
+374,
+".",
+0.732
+],
+[
+396,
+" '",
+0.863
+],
+[
+618,
+"?\n",
+0.725
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION C\n\nAnswer any four out of the following six questions in about 300 words each:\n20×4=80\n\nQ11. State the policy implications of Phillips curve and explain the dilemma faced by the policy-makers. Discuss how the government can contribute to economic stability. 20\n\nQ12. Discuss the 'development of underdevelopment' thesis by Frank and Amin. Is the thesis seeded in the Marxian framework of capitalism? Substantiate. 20\n\nQ13. (a) What was the rationale behind the development of endogenous growth models?\n(b) Use a basic model of endogenous growth to exhibit its superiority over the exogenous growth model. 6+14\n\nQ14. Examine the importance of the latest issues addressed by G-20. What role and responsibilities does G-20 have in today's world? 20\n\nQ15. State and explain the H-O theorem and factor-price equalisation theorem. Explain how the prevalence of Factor Intensity Reversal would result in the rejection of both theorems. 20\n\nQ16. (a) Following Baumol-Tobin approach, find out the transaction demand for money and examine its interest rate sensitivity.\n(b) Show and interpret that such a transaction demand for money is homogeneous of degree zero in real income and rate of interest. 15+5"
+}

@@ -1,0 +1,89 @@
+{
+ "page": "Y05-p015",
+ "questions": [
+  {
+   "n": 38,
+   "before": "",
+   "text": "If $\\tan\\alpha + \\tan\\beta = 1 - \\tan\\alpha.\\tan\\beta$, where $\\tan\\alpha.\\tan\\beta \\ne 1$, then which of the following is one of the values of $(\\alpha + \\beta)$ ?",
+   "options": {
+    "a": "$\\frac{\\pi}{6}$",
+    "b": "$\\frac{\\pi}{4}$",
+    "c": "$\\frac{\\pi}{3}$",
+    "d": "$\\frac{\\pi}{2}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 39,
+   "before": "",
+   "text": "If $(1 + \\tan\\theta)(1 + \\tan 9\\theta) = 2$, then what is the value of $\\tan(10\\theta)$ ?",
+   "options": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "Infinite"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 40,
+   "before": "",
+   "text": "What is the value of $\\sin 0^\\circ + \\sin 10^\\circ + \\sin 20^\\circ + \\sin 30^\\circ + ... + \\sin 360^\\circ$ ?",
+   "options": {
+    "a": "$-1$",
+    "b": "0",
+    "c": "1",
+    "d": "2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 41,
+   "before": "",
+   "text": "Consider all the subsets of the set $A = \\{1, 2, 3, 4\\}$. How many of them are supersets of the set $\\{4\\}$ ?",
+   "options": {
+    "a": "6",
+    "b": "7",
+    "c": "8",
+    "d": "9"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 42,
+   "before": "",
+   "text": "Consider the following statements in respect of two non-empty sets $A$ and $B$ :\n1. $x \\notin (A \\cup B) \\Rightarrow x \\notin A$ or $x \\notin B$\n2. $x \\notin (A \\cap B) \\Rightarrow x \\notin A$ and $x \\notin B$\nWhich of the above statements is/are correct ?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 43,
+   "before": "",
+   "text": "Consider the following statements in respect of two non-empty sets $A$ and $B$ :\n1. $A \\cup B = A \\cap B$ iff $A = B$\n2. $A \\Delta B = \\varphi$ iff $A = B$\nWhich of the above statements is/are correct ?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "page": "Y24-p015",
+ "questions": [
+  {
+   "n": 66,
+   "before": "",
+   "text": "Which of the following are risk factors for Pelvic Inflammatory Disease (PID)?\n1. Use of contraceptive pills\n2. IUD use\n3. Genetic predisposition\n4. Sexually active teenagers\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "2, 3 and 4",
+    "c": "1, 3 and 4",
+    "d": "1, 2 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 67,
+   "before": "",
+   "text": "Which of the following are symptoms of genital tuberculosis?\n1. Postmenopausal bleeding\n2. Infertility\n3. Chronic pelvic pain\n4. Oligomenorrhoea\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 68,
+   "before": "",
+   "text": "Which one of the following is correct regarding choriocarcinoma?",
+   "options": {
+    "a": "Vaginal bleeding is the commonest presenting symptom",
+    "b": "About 20–30% of patients with molar pregnancies develop choriocarcinoma",
+    "c": "Primary site of involvement is fallopian tube",
+    "d": "Highly resistant tumour to chemotherapy"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "",
+   "text": "Which of the following are favourable factors in prognosis of ovarian malignancy?\n1. Older age group\n2. Well-differentiated tumour\n3. Smaller tumour volume\n4. Absence of ascites\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 70,
+   "before": "",
+   "text": "Which one of the following drugs is most effective in the treatment of gestational trophoblastic neoplasia?",
+   "options": {
+    "a": "Cisplatin",
+    "b": "Methotrexate",
+    "c": "Gemcitabine",
+    "d": "None of the above"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

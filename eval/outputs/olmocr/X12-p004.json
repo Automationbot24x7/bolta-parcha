@@ -1,0 +1,21 @@
+{
+"text": "Q8. (a) Name the two phases of tree improvement. As a tree breeder, how do you use these two phases simultaneously to meet the short-term demand of wood based industries and the long-term demand of establishing seed orchards for a given tree species.\n\n(b) Explain the concept of sustainable development. Discuss in brief the agenda for sustainable development.\n\n(c) What are pedogenic processes? Explain the important processes of soil formation.",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 119,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+113,
+" (",
+0.768
+],
+[
+359,
+".\n\n",
+0.739
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nQ8. (a) Name the two phases of tree improvement. As a tree breeder, how do you use these two phases simultaneously to meet the short-term demand of wood based industries and the long-term demand of establishing seed orchards for a given tree species.\n\n(b) Explain the concept of sustainable development. Discuss in brief the agenda for sustainable development.\n\n(c) What are pedogenic processes? Explain the important processes of soil formation."
+}

@@ -1,0 +1,21 @@
+{
+"text": "(c) Define the following with respect to the compression process in a centrifugal compressor:\n\n(i) Isentropic compression efficiency\n\n(ii) Slip\n\n(iii) Pressure coefficient or Loading coefficient\n\n(iv) Power input factor\n\nAlso establish a relationship amongst them.",
+"stop": "stop",
+"tokens_in": 1694,
+"tokens_out": 82,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+202,
+":\n\n",
+0.735
+],
+[
+205,
+"(i",
+0.875
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n(c) Define the following with respect to the compression process in a centrifugal compressor:\n\n(i) Isentropic compression efficiency\n\n(ii) Slip\n\n(iii) Pressure coefficient or Loading coefficient\n\n(iv) Power input factor\n\nAlso establish a relationship amongst them."
+}

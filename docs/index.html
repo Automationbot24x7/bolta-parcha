@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolta Parcha | Take a practice exam by ear</title>
+<meta name="description" content="One scanned paper becomes a keyboard-accessible, offline practice exam with spoken maths, written answers and reading warnings.">
+<style>
+@font-face{font-family:Next;src:url(font.woff2) format('woff2');font-weight:200 800;font-display:swap}
+:root{--gold:#ffc41c;--ink:#111214;--milk:#f7f5ee;--dim:#505155; --bars:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath fill='%23ffc20e' d='M0 0h48v48H0z'/%3E%3Cg%3E%3Crect x='4' y='3' width='6' height='42' rx='3' fill='%23a87400'/%3E%3Crect x='3' y='2' width='6' height='42' rx='3' fill='%23ffd95c'/%3E%3Crect x='16' y='3' width='6' height='42' rx='3' fill='%23a87400'/%3E%3Crect x='15' y='2' width='6' height='42' rx='3' fill='%23ffd95c'/%3E%3Crect x='28' y='3' width='6' height='42' rx='3' fill='%23a87400'/%3E%3Crect x='27' y='2' width='6' height='42' rx='3' fill='%23ffd95c'/%3E%3Crect x='40' y='3' width='6' height='42' rx='3' fill='%23a87400'/%3E%3Crect x='39' y='2' width='6' height='42' rx='3' fill='%23ffd95c'/%3E%3C/g%3E%3Cpath d='M0 47.5h48M47.5 0v48' stroke='%23b98200'/%3E%3C/svg%3E");
+ --dots:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Cpath fill='%23ffc20e' d='M0 0h48v48H0z'/%3E%3Cg fill='%23a87400'%3E%3Ccircle cx='9' cy='9' r='5'/%3E%3Ccircle cx='25' cy='9' r='5'/%3E%3Ccircle cx='41' cy='9' r='5'/%3E%3Ccircle cx='9' cy='25' r='5'/%3E%3Ccircle cx='25' cy='25' r='5'/%3E%3Ccircle cx='41' cy='25' r='5'/%3E%3Ccircle cx='9' cy='41' r='5'/%3E%3Ccircle cx='25' cy='41' r='5'/%3E%3Ccircle cx='41' cy='41' r='5'/%3E%3C/g%3E%3Cg fill='%23ffd95c'%3E%3Ccircle cx='8' cy='8' r='5'/%3E%3Ccircle cx='24' cy='8' r='5'/%3E%3Ccircle cx='40' cy='8' r='5'/%3E%3Ccircle cx='8' cy='24' r='5'/%3E%3Ccircle cx='24' cy='24' r='5'/%3E%3Ccircle cx='40' cy='24' r='5'/%3E%3Ccircle cx='8' cy='40' r='5'/%3E%3Ccircle cx='24' cy='40' r='5'/%3E%3Ccircle cx='40' cy='40' r='5'/%3E%3C/g%3E%3Cpath d='M0 47.5h48M47.5 0v48' stroke='%23b98200'/%3E%3C/svg%3E")}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--milk);color:var(--ink);font:500 1.16rem/1.48 Next,Verdana,sans-serif}
+a,button{color:inherit;font-weight:750;text-underline-offset:.19em}
+button{font:inherit;font-weight:720;cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible+span,summary:focus-visible,[tabindex]:focus-visible{outline:4px solid #2464fa;outline-offset:5px;box-shadow:0 0 0 5px white}
+a:hover{text-decoration-thickness:3px}p{max-width:65ch;margin:.7em 0}
+.skip,.sr,input[type=radio]{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.skip:focus{clip-path:none;width:auto;height:auto;z-index:5;background:white;color:black;padding:1em;left:10px;top:10px}
+.wrap{width:min(73rem,90%);margin:auto}
+header,.top,footer{background:var(--ink);color:var(--milk)}
+header .wrap,nav,.brand,.meta,.links,.slide,.plays, .row{display:flex;align-items:center;flex-wrap:wrap}
+header .wrap,.meta,.row{justify-content:space-between;gap:.6em}
+header .wrap{padding:1.15rem 0;border-bottom:1px solid #505152}
+.brand{gap:1.05rem;font-size:1.6rem;font-weight:800;letter-spacing:-.04em}
+.brand svg{width:8.6rem;height:auto;border-left:1px solid #686868;padding-left:.95rem}
+nav{gap:1.7rem;font-size:1rem}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.top{position:relative;isolation:isolate}
+.hero{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:clamp(3.4rem,6vw,6.4rem) 0 clamp(4.5rem,7vw,7.5rem)}
+h1,h2,h3{font-weight:800;line-height:1.02;letter-spacing:-.045em;margin:0;text-wrap:balance}
+h1{font-size:clamp(4rem,6.15vw,5.8rem);letter-spacing:-.055em;line-height:.95}
+em{font-style:normal;color:var(--gold)}
+.top .intro{font-size:clamp(1.15rem,1.6vw,1.45rem);max-width:37ch;color:#dddcd7;margin:1.55rem 0 2rem}
+.links{gap:1rem 1.5rem}.go{display:inline-flex;gap:1rem;align-items:center;justify-content:center;background:var(--gold);color:#121212;text-decoration:none;padding:.9rem 1.3rem;font-size:1.16rem;border-radius:4px;font-weight:800}
+.go:after{content:"→";font-size:1.6rem;line-height:1}
+.go:hover{background:white}
+.track{position:absolute;bottom:0;background:var(--bars) repeat-x;background-size:2.25rem;height:2.25rem;left:0;right:0}
+.track:after{content:"";position:absolute;right:calc(50% - min(36.5rem,45vw));width:6.75rem;top:0;height:100%;background:var(--dots);background-size:2.25rem}
+.sheet{position:relative;padding:1.65rem 2rem 1.5rem;background:var(--milk);color:var(--ink);box-shadow:0 2px 0 #d1d0ca}
+.sheet:before,.sheet:after{content:"";position:absolute;inset:1% 0 0;background:#c4c1b7;transform:rotate(3.8deg);z-index:-1}
+.sheet:after{transform:rotate(-2deg);background:#e9e6dd}
+.meta,.eyebrow{font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-weight:790}
+.meta{border-bottom:1px solid #a8a8a2;padding-bottom:.7rem;margin-bottom:1.4rem}
+.sheet h2{font-size:clamp(1.55rem,2.2vw,2.05rem);letter-spacing:-.03em}
+.formula{font:normal clamp(1.45rem,2.6vw,2.2rem)/1.36 Georgia,serif;letter-spacing:-.03em;margin:.65em 0}
+mark{background:var(--gold);padding:0 .08em}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+legend{padding:0;font-weight:650}
+.answers{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin-top:.6rem}
+.answers span{display:flex;align-items:center;justify-content:center;gap:.75rem;padding:.52rem .3rem;border:1.5px solid var(--ink);cursor:pointer;font-weight:700;background:white}
+.answers b{font-size:.92rem;color:var(--dim)}
+.answers span:hover{background:#fff0b9}
+input:checked+span{background:var(--ink);color:white}input:checked+span b{color:var(--gold)}
+#response{margin:.5rem 0 .9rem;font-size:.96rem;min-height:1.5em}
+.plays{gap:.6rem}
+.plays button{font-size:1rem;flex:1 1 auto;border:none;background:#e3e1db;border-radius:3px;display:flex;gap:.55em;align-items:center;justify-content:center;padding:.83rem .55rem}
+.plays button:last-child{background:var(--gold)}
+.plays button:before{display:block;content:'';width:0;height:0;border:.43rem solid transparent;border-left:.69rem solid currentColor;border-right:0}
+.plays button[aria-pressed=true]:before{border:0;background:currentColor;width:.8rem;height:.8rem}
+.plays button:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+details{margin-top:.85em;font-size:1rem}summary{cursor:pointer;font-weight:680}
+.sheet details p{font-size:.96rem}
+.block{padding:4.6rem 0;border-bottom:1px solid #bcbdb7}
+h2{font-size:clamp(2.35rem,4.3vw,3.8rem)}h3{font-size:1.7rem;letter-spacing:-.02em}
+.eyebrow{margin:0 0 1rem;display:flex;align-items:center;gap:.75em}
+.eyebrow:before{content:"";width:1.65rem;height:1.65rem;background:var(--dots);background-size:contain}
+.cols,.split{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.split{align-items:center}.cols{margin-top:2.1rem}
+.cols>div{border-top:3px solid var(--ink);padding:1.35rem 0}
+.cols p{font-size:1.1rem}
+.cols h3{margin-bottom:.55em}
+.split img{width:100%;height:auto;display:block}
+.row{align-items:baseline}
+.small,small{font-size:1rem;color:var(--dim)}
+.tables{margin:1.35rem 0 .8rem;overflow:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:1.06rem;line-height:1.25}
+th,td{border-bottom:1px solid #c5c5bf;text-align:right;padding:.8rem;min-width:5.5rem}th:first-child{text-align:left;min-width:10.1rem}th{font-weight:700}
+thead{background:var(--ink);color:white}tr.best{background:#ffe18a;font-weight:800}td small{font-size:.94rem}
+#dataset{font:inherit;font-weight:720;padding:.6rem .8rem;background:white;color:var(--ink);border:2px solid;border-radius:3px;max-width:100%}
+.how{background:white}.how img{mix-blend-mode:multiply}
+footer{padding:3.5rem 0;font-size:1rem}footer a{color:var(--gold)}
+@media(max-width:960px){.hero{grid-template-columns:.9fr 1fr;gap:4%}.sheet{padding:1.35rem}.answers span{gap:.35rem}.links{gap:1rem}.plays button{font-size:.95rem}.brand svg{width:7.5rem}h1{font-size:clamp(3rem,5.65vw,4.2rem)}.formula{font-size:clamp(1.32rem,2.65vw,1.7rem)}}
+@media(max-width:760px){.hero,.cols,.split{grid-template-columns:1fr;gap:2.4rem}.hero{padding:2.5rem 0 5.5rem}.block{padding:3.2rem 0}.cols{gap:1rem}.sheet{margin:0 1%;padding:1.35rem 1.18rem}.brand{font-size:1.4rem}.brand svg{width:7.7rem}h1{font-size:clamp(3.4rem,13.8vw,5.5rem)}.top .intro{margin:1.25rem 0;font-size:1.15rem}.links{font-size:1.08rem}.go{font-size:1.06rem;padding:.83rem 1rem}.formula{font-size:clamp(1.24rem,5.9vw,2rem)}.meta{font-size:.75rem}.plays button{padding:.9rem .35rem}.answers{gap:.35rem}nav{gap:1.2rem}.sheet:before{transform:rotate(2deg)}.sheet:after{transform:rotate(-1deg)}.row{align-items:start}.block h2{margin-bottom:.2rem}.cols>div{padding:1.2rem 0}}
+@media(max-width:520px){nav{font-size:.95rem;gap:1.2rem}header .wrap{gap:.9rem}.brand{width:100%}.plays{display:grid;grid-template-columns:1fr}.links{gap:1rem}.answers span{font-size:1.05rem}}
+@media(forced-colors:active){.answers input:checked+span,.plays button{outline:2px solid}.plays button:before{forced-color-adjust:none}}
+</style>
+</head>
+<body>
+<header><a class="skip" href="sample.html">Skip to the offline exam</a><div class="wrap">
+<div class="brand">Bolta Parcha<svg aria-hidden="true" viewBox="0 0 11169 1807"><rect x="0" y="700" width="11169" height="135" fill="#ffc41c"/><path fill="#ffc41c" d="M21 808L1204 808L1204 1309Q1177 1369 1113 1411L779 1168Q794 1168 810 1168Q882 1168 949 1174Q1016 1181 1079 1193L1050 940Q966 923 890 916Q815 908 714 908Q434 908 288 1014Q141 1120 141 1318L141 1328Q141 1530 296 1640Q452 1750 726 1750Q872 1750 966 1721Q1060 1692 1114 1642Q1167 1592 1193 1531L1204 1531L1204 1807L1588 1807L1588 808L1888 808L1888 1807L2272 1807L2272 808L3806 808L3806 978Q3784 968 3756 962Q3720 953 3670 953Q3559 953 3481 1004Q3403 1055 3374 1150L3365 1150Q3334 1054 3246 1002Q3157 949 3000 949Q2770 949 2642 1065Q2513 1181 2513 1378Q2513 1508 2570 1614Q2626 1720 2726 1807L3162 1807L3162 1800Q3044 1692 2978 1600Q2911 1509 2911 1403Q2911 1328 2948 1287Q2984 1246 3054 1246Q3122 1246 3152 1282Q3182 1318 3187 1392L3200 1586L3561 1586L3574 1390Q3579 1316 3609 1282Q3639 1248 3702 1248Q3747 1248 3777 1270Q3795 1282 3806 1302L3806 1807L4190 1807L4190 808L5376 808L5376 990L4974 990Q4694 990 4562 1102Q4431 1213 4431 1398Q4431 1514 4481 1617Q4531 1720 4625 1807L5048 1807Q4944 1700 4886 1610Q4829 1521 4829 1437Q4829 1358 4880 1319Q4930 1280 5033 1280L5376 1280L5376 1807L5760 1807L5760 808L6060 808L6060 1807L6444 1807L6444 808L6651 808L6650 797L20 797ZM7051 808L7224 808L7224 1095Q7224 1342 7356 1463Q7487 1584 7713 1584Q7892 1584 7982 1515Q8072 1446 8102 1341L8115 1341L8115 1807L8499 1807L8499 808L9894 808L9894 1307Q9868 1364 9797 1400Q9713 1442 9559 1442Q9403 1442 9344 1414Q9286 1385 9286 1332L9286 1328Q9286 1293 9308 1272Q9330 1250 9377 1238Q9424 1227 9498 1225L9724 1218L9724 942L8717 942L8717 1223L8964 1223L9067 1219L9067 1227Q8976 1248 8934 1299Q8891 1350 8891 1426L8891 1433Q8891 1575 9030 1660Q9169 1745 9416 1745Q9566 1745 9661 1713Q9756 1681 9808 1626Q9860 1572 9881 1503L9894 1503L9894 1807L10278 1807L10278 808L10578 808L10578 1807L10962 1807L10962 808L11169 808L11168 797L7050 797ZM8115 808L8115 1145Q8096 1198 8037 1238Q7971 1282 7858 1282Q7728 1282 7668 1226Q7608 1170 7608 1027L7608 808ZM555 1224L904 1475Q864 1479 819 1479Q662 1479 584 1442Q506 1406 506 1330L506 1323Q506 1261 555 1224ZM6630 547L6630 541L2225 541Q2190 512 2134 466Q2070 412 1993 347Q1916 282 1838 216Q1760 151 1694 96Q1629 41 1591 9L1085 9L1085 50L1299 221Q1379 284 1442 331Q1505 378 1566 414Q1628 449 1700 476Q1772 504 1869 529L1869 541L0 541L0 547L6630 547ZM7030 547L11148 547L11148 541L10891 541Q10814 512 10778 478Q10738 442 10738 395L10738 390Q10738 340 10782 312Q10825 285 10919 285Q10960 285 11002 289Q11045 293 11092 303L11053 27Q10986 12 10926 6Q10865 0 10794 0Q10576 0 10467 78Q10358 156 10358 284L10358 289Q10358 383 10417 441Q10476 499 10595 531L10595 541L7030 541L7030 547Z"/></svg></div>
+<nav aria-label="Main"><a href="#practice">Practice</a><a href="https://automationbot24x7.github.io/bolta-parcha/film.html">Film</a><a href="#method">How it works</a><a href="#results">Results</a><a href="https://github.com/Automationbot24x7/bolta-parcha">Code</a></nav>
+</div></header>
+<main>
+<section class="top" aria-labelledby="hero">
+<div class="wrap hero">
+<div>
+<h1 id="hero">Take an exam<br><em>by ear.</em></h1>
+<p class="intro">Turn a scanned question paper into one offline file. Hear the maths, answer by keyboard and pick up where you left off.</p>
+<div class="links"><a class="go" href="sample.html">Start the exam</a><a href="written.html">Try written answers</a></div>
+</div>
+<div class="sheet">
+<div class="meta"><span>Model paper</span><span>Question 06</span></div>
+<h2>Propane burns completely in oxygen.</h2>
+<p class="formula" aria-hidden="true">C₃H₈ + <mark><i>x</i></mark>O₂ → 3CO₂ + 4H₂O</p>
+<p class="sr">C 3 H 8 plus x O 2 gives 3 C O 2 plus 4 H 2 O.</p>
+<fieldset><legend>What is the value of <i>x</i>?</legend><div class="answers"><label><input type="radio" name="option" value="a"><span><b>A</b>3</span></label><label><input type="radio" name="option" value="b"><span><b>B</b>4</span></label><label><input type="radio" name="option" value="c"><span><b>C</b>5</span></label><label><input type="radio" name="option" value="d"><span><b>D</b>7</span></label></div></fieldset>
+<p role="status" id="response">Choose an option to check your answer.</p>
+<div class="plays"><button aria-pressed="false" data-sound="today.mp3">Hear the scan</button><button aria-pressed="false" data-sound="now.mp3">Hear the exam</button></div>
+<details><summary>Read both transcripts</summary>
+<p><b>Scan with automatic text recognition</b><br>This PDF is inaccessible. C3Hg plus x02 right arrow 3C02 plus 4H20.</p>
+<p><b>Bolta Parcha</b><br>Question 6. Heading level 2. Propane burns completely in oxygen. C 3 H 8 plus x O 2 gives 3 C O 2 plus 4 H 2 O.</p>
+<p>Recorded examples using the speech engine of NVDA. <a href="question6.jpg">See the printed question</a>.</p></details>
+</div>
+</div>
+<div class="track" aria-hidden="true"></div>
+</section>
+<section class="block wrap" id="practice" aria-labelledby="practice-title">
+<p class="eyebrow">The practice room</p>
+<h2 id="practice-title">One conversion. As many attempts as you like.</h2>
+<p>Of 59 commission papers we could open in a random sample, 58 had no text layer. A school or library can convert a scan once with Patram. A candidate only needs a browser with a screen reader or an installed English voice.</p>
+<div class="cols">
+<div><h3><a href="sample.html">General ability and maths</a></h3><p>Use your screen reader or choose “Read it to me”. In voice mode, press Q, 6, Enter to jump to the chemistry question. F explores the formula. End opens the finish prompt.</p><a href="sample.html" download>Save the exam offline</a></div>
+<div><h3><a href="written.html">Water and the environment</a></h3><p>Hear the parts and marks. Press Enter to write, Escape to return, then move with the arrow keys. Finish to save answers as a text file on this device.</p><a href="written.html" download>Save the written paper</a></div>
+</div>
+<p class="small">Both are original model papers. These files run locally. The demo uses saved output and does not upload your documents.</p>
+</section>
+<div class="how"><section class="block wrap split" id="method" aria-labelledby="method-title">
+<div><p class="eyebrow">When reading becomes solving</p>
+<h2 id="method-title">The model gave away the answer.</h2>
+<p>On a faint copy of the chemistry question, Patram changed <i>x</i> into 5. The Hindi version still had <i>x</i>. The student needs to hear that disagreement before answering.</p>
+<p>Bolta Parcha compares two readings, checks numbers against the facing Hindi page and measures ink left unexplained. It enlarges suspect regions and asks Patram again.</p>
+<a href="check.html">Open the reading warning</a>
+</div>
+<div><img loading="lazy" src="step3.jpg" alt="Facing Hindi and English versions of the model paper with matching terms underlined." width="960" height="540">
+<p class="small">The candidate can save a list of readings to check with a reader. It leaves out their answers.</p></div>
+</section></div>
+<section id="results" class="wrap block" aria-labelledby="results-title">
+<p class="eyebrow">The evidence</p><h2 id="results-title">What changed for the listener?</h2>
+<p>On 131 items from mostly written papers, 2 errors went unflagged with Bolta Parcha versus 10 with one pass of Patram. On the 133 new multiple-choice questions both missed 5 without warning. One pass got more questions right.</p>
+<div class="row"><label for="dataset"><b>Compare readings</b></label><select id="dataset"><option value="set-others">Mostly written papers</option><option value="set-fresh">New multiple-choice papers</option><option value="set-test">Earlier papers after repairs</option><option value="set-photos">Simulated phone photos</option></select></div>
+<div id="tables"><div class="panel" id="set-others"><div class="tables" tabindex="0" role="region" aria-label="Mostly written papers"><table>
+    <caption>Mostly written papers · 131 items from 20 papers</caption><thead><tr><th scope="col">Reader</th><th scope="col">Match the key</th><th scope="col">Silent errors</th><th scope="col">Warnings</th><th scope="col">Wrong and warned</th></tr></thead><tbody><tr><th scope="row">Windows OCR</th><td>78 (59.5%)</td><td>52</td><td>0</td><td>0</td></tr><tr><th scope="row">Chrome</th><td>73 (55.7%)</td><td>57</td><td>0</td><td>0</td></tr><tr><th scope="row">olmOCR 2</th><td>121 (92.4%)</td><td>9</td><td>0</td><td>0</td></tr><tr><th scope="row">Patram once</th><td>120 (91.6%)</td><td>10</td><td>0</td><td>0</td></tr><tr class="best"><th scope="row">Bolta Parcha, frozen</th><td>126 (96.2%)</td><td>2</td><td>19</td><td>1</td></tr><tr><th scope="row">4-bit, frozen</th><td>122 (93.1%)</td><td>2</td><td>27</td><td>6</td></tr><tr><th scope="row">After audit</th><td>126 (96.2%)</td><td>1</td><td>27</td><td>2</td></tr></tbody></table></div>
+    <p class="small">Of the 131 items, 117 required written answers. On the separate marks test the frozen system placed 81 of 97 correctly, versus 89 for one pass. The “After audit” row incorporates repairs made after seeing errors. Use the frozen rows to compare readers.</p></div><div class="panel" id="set-fresh"><div class="tables" tabindex="0" role="region" aria-label="New multiple-choice papers"><table>
+    <caption>New multiple-choice papers · 133 items from 24 papers</caption><thead><tr><th scope="col">Reader</th><th scope="col">Match the key</th><th scope="col">Silent errors</th><th scope="col">Warnings</th><th scope="col">Wrong and warned</th></tr></thead><tbody><tr><th scope="row">Windows OCR</th><td>16 (12.0%)</td><td>113</td><td>0</td><td>0</td></tr><tr><th scope="row">Chrome</th><td>53 (39.8%)</td><td>75</td><td>0</td><td>0</td></tr><tr><th scope="row">olmOCR 2</th><td>125 (94.0%)</td><td>8</td><td>0</td><td>0</td></tr><tr><th scope="row">Patram once</th><td>127 (95.5%)</td><td>5</td><td>0</td><td>0</td></tr><tr class="best"><th scope="row">Bolta Parcha, frozen</th><td>126 (94.7%)</td><td>5</td><td>1</td><td>1</td></tr><tr><th scope="row">4-bit, frozen</th><td>126 (94.7%)</td><td>4</td><td>6</td><td>2</td></tr><tr><th scope="row">After audit</th><td>127 (95.5%)</td><td>3</td><td>6</td><td>2</td></tr></tbody></table></div>
+    <p class="small">The page text score missed 99 extra question numbers on one page. After the audit, layout checks removed them. The “After audit” row incorporates repairs made after seeing errors. Use the frozen rows to compare readers.</p></div><div class="panel" id="set-test"><div class="tables" tabindex="0" role="region" aria-label="Earlier papers after repairs"><table>
+    <caption>Earlier papers after repairs · 451 items from 40 papers</caption><thead><tr><th scope="col">Reader</th><th scope="col">Match the key</th><th scope="col">Silent errors</th><th scope="col">Warnings</th><th scope="col">Wrong and warned</th></tr></thead><tbody><tr><th scope="row">Windows OCR</th><td>105 (23.3%)</td><td>339</td><td>0</td><td>0</td></tr><tr><th scope="row">Chrome</th><td>159 (35.3%)</td><td>280</td><td>0</td><td>0</td></tr><tr><th scope="row">olmOCR 2</th><td>444 (98.4%)</td><td>6</td><td>0</td><td>0</td></tr><tr><th scope="row">Patram once</th><td>436 (96.7%)</td><td>8</td><td>0</td><td>0</td></tr><tr class="best"><th scope="row">Bolta Parcha, frozen</th><td>441 (97.8%)</td><td>1</td><td>13</td><td>4</td></tr><tr><th scope="row">4-bit, frozen</th><td>437 (96.9%)</td><td>3</td><td>22</td><td>4</td></tr><tr><th scope="row">After audit</th><td>441 (97.8%)</td><td>1</td><td>14</td><td>4</td></tr></tbody></table></div>
+    <p class="small">These pages were used for repairs. They show how the checks work on familiar material. The “After audit” row incorporates repairs made after seeing errors. Use the frozen rows to compare readers.</p></div><div class="panel" id="set-photos"><div class="tables" tabindex="0" role="region" aria-label="Simulated phone photos"><table>
+    <caption>Simulated phone photos · 451 items from 40 papers</caption><thead><tr><th scope="col">Reader</th><th scope="col">Match the key</th><th scope="col">Silent errors</th><th scope="col">Warnings</th><th scope="col">Wrong and warned</th></tr></thead><tbody><tr><th scope="row">Windows OCR</th><td>71 (15.7%)</td><td>374</td><td>0</td><td>0</td></tr><tr><th scope="row">Chrome</th><td>146 (32.4%)</td><td>288</td><td>0</td><td>0</td></tr><tr><th scope="row">olmOCR 2</th><td>440 (97.6%)</td><td>8</td><td>0</td><td>0</td></tr><tr><th scope="row">Patram once</th><td>431 (95.6%)</td><td>13</td><td>0</td><td>0</td></tr><tr class="best"><th scope="row">Bolta Parcha, frozen</th><td>436 (96.7%)</td><td>2</td><td>24</td><td>7</td></tr><tr><th scope="row">4-bit, frozen</th><td>429 (95.1%)</td><td>1</td><td>43</td><td>16</td></tr><tr><th scope="row">After audit</th><td>436 (96.7%)</td><td>2</td><td>25</td><td>7</td></tr></tbody></table></div>
+    <p class="small">These pages were used for repairs. They show how the checks work on familiar material. The “After audit” row incorporates repairs made after seeing errors. Use the frozen rows to compare readers.</p></div></div>
+<p class="small">A match means the text, choices and directions agree with the AI-assisted reference on the page. A silent error is a substantive mismatch with no warning. A warning can also appear on matching text. Small slips, drawings, marks and question placement are reported separately or excluded.</p>
+<p><a href="https://github.com/Automationbot24x7/bolta-parcha#evidence">Methods, costs and failure cases</a> · <a href="https://automationbot24x7.github.io/bolta-parcha/film.html">Watch the film (2:56)</a> · <a href="film-transcript.html">Film transcript</a></p>
+</section>
+<section class="wrap block" aria-labelledby="own">
+<p class="eyebrow">For libraries and schools</p><h2 id="own">Convert a paper</h2>
+<div class="cols">
+<div><h3>Start with a permitted scan</h3><p>Use numbered questions in English. The notebook starts the model, converts the written example and lets you choose a PDF or photos. Model access and a GPU are required for new documents.</p><a href="https://github.com/Automationbot24x7/bolta-parcha/blob/main/notebooks/try_it.ipynb">Open the notebook</a></div>
+<div><h3>Know the limits</h3><p>When all readings agree on the same mistake, there may be no warning. Hindi is used for cross-checks only. Descriptions of drawings may be wrong. No blind person has tested it yet.</p><a href="nvda-log.html">Read the screen reader test log</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p><b>Bolta Parcha</b> is built on BharatGen Patram 1.5 7B. Independent of all examination bodies. For practice only.</p>
+<p><a href="https://github.com/Automationbot24x7/bolta-parcha">Source and reproduction guide</a> · <a href="https://github.com/Automationbot24x7/bolta-parcha/blob/main/WRITEUP.pdf">Two-page report</a></p></div></footer>
+<script>
+const select = document.querySelector('#dataset');
+function update(){document.querySelectorAll('.panel').forEach(el=>el.hidden=el.id!==select.value)}
+select.addEventListener('change',update);update();
+const statusLine=document.querySelector('#response');
+document.querySelectorAll('.answers input').forEach(el=>el.onchange=()=>{
+ statusLine.textContent=el.value==='c'?'Correct. Ten oxygen atoms require five O₂ molecules.':'Try again. Count the oxygen atoms on the right.';
+});
+let active;
+function stop(){ if(active){active.audio.pause();active.button.setAttribute('aria-pressed','false');active=null;} }
+document.querySelectorAll('.plays button').forEach(button=>button.onclick=()=>{
+ const repeat=active?.button===button;stop();if(repeat)return;
+ const audio=new Audio(button.dataset.sound);
+ active={audio,button};button.setAttribute('aria-pressed','true');
+ audio.onended=()=>{if(active?.audio===audio)stop()};
+ audio.play().catch(()=>{if(active?.audio===audio){stop();statusLine.textContent='Audio unavailable. Both transcripts are below.';}});
+});
+window.addEventListener('pagehide',stop);
+</script></body></html>

@@ -16,7 +16,7 @@ from boltaparcha.readings import Readings
 
 
 def page_list(which):
-    d = json.load(open(os.path.join(ROOT, "eval", {"practice": "devset.json", "others": "others.json"}.get(which, "testset.json")), encoding="utf-8"))
+    d = json.load(open(os.path.join(ROOT, "eval", {"practice": "devset.json", "others": "others.json", "fresh": "fresh.json"}.get(which, "testset.json")), encoding="utf-8"))
     return [Page(f"{p['id']}-p{x['en']:03d}", f"{p['id']}-p{x['hi']:03d}" if x.get("hi") else None, both=x.get("both", False)) for p in d["papers"] for x in p["drawn"]]
 
 
@@ -43,7 +43,7 @@ def save(results, folder):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--model", required=True); ap.add_argument("--pages", required=True); ap.add_argument("--out", required=True)
-    ap.add_argument("--set", default="practice", choices=["practice", "test", "others"])
+    ap.add_argument("--set", default="practice", choices=["practice", "test", "fresh", "others"])
     ap.add_argument("--also", default="", help="extra plans: all looks twice at every question")
     ap.add_argument("--photos", action="store_true"); ap.add_argument("--cap", type=float, default=0, help="most megapixels of a picture"); ap.add_argument("--only", default="", help="run only these steps, for example full")
     from engine import add_settings, gpu_info, reader

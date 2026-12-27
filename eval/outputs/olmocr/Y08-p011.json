@@ -1,0 +1,51 @@
+{
+"text": "PART - B\n\n51. A thin disc and a thin ring, both have mass M and radius R. Both rotate about axes through their center of mass and are perpendicular to their surfaces at the same angular velocity. Which of the following is true?\n\n(a) The ring has higher kinetic energy\n(b) The disc has higher kinetic energy\n(c) The ring and the disc have the same kinetic energy\n(d) Kinetic energies of both the bodies are zero since they are not in linear motion\n\n52. Let there be an object having some chemicals in it. It starts moving with a uniform velocity v and a chemical reaction starts happening. In this case, which of the following statement/s is/are correct?\n\n1. Chemical reactions happening in the system cannot change the velocity v of the center of mass of the object.\n2. Chemical reactions happening in the system cannot change kinetic energy of the particles inside with respect to the center of mass of object.\n\nSelect the correct answer using the code given below:\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n53. In which of the following phenomena do heat waves travel along a straight line with the speed of light?\n(a) Thermal conduction\n(b) Thermal convection\n(c) Thermal radiation\n(d) Both, thermal conduction and radiation\n\n54. Which one of the following statements regarding Ohm’s law is not correct?\n(a) Ohm’s law is an assumption that current through a conductor is always directly proportional to the potential difference applied to it.\n(b) A conducting device obeys Ohm’s law when the resistance of a device is independent of magnitude and polarity of applied potential difference.\n(c) A conducting material obeys Ohm’s law when the resistance of material is independent of the magnitude and direction of applied electric field.\n(d) All homogeneous materials obey Ohm’s law irrespective of whether the field is within range or strong.\n\n55. When a ball bounces off the ground, which of the following changes suddenly?\n(Assume no loss of energy to the floor)\n(a) Its speed\n(b) Its momentum\n(c) Its kinetic energy\n(d) Its potential energy",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 486,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+114,
+" -",
+0.856
+],
+[
+336,
+"?\n\n",
+0.531
+],
+[
+875,
+".\n",
+0.761
+],
+[
+1075,
+":\n",
+0.613
+],
+[
+1243,
+"?\n",
+0.705
+],
+[
+1412,
+"’s",
+0.696
+],
+[
+1421,
+" not",
+0.896
+],
+[
+2053,
+"?\n",
+0.566
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nPART - B\n\n51. A thin disc and a thin ring, both have mass M and radius R. Both rotate about axes through their center of mass and are perpendicular to their surfaces at the same angular velocity. Which of the following is true?\n\n(a) The ring has higher kinetic energy\n(b) The disc has higher kinetic energy\n(c) The ring and the disc have the same kinetic energy\n(d) Kinetic energies of both the bodies are zero since they are not in linear motion\n\n52. Let there be an object having some chemicals in it. It starts moving with a uniform velocity v and a chemical reaction starts happening. In this case, which of the following statement/s is/are correct?\n\n1. Chemical reactions happening in the system cannot change the velocity v of the center of mass of the object.\n2. Chemical reactions happening in the system cannot change kinetic energy of the particles inside with respect to the center of mass of object.\n\nSelect the correct answer using the code given below:\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n53. In which of the following phenomena do heat waves travel along a straight line with the speed of light?\n(a) Thermal conduction\n(b) Thermal convection\n(c) Thermal radiation\n(d) Both, thermal conduction and radiation\n\n54. Which one of the following statements regarding Ohm’s law is not correct?\n(a) Ohm’s law is an assumption that current through a conductor is always directly proportional to the potential difference applied to it.\n(b) A conducting device obeys Ohm’s law when the resistance of a device is independent of magnitude and polarity of applied potential difference.\n(c) A conducting material obeys Ohm’s law when the resistance of material is independent of the magnitude and direction of applied electric field.\n(d) All homogeneous materials obey Ohm’s law irrespective of whether the field is within range or strong.\n\n55. When a ball bounces off the ground, which of the following changes suddenly?\n(Assume no loss of energy to the floor)\n(a) Its speed\n(b) Its momentum\n(c) Its kinetic energy\n(d) Its potential energy"
+}

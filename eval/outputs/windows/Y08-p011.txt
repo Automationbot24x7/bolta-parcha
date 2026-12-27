@@ -1,0 +1,89 @@
+PART -B
+A thin disc and a thin ring, both have mass M 53.
+51.
+and radius R. Both rotate about axes through
+their center of mass and are perpendicular to
+their surfaces at the same angular velocity.
+Which of the following is true ?
+52.
+(II-A)
+In which of the following phenomena do heat
+waves travel along a straight line with the
+speed of light ?
+(a)
+(b)
+(c)
+(d)
+The ring has higher kinetic energy
+The disc has higher kinetic energy
+The ring and the disc have the same
+kinetic energy
+Kinetic energies of both the bodies are
+zero since they are not in linear motion
+(a)
+(b)
+(c)
+(d)
+Thermal conduction
+Thermal convection
+Thermal radiation
+Both, thermal conduction and radiation
+54.
+Which one of the following statements
+regarding Ohm's law is not correct ?
+Let there be an object having some chemicals
+in it. It starts moving with a uniform velocity
+v and a chemical reaction starts happening. In
+this case, which of the following statement/s
+is/are correct ?
+1.
+2.
+Chemical reactions happening in the
+system cannot change the velocity v of
+the center of mass of the object.
+Chemical reactions happening in the
+system cannot change kinetic energy of
+the particles inside with respect to the
+center of mass of object.
+55.
+(a)
+(b)
+(c)
+(d)
+Ohm's law is an assumption that
+current through a conductor is always
+directly proportional to the potential
+difference applied to it.
+A conducting device obeys Ohm's law
+when the resistance of a device is
+independent of magnitude and polarity
+of applied potential difference.
+A conducting material obeys Ohm's law
+when the resistance of material is
+independent of the magnitude and
+direction of applied electric field.
+All homogeneous materials obey Ohm's
+law irrespective of whether the field is
+within range or strong.
+Select the correct answer using the code given
+below :
+When a ball bounces off the ground, which of
+the following changes suddenly ?
+(Assume no loss of energy to the floor)
+(a)
+(b)
+(c)
+(d)
+I only
+2 only
+Both 1 and 2
+Neither 1 nor 2
+(a)
+(b)
+(c)
+(d)
+Its speed
+Its momentum
+Its kinetic energy
+Its potential energy
+BEM-U-TAG

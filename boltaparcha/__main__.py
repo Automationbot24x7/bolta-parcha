@@ -5,7 +5,7 @@
 The model runs behind any server with the usual chat interface (see README for the one command that starts it).
 Everything it answers is kept in <output>.readings.jsonl, so a second run without --server gives the same exam again.
 """
-import argparse, json, os, sys, time
+import argparse, hashlib, json, os, re, sys, time
 from dataclasses import replace
 
 from PIL import Image, ImageOps
@@ -35,6 +35,38 @@ def pictures(path):
         from .pdf import pages, picture
         found = (picture(p) for p in pages(path))
     return [half for img in found for half in booklet(img)]
+
+
+def fingerprint(path):
+    """Bind a CLI replay to the bytes of this paper, including the order of a photo folder."""
+    files = ([os.path.join(path, name) for name in sorted(os.listdir(path)) if name.lower().endswith(PICTURES)]
+             if os.path.isdir(path) else [path])
+    if not files:
+        raise ValueError("No pictures found. Choose a PDF or a folder of numbered page images.")
+    digest = hashlib.sha256()
+    for file in files:
+        with open(file, "rb") as f:
+            digest.update(hashlib.file_digest(f, "sha256").digest())
+    return digest.hexdigest()
+
+
+def checked_book(paper, base, server, model):
+    path = base + ".readings.jsonl"
+    stamp = base + ".source.json"
+    identity = {"sha256": fingerprint(paper), "model": model}
+    if os.path.isfile(path):
+        if not os.path.isfile(stamp):
+            raise ValueError("This output has readings without a source fingerprint. Choose a new -o file and use --server.")
+        with open(stamp, encoding="utf8") as f:
+            if json.load(f) != identity:
+                raise ValueError("This output belongs to a different paper or model. Choose a new -o file so the readings stay separate.")
+    elif server is None:
+        raise ValueError("No saved readings for this output. Start Patram and pass --server, or use the sample command in README.md.")
+    else:
+        os.makedirs(os.path.dirname(os.path.abspath(path)),exist_ok=True)
+        with open(stamp, "w", encoding="utf8") as f:
+            json.dump(identity, f)
+    return Readings(path, server)
 
 
 def page_numbers(text, last):
@@ -130,6 +162,21 @@ def _in_writing_too(pages, answers):
     return [replace(p, written=True) for p in pages if asked[p.name] and p.name not in sure + choice] if len(sure) > max(1, 2 * len(choice)) else []
 
 
+def remove_overlap(questions):
+    """A crop can repeat the stem, then the previous question, then the full stem.
+    Require both printed numbers, answer labels and an exact repeated prefix.
+    """
+    for q in questions:
+        n = q.get("printed") or q["n"]
+        if not isinstance(n,int) or n<=1 or not q.get("doubts"):
+            continue
+        text = q["text"]
+        dup = re.search(rf"(?ms)\A(.{{30,}}?)\n{n-1}\.\s+.*?^\(a\).*?^\(b\).*?^{n}\.\s+(\1.*)\Z",text)
+        if dup:
+            q["text"] = dup[2]
+            q.setdefault("witness",[]).append("Removed overlapping print from the preceding question.")
+
+
 def make_exam(images, readings, plan=Plan(), only=None, title="Practice exam", minutes=120, minus="1/3", log=lambda *a: None):
     """images: all pages of the paper. Returns (exam, facts about the run)."""
     t = time.time()
@@ -150,6 +197,7 @@ def make_exam(images, readings, plan=Plan(), only=None, title="Practice exam", m
     hindi = {k for k in map(number, filter(None, layout.twins.values()))} if isinstance(layout.twins, dict) else set()
     follows = lambda a, b: all(k in hindi for k in range(a + 1, b))      # no page is missing in between
     questions = join_pages([{"page": k, "questions": result[k]["questions"], "follows": i > 0 and follows(chosen[i - 1], k)} for i, k in enumerate(chosen)])
+    remove_overlap(questions)
     facts = {"pages": len(images), "read": chosen, "without_questions": [k for k in result if k not in chosen], "only_hindi": layout.only_hindi if chosen and not all(layout.twins.values()) else [],
              "twins": layout.twins, "questions": len(questions), "not_sure": [q["n"] for q in questions if q.get("doubts")],
              "looks": len(readings.known) - before, "seconds": round(time.time() - t, 1)}
@@ -206,11 +254,24 @@ def main():
     ap.add_argument("--pages", help="for example 2-9,12"); ap.add_argument("--threads", type=int, default=4)
     ap.add_argument("--check-all", action="store_true", help="read every question twice, not only the doubtful ones")
     a = ap.parse_args()
-    images = pictures(a.paper)
     base = os.path.splitext(a.out)[0]
-    readings = Readings(base + ".readings.jsonl", Server(a.server, a.model, a.key, a.threads) if a.server else None)
+    if not 1 <= a.minutes <= 600:
+        ap.error("Choose a practice time between 1 and 600 minutes.")
+    try:
+        readings = checked_book(a.paper, base, Server(a.server, a.model, a.key, a.threads) if a.server else None, a.model)
+        images = pictures(a.paper)
+        selected = page_numbers(a.pages, len(images))
+        if not selected or min(selected)<1 or max(selected)>len(images):
+            raise ValueError(f"Choose pages between 1 and {len(images)}.")
+    except (ValueError, OSError) as exc:
+        ap.error(str(exc))
     title = a.title or os.path.splitext(os.path.basename(a.paper))[0].replace("_", " ").replace("-", " ")
-    exam, facts = make_exam(images, readings, Plan(look_again="all") if a.check_all else Plan(), page_numbers(a.pages, len(images)), title, a.minutes, a.minus, log=lambda *x: print(*x, file=sys.stderr))
+    try:
+        exam, facts = make_exam(images, readings, Plan(look_again="all") if a.check_all else Plan(), selected, title, a.minutes, a.minus, log=lambda *x: print(*x, file=sys.stderr))
+    except KeyError as exc:
+        ap.error(f"Replay is incomplete. Use --server with the same paper to fill gaps. {exc}")
+    except (RuntimeError,ValueError) as exc:
+        ap.error(str(exc))
     if not exam["questions"]:
         sys.exit(nothing_found(facts))
     os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)

@@ -1,0 +1,100 @@
+Directions for the following two (02) items :
+Read the following information and answer the
+two items that follow :
+A four-cylinder diesel engine of 4-stroke type has
+stroke to bore-stroke ratio as and the cylinder
+diameter is 12 cm. Based on the indicator card,
+the area of 30 cm2 and length as half of stroke is
+given. The indicator spring constant is given as
+20 x 103 kN/m2 and engine is running at 2000 rpm.
+12.
+What is the humidity ratio ?
+(a)
+(b)
+(c)
+(d)
+0•1606 kg/kg of dry air
+0•01606 kg/kg of dry air
+0•2606 kg/kg of dry air
+0•02606 kg/kg of dry air
+8.
+9.
+10.
+i,Vhat is the mean effective pressure of the
+engine ?
+(a) 2-33 x 105 N/m2
+(b) 4-33 x 105 N/m2
+(c) 6-33 x 105 N/m2
+(d) 8-33 x 105 N/m2
+What is the indicated power for one cylinder ?
+(a) 22-6 kW
+(b) 38-4 kW
+(c) 41-2 kW
+(d) 54-5 kW
+A double-acting reciprocating pump has
+indicator diagram with area 40 cm2 and
+length 8 cm. The bore diameter and stroke of
+the pump are 15 cm and 20 cm respectively.
+The pump motor runs at 100 rpm and the
+indicator spring constant is given as
+16 x 10 Pa/m. is the power required to
+drive a double acting reciprocating pump ?
+(a) 33-45 kW
+(b) 44-36 kW
+(c) 66-35 kW
+(d) 88-36 kW
+Directions for the following two (02) items :
+Read the following information and answer the
+two items that follow :
+A Pelton turbine is driven by two jets, generating
+MW at 375 rev/min. The effective head at the
+nozzles is 200 m of water and the nozzle velocity
+coefficient, KN = 0•98. The axes of the jets are
+tangent to a circle m in diameter. The relative
+velocity of the flow across the buckets is decreased
+by 15 percent and the water is deflected through an
+angle of 1500 neglecting bearing and windage
+losses.
+13.
+14.
+15.
+Directions for the following two (02) items :
+Read the following information and answer the
+two items that follow ;
+For the atmospheric air at room temperature of
+300C and relative humidity of 60%, the saturation
+pressure at 300C is given as 0•0425 bar.
+11. is the partial pressure of air ?
+(a) 0•4255 bar
+(b) 0•6755 bar
+(c) 0-7895 bar
+(d) 0-9875 bar
+MNGY-D-MCH
+What is the Jet speed ratio ?
+(a) 0-2798
+(b) 0-4798
+(c) 0-6798
+(d) 0-8798
+What is the runner effciency of the Pelton
+turbine ?
+(a) 62-55%
+(b) 76-46%
+(c) 86-66%
+(d) 92-46%
+The following data refers to an axial flow
+compressor :
+= 300, degree Of
+600, turning angle
+ßl =
+reaction 50%, speed 36000 rpm, mean
+diameter = 140 mm, inlet pressure = 2 bar
+and inlet temperature = 57 OC. What is the
+blade mean speed ?
+(a)
+(b)
+(c)
+(d)
+140-36 m/s
+263-89 mis
+313-85 m/s
+413-85 m/s

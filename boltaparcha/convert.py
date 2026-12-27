@@ -27,7 +27,7 @@ from .parts import settle_parts, with_drawings_of, with_marks_of
 from .places import above, in_words, marks_of, on_twin, places_of, runs_on
 from .readings import Look, Readings, drive
 from .settle import alike, held, settle
-from .split import after_instructions, from_layout, in_writing, one_form, shared_from, split_questions, tail, without_foot
+from .split import NEW_STRIP, _TALK, after_instructions, from_layout, in_writing, one_form, shared_from, split_questions, tail, without_foot
 
 
 @dataclass(frozen=True)
@@ -45,6 +45,7 @@ class Plan:
     warn: bool = True             # tell the student what is not sure
     side: int = 0                 # enlarge the first look so that its shorter side has this many pixels
     close_side: int = 1000        # the same for a close look
+    retain_conflicts: bool = True  # after voting, keep high-consequence disagreements audible
 
 
 _FIRST = dict(twice=False, hindi=False, count_print=False, look_again="no", hesitation=False, figures=False, warn=False)
@@ -54,7 +55,7 @@ STEPS = [Plan("plain", prompt="plain", area="page", **_FIRST),
          Plan("hindi", twice=False, count_print=False, look_again="no", hesitation=False, figures=False),
          Plan("print", twice=False, look_again="no", hesitation=False, figures=False),
          Plan("twice", look_again="no", hesitation=False, figures=False),
-         Plan("full")]
+         Plan("full", retain_conflicts=False)]  # original evaluation, before the error audit
 
 UNREAD, DIFFER, HESITATED = "something printed here was not read", "the readings differ", "the model hesitated"
 OTHERWISE = "the second reading of the page has something else"
@@ -79,6 +80,25 @@ class Page:
         return prompt + (P.BOTH if self.both else "") + (P.FIRST if self.first and prompt in (P.TEXT_PAGE, P.TEXT_COLUMN) else "")
 
 
+def _runaway(answers, second, geometry):
+    """A short strip can produce dozens of invented numbered questions.
+
+    Only fall back when page numbers agree with margin count and the much longer
+    answer is cut off or repeatedly emits unreadable placeholders.
+    """
+    if not second or min(second)<1 or len(second)!=len(geometry["spots"]):
+        return False
+    numbered={spot[0] for spot in geometry["spots"]}
+    if not any(i not in numbered and (a.get("stop")=="length" or a["text"].count("[unclear]")>=8)
+               and len(re.findall(r"(?m)^\s*\d{1,3}[.)]\s+\S",a["text"]))>max(15,3*len(second))
+               for i,a in enumerate(answers)):
+        return False
+    # A plausible number count alone is insufficient. Require each stem in a different,
+    # normally completed crop that actually has question numbers in its margin.
+    supported="\n".join(a["text"] for i,a in enumerate(answers) if i in numbered and ended(a))
+    return all(held(q["text"],supported)>=0.8 for q in second.values())
+
+
 def read_page(page: Page, plan: Plan, readings: Readings):
     """The flow of one page (see readings.drive). Returns {"questions": [...]}."""
     geometry = readings.geometry(page.name)
@@ -93,6 +113,10 @@ def read_page(page: Page, plan: Plan, readings: Readings):
     whole = [Look(page.name, P.PLAIN_ENGLISH if page.both else P.PLAIN, _half(page, geometry), plan.side)] if plan.twice else []
     first_look = yield [Look(page.name, ask, b, plan.side) for b in boxes] + whole
     first_look, plain = first_look[:len(boxes)], first_look[len(boxes):]
+    original = first_look
+    whole_text = plain[0]["text"] if plain else ""
+    if len(boxes) > 1 and plain:
+        first_look = _without_inventions(first_look, plain[0]["text"], geometry)
     written = page.written or any(in_writing(a["text"]) for a in [*first_look, *plain]) or _in_words(plain)      # parts to be answered in writing, or options? Both readings follow one answer
     none = not page.first and bool(plain) and any(_NO_CHOICE.search(a["text"]) for a in first_look) and not split_questions([a["text"] for a in first_look]) and len(split_questions(plain[0]["text"])) > 1
     written = written or none                                     # the model itself says that this page has no questions with options, and the plain reading shows questions
@@ -101,11 +125,17 @@ def read_page(page: Page, plan: Plan, readings: Readings):
         first_look, plain, ask = [{**a, "text": (t := without_foot(a["text"], True)), "low": [x for x in a.get("low") or [] if x[0] < len(t)]} for a in plain], first_look, whole[0].prompt
     second = _second(page, plain, written)
     again = plan.look_again != "no"
+    if plan.retain_conflicts and again and not led and _runaway(original,second,geometry):
+        reason="the column reading repeated invented questions. Check this whole-page reading"
+        return _finish([{**q, "witness":[], "gap":False, "doubts":[{"part":"text","why":reason}]}
+                        for q in second.values()],plan)
     if again and not all(map(ended, first_look)):
         first_look = yield from _in_halves(page, plan, ask, boxes, geometry, first_look)
     if page.first:
         first_look, geometry = _without_instructions(first_look, geometry)
-    texts = [a["text"] for a in first_look]
+    texts = [_TALK.sub("", a["text"]) for a in first_look]
+    if len(boxes) > 1 and not written and geometry["spots"]:
+        texts = [NEW_STRIP + t if i and t.strip() and not any(s[0] == i for s in geometry["spots"]) else t for i, t in enumerate(texts)]
     questions = _split(texts, written)
     geometry = _one_mark_each(first_look, geometry) if written else geometry
     if led and not page.first and questions and questions[0]["n"] is None and questions[0]["text"].strip():
@@ -140,7 +170,21 @@ def read_page(page: Page, plan: Plan, readings: Readings):
     if led:                                                       # what the other reading numbered anew is no second reading of the question with that number
         mine = {q["n"]: _all_of(q) for q in questions}
         second = {n: s for n, s in second.items() if n in mine and max(held(_all_of(s), mine[n]), held(mine[n], _all_of(s))) > 0.6}
-    late += only_there(questions, second, places)
+    numbers = [q["n"] for q in questions if q["n"] is not None]
+    if numbers and second and not set(numbers) & set(second) and len(second) == len(geometry["spots"]) != len(numbers):
+        questions = [{"doubts": [], "witness": [], "gap": False, **second[n]} for n in sorted(second)]      # the first look lost its way (it took statements for questions); the print has as many numbers as the plain reading
+        late, alone = [], [(n, spot[0]) for n, spot in zip(sorted(second), sorted((s[0], s[2]) for s in geometry["spots"]))]
+    else:
+        alone = only_there(questions, second, places, geometry)
+    late += alone
+    for q in questions:
+        if q["n"] in second:
+            _names_away(q, second[q["n"]])
+            if any(q["n"] == n + 1 and n in second and held(_all_of(second[n]), q["before"]) > 0.85 for n, _ in alone):
+                q["before"] = second[q["n"]]["before"]                # it held the question that has a place of its own now
+            top, _, rest = second[q["n"]]["before"].strip().partition("\n")
+            if q["before"].strip() and len(top.split()) < 5 and bare(rest) == bare(q["before"]):
+                q["before"] = second[q["n"]]["before"]                # a heading like "Passage", cut in two by the edge between two columns
     questions = _end_from_before(page, questions, second) + questions
     if late:
         for n, c in late:                                         # so that places_of knows their column
@@ -163,11 +207,14 @@ def read_page(page: Page, plan: Plan, readings: Readings):
             twin = {n + off: r for n, r in twin.items()} if off and len(twin) == len(mine) else {}
             twin = twin if set(twin) == mine else {}
             there = {n: n - off for n in twin}
+        clash = [{p for p, *_ in against_twin(q, twin[q["n"]])} for q in questions if q["n"] in twin]
+        if sum(map(bool, clash)) > max(2, 0.5 * len(clash)) and 2 * sum(len(c) > 1 for c in clash) >= sum(map(bool, clash)):
+            twin, there = {}, {}                                  # most questions have other numbers there: another page, and no witness
         for q in questions:
             if q["n"] in twin:
                 q.setdefault("also", []).append(there[q["n"]] if there is not twin else q["n"])
     # 4 what looks wrong
-    questions, above = _without_crowd(questions, places, geometry) if plan.count_print else questions, ""
+    questions, above = _without_crowd(questions, places, geometry, second) if plan.count_print else questions, ""
     for q in questions:
         if q.get("written") and q["n"] in second:
             q["text"] = with_drawings_of(with_marks_of(q["text"], second[q["n"]]["text"]), second[q["n"]]["text"])
@@ -191,6 +238,10 @@ def read_page(page: Page, plan: Plan, readings: Readings):
         return _finish(questions, plan)
 
     # 5 a closer look, and a third one where the second does not settle it
+    if plan.retain_conflicts:
+        for q in questions:
+            if q["n"] is not None and q["n"] in second:
+                q["_conflicts"] = critical_conflicts(q, second[q["n"]])
     yield from _look_closer(page, plan, questions, places, geometry, twin, second, led)
     if plan.count_print:
         _mark_unread(questions, places, geometry)
@@ -217,6 +268,8 @@ def read_page(page: Page, plan: Plan, readings: Readings):
             else:
                 q["figure"] = _description(a["text"])
     questions = _once(questions)
+    if plan.retain_conflicts and whole_text:
+        check_written_tails(questions, whole_text)
     for q in questions:
         if q["n"] in places:
             q["place"], q["box"] = in_words(places[q["n"]], geometry), list(places[q["n"]].box)
@@ -328,6 +381,74 @@ def _second(page, answers, written=False):
     return out
 
 
+def _without_inventions(answers, said, geometry):
+    """Asked for the questions on a strip of the page that only holds a passage, the model makes some up: "1. The passage states that ...
+    (a) True (b) False". Where the margin of a strip has no number, its questions have to stand in the plain reading of the page, too."""
+    numbered = {s[0] for s in geometry["spots"]}
+    words = lambda t: re.findall(r"\w+", t.lower())
+    threes = lambda t: set(zip(w := words(t), w[1:], w[2:]))
+    there, out = threes(said), []
+    if not there:
+        return answers                                            # there is no plain reading to ask
+    all_heads = [[(m.start(), int(m[1])) for m in re.finditer(r"(?m)^\W{0,4}(\d{1,3})\s*[.)]\s+\S", a["text"])] for a in answers]
+    for i, a in enumerate(answers):
+        t = a["text"]
+        heads = [x for x, _ in all_heads[i]] if numbered and i not in numbered else []
+        elsewhere, known = {n for j, h in enumerate(all_heads) if j != i for _, n in h}, {n for h in all_heads[:i] for _, n in h}
+        goes_on = set()
+        for x, n in all_heads[i]:                                 # numbers that go on where the column before ended, and that stand nowhere else
+            if n - 1 in known and n not in elsewhere:
+                known.add(n); goes_on.add(x)
+        made_up = [(x, y) for x, y in zip(heads, heads[1:] + [len(t)]) if len(threes(t[x:y]) & there) < 0.5 * len(threes(t[x:y])) and x not in goes_on or _said_before(t[x:y], threes(t[:x]), threes)]
+        if numbered and i not in numbered:
+            made_up = sorted(made_up + [r for r in _retold(t, said) if not any(x < r[1] and r[0] < y for x, y in made_up)])
+        for x, y in made_up:
+            t = t[:x] + re.sub(r"[^\n]", " ", t[x:y]) + t[y:]
+        out.append({**a, "text": t.rstrip(), "low": [l for l in a.get("low") or [] if not any(x <= l[0] < y for x, y in made_up)]} if made_up else a)
+    return out
+
+
+def _said_before(item, before, threes):
+    """The directions once more under every number, with options that nobody can read."""
+    words = threes(re.split(r"(?m)^\s*\([a-d]\)", item)[0])
+    return len(words) > 4 and len(words & before) > 0.8 * len(words)
+
+
+def _retold(text, said):
+    """"The passage says that ... The passage says that ...": three sentences or more that begin alike and stand nowhere else are the model's own words."""
+    start = lambda t: " ".join(re.findall(r"\w+", t.lower())[:3])
+    rows = [(m.start(), m.end(), start(m[0])) for m in re.finditer(r"[^.!?\n]*\w[^.!?\n]*(?:[.!?]+|\n|\Z)", text)]
+    out, k, printed = [], 0, " ".join(re.findall(r"\w+", said.lower()))
+    while k < len(rows):
+        j = k
+        while j + 1 < len(rows) and rows[j + 1][2] == rows[k][2]:
+            j += 1
+        if j - k >= 2 and len(rows[k][2].split()) == 3 and printed.count(rows[k][2]) < 2:
+            out.append((rows[k][0], rows[j][1]))
+        k = j + 1
+    return out
+
+
+_NAMED = re.compile(r"\$?\[([P-T])\]\$?")
+
+
+def _names_away(q, other):
+    """The request asks for [P], [Q], [R] in front of the parts of a sentence that carry these letters. The model then writes [P]'s salary, too.
+    The plain reading shows whether the paper has such letters."""
+    theirs = "\n".join(part(other, p) for p in OWN)
+    if re.search(r"[(\[]\s*[P-T]\s*[)\]]", theirs) or any(re.fullmatch(r"\s*(?:[P-T]\s+){1,4}[P-T]\s*", l) for l in theirs.split("\n")):
+        return
+    for name in OWN:
+        t = part(q, name)
+        if _NAMED.search(t):
+            t = re.sub(r"(?i)" + _NAMED.pattern + r"\s*(?=\$?\s*\1\b)", "", t)      # [P] $p$
+            t = _NAMED.sub(r"\1", re.sub(_NAMED.pattern + r"\s*(?=['\u2019]s)", r"\1", t))
+            if name == "text":
+                q["text"] = t
+            else:
+                q["options"][name] = t
+
+
 def _end_from_before(page, questions, second):
     """The end of a question that began on the page before: the first reading may take it for no question at all and leave it out."""
     q = questions[0] if questions else None
@@ -394,7 +515,7 @@ def _once(questions):
     return [q for i, q in enumerate(questions) if q["n"] is None or not counted(q) or not any(r is not q and r["n"] is not None and (not counted(r) or j < i) and alike(_all_of(q), _all_of(r)) >= 0.95 for j, r in enumerate(questions))]
 
 
-_NEEDED = re.compile(r"\b(?:directions?|passage|read the following|given below|information|statements?|(?:items?|questions?|q\.?)(?: ?nos?\.?)? ?\d+ ?(?:to|and|-|–)|(?:following|next) (?:\w+ ){0,3}(?:items?|questions?))\b", re.I)
+_NEEDED = re.compile(r"\b(?:directions?|passage|read the following|given below|information|statements?|(?:items?|questions?|q\.?)(?: ?nos?\.?)? ?\d+ ?(?:to|and|-|–)|(?:following|next) (?:[\w()]+ ){0,4}(?:items?|questions?))\b", re.I)
 
 
 def _settle(q, name, theirs, fits=None, last=True, near=()):
@@ -406,7 +527,7 @@ def _otherwise(q, second, above=""):
     """Where the plain reading of the page has something else. A part that it lacks altogether is no news."""
     out = []
     for name in PARTS if second else ():
-        if name == "before" and (not q["before"].strip() and not _NEEDED.search(second["before"]) or above and held(second["before"], above) > 0.85):
+        if name == "before" and (not q["before"].strip() and len(second["before"].split()) < 12 and not _NEEDED.search(second["before"]) or above and held(second["before"], above) > 0.85):
             continue                                              # the title that the paper repeats at the top of every page, or the end of the question from the page before
         r = _settle(q, name, [part(second, name)]) if part(second, name).strip() else None
         if r and r.open:
@@ -427,11 +548,14 @@ def _unread_heads(questions, places, geometry):
     return out
 
 
-def _without_crowd(questions, places, geometry):
-    """More words than print: such questions are marked, and those of them that have no number on the page are dropped."""
+def _without_crowd(questions, places, geometry, second={}):
+    """More words than print: such questions are marked, and those of them that have no number on the page are dropped, unless the other reading has them, too."""
     many = set(crowded(questions, marks_of(places), geometry))
     printed = {n for n, p in places.items() if p.exact}
-    out = [q for q in questions if q["n"] not in many or q["n"] in printed]
+    twice = lambda q: q["n"] in second and max(held(_all_of(second[q["n"]]), _all_of(q)), held(_all_of(q), _all_of(second[q["n"]]))) > 0.6
+    out = [q for q in questions if q["n"] not in many or q["n"] in printed or twice(q)]
+    if not any(q["n"] is not None for q in out):                  # a page does not end up without questions while one reading shows some
+        out += [{"before": "", "doubts": [], "witness": [], "gap": False, **s, "n": n} for n, s in sorted(second.items()) if n is not None]
     for q in out:
         if q["n"] in many:
             q["doubts"].append({"part": "text", "why": CROWDED})
@@ -543,6 +667,8 @@ def _look_closer(page, plan, questions, places, geometry, twin, second, led=Fals
             a = joined([next(answers) for _ in mine])
             if names == OWN:
                 other = _one(a["text"], q, places[q["n"]].exact)
+                if other and q["n"] in second:
+                    _names_away(other, second[q["n"]])
                 tails.setdefault(q["n"], []).append(tail(a["text"]))
             else:
                 other = {"n": q["n"], "before": a["text"], "text": "", "options": {}}
@@ -667,9 +793,95 @@ def _more(known, new):
 _LETTERS = re.compile(r"\W*[P-T](?:\s*[P-T]){2,4}\W*")
 
 
-def _finish(questions, plan):
+def check_written_tails(questions, raw):
+    """Recover isolated marks lost to the footer filter, without borrowing the next question's number.
+
+    Require a unique match on the end of the prompt and either a recurring page layout
+    or a printed booklet code followed by the actual page number. Flag the single source.
+    """
+    from .split import worth
+    if any(any(q["options"].values()) for q in questions):
+        return
+    accepted = []
     for q in questions:
+        text = q["text"].strip()
+        if not text or worth(text,1) or "[unclear]" in text:
+            continue
+        # A table can be moved to the end and the sentence immediately below it lost.
+        if "|" in text and "</table>" in raw.lower():
+            for s in re.findall(r"(?is)</table>\s*([^<\n]{45,})",raw):
+                words = re.findall(r"[a-zA-Z]{3,}", s.lower())
+                if len(words) >= 7 and len(set(words) - set(re.findall(r"[a-zA-Z]{3,}",text.lower()))) >= 5:
+                    q["doubts"].append({"part":"text","why":"the other reading includes a sentence after a table that may be missing here"})
+                    break
+        tail = re.findall(r"[A-Za-z]+",text)[-7:]
+        if len(tail) < 6 or not re.search(r"[.?!][\"'”’]?$",text):
+            continue
+        match = r"\b" + r"[\s.,'\"“”‘’()-]+".join(map(re.escape,tail))
+        found = list(re.finditer(match + r"""[.?!'"”’\s]+([1-9]\d?)[ \t]*(?=\r?\n|$)""",raw,re.I))
+        if len(found)==1:
+            m=found[0]
+            footer = bool(re.match(r"\s*[A-Z]{2,}(?:-[A-Z]+){1,4}\s+\d{1,3}\s*$",raw[m.end():]))
+            accepted.append((q,m[1],footer))
+    for q,mark,footer in accepted:
+        if footer or len(accepted)>=2:
+            q["text"] = q["text"].rstrip() + "\n" + mark
+            q["doubts"].append({"part":"text","why":f"only one reading placed {mark} marks here"})
+
+
+_QUANTITY = re.compile(r"(?<![\d.])(\d+)\s*([.:\u00b7])\s*(\d+)(?!\d|\.\d)")
+_CODE = re.compile(r"(?<![A-Za-z])[A-Z]{3,16}(?![A-Za-z])")
+
+
+def critical_conflicts(q, other):
+    """A vote cannot decide whether a point is a ratio sign or which letters repeat.
+
+    Compare only corresponding fields, before the crop can overwrite the first reading.
+    The two views can share the same mistake. Never infer the answer from the votes.
+    """
+    out = []
+    for field in PARTS:
+        a, b = (part(t, field).replace("$", "") for t in (q, other))
+        if not a or not b or a == b:
+            continue
+        for pattern in (_QUANTITY, _CODE):
+            left, right = pattern.findall(a), pattern.findall(b)
+            if len(left) != len(right):
+                continue
+            for x, y in zip(left, right):
+                if pattern is _QUANTITY:
+                    if x[::2] != y[::2] or (x[1] == ":") == (y[1] == ":"):
+                        continue
+                    def say(t):
+                        return t[0] + (" to " + t[2] if t[1] == ":" else " point " + " ".join(t[2]))
+                else:
+                    if x == y or len(x) != len(y) or len(set(x+y)) > 3 or len(set(x+y)) >= len(x):
+                        continue
+                    say = " ".join
+                out.append({"part": field, "why": DIFFER, "readings": [say(x), say(y)]})
+                break
+    return out
+
+
+def _booklet_code(q):
+    """An unnumbered footer should never become an extra written question."""
+    from .split import _CODE
+    why = {d["why"] for d in q["doubts"]}
+    return ({"its number was not read", ALONE} <= why and not any(q["options"].values())
+            and not q.get("before") and not q.get("after")
+            and re.search(r"[A-Z]{2}",q["text"]) and re.fullmatch(_CODE,q["text"].strip()))
+
+
+def _finish(questions, plan):
+    if plan.retain_conflicts and plan.twice and len(questions)>1 and _booklet_code(questions[-1]):
+        questions=questions[:-1]
+    for q in questions:
+        for conflict in q.pop("_conflicts", []):
+            if conflict not in q["doubts"]:
+                q["doubts"].insert(0, conflict)
         q["n"] = q["n"] or None                                   # 0 stood for the question from the page before
+        together = lambda t: re.sub(r"(?<=[\w$]) (?=['\u2019]s\b)", "", re.sub(r"\$?\[([P-T])\]\$?\s*(?=['\u2019]s\b)", r"\1", t))      # a vote on the word before it leaves "P 's salary"; [P]'s is no name of a part
+        q.update(before=together(q["before"]), text=together(q["text"]), options={o: together(t) for o, t in q["options"].items()})
         if sum(bool(_LETTERS.fullmatch(t)) for t in q["options"].values()) > 2:      # an order of sentences: SQR P is SQRP
             q["options"] = {o: re.sub(r"\s+", "", t) if _LETTERS.fullmatch(t) else t for o, t in q["options"].items()}
         q["sure"] = not (plan.warn and q["doubts"])

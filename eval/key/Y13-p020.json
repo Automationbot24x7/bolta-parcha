@@ -1,0 +1,75 @@
+{
+ "page": "Y13-p020",
+ "questions": [
+  {
+   "n": 81,
+   "before": "SYNONYMS\nDirections : Each item in this section consists of a sentence with an underlined word followed by four words/groups of words. Select the option that is nearest in meaning to the underlined word and mark your response on the Answer Sheet accordingly.",
+   "text": "Winning the World Cup was the most exhilarating moment for the Indian cricket team.",
+   "options": {
+    "a": "peaceful",
+    "b": "prominent",
+    "c": "thrilling",
+    "d": "eager"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 82,
+   "before": "",
+   "text": "Justice prevailed and the murderer was decapitated.",
+   "options": {
+    "a": "beheaded",
+    "b": "dismissed",
+    "c": "kidnapped",
+    "d": "discharged"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 83,
+   "before": "",
+   "text": "The hotel room had dingy walls.",
+   "options": {
+    "a": "hazy",
+    "b": "dark and dirty",
+    "c": "pale",
+    "d": "cloudy"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 84,
+   "before": "",
+   "text": "Keshav planned the event with fastidious care.",
+   "options": {
+    "a": "inattentive",
+    "b": "boring",
+    "c": "meticulous",
+    "d": "uninteresting"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 85,
+   "before": "",
+   "text": "Her left leg was paralysed due to a debilitating disease.",
+   "options": {
+    "a": "crippling",
+    "b": "sad",
+    "c": "strange",
+    "d": "critical"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

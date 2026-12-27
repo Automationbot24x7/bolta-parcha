@@ -1,0 +1,21 @@
+{
+"text": "20. Which one of the following statements is related to frequency hopping spread spectrum?\n\n(a) It is a spread spectrum technique which allows for the coexistence of multiple networks in the same area by separating different networks using different hopping sequences\n\n(b) It is a spread spectrum technique which allows for the coexistence of multiple networks in the different area by separating different networks using different hopping sequences\n\n(c) It is a spread spectrum technique which does not allow for the coexistence of multiple networks in the same area by separating same networks using different hopping sequences\n\n(d) It is a spread spectrum technique which allows for the coexistence of single network in the different area by separating different networks using same hopping sequence\n\n21. Which one of the statements is NOT relevant to quantum computing?\n\n(a) Quantum computing is that much more powerful functions may be computed using qubits and quantum gates\n\n(b) Quantum operations are well adapted to describe discrete state changes, that is, transformations between an initial state and final state, without explicit reference to the passage of time\n\n(c) Quantum computation does not support entanglement and measurements of a quantum computer's registers can yield only a small, discrete set of values\n\n(d) Quantum computing is the use of quantum phenomena such as superposition and entanglement to perform the computation\n\n22. A device which exhibits irregular or unpredictable response times is called\n\n(a) Asynchronous\n\n(b) Synchronous\n\n(c) Sharable\n\n(d) Non-sharable\n\n23. Which one of the following tables is used by operating system to keep the track of many I/O requests at the same time?\n\n(a) File allocation table\n\n(b) Device – status table\n\n(c) Memory – status table\n\n(d) Interrupt driven table",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 381,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+1378,
+"'s",
+0.689
+],
+[
+1869,
+" –",
+0.697
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n20. Which one of the following statements is related to frequency hopping spread spectrum?\n\n(a) It is a spread spectrum technique which allows for the coexistence of multiple networks in the same area by separating different networks using different hopping sequences\n\n(b) It is a spread spectrum technique which allows for the coexistence of multiple networks in the different area by separating different networks using different hopping sequences\n\n(c) It is a spread spectrum technique which does not allow for the coexistence of multiple networks in the same area by separating same networks using different hopping sequences\n\n(d) It is a spread spectrum technique which allows for the coexistence of single network in the different area by separating different networks using same hopping sequence\n\n21. Which one of the statements is NOT relevant to quantum computing?\n\n(a) Quantum computing is that much more powerful functions may be computed using qubits and quantum gates\n\n(b) Quantum operations are well adapted to describe discrete state changes, that is, transformations between an initial state and final state, without explicit reference to the passage of time\n\n(c) Quantum computation does not support entanglement and measurements of a quantum computer's registers can yield only a small, discrete set of values\n\n(d) Quantum computing is the use of quantum phenomena such as superposition and entanglement to perform the computation\n\n22. A device which exhibits irregular or unpredictable response times is called\n\n(a) Asynchronous\n\n(b) Synchronous\n\n(c) Sharable\n\n(d) Non-sharable\n\n23. Which one of the following tables is used by operating system to keep the track of many I/O requests at the same time?\n\n(a) File allocation table\n\n(b) Device – status table\n\n(c) Memory – status table\n\n(d) Interrupt driven table"
+}

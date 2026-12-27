@@ -1,0 +1,89 @@
+{
+ "page": "Y19-p009",
+ "questions": [
+  {
+   "n": 34,
+   "before": "",
+   "text": "The Indian Standard (IS) code used for design of prestressed concrete is",
+   "options": {
+    "a": "IS 4326 : 2013",
+    "b": "IS 3920 : 2012",
+    "c": "IS 6512 : 2013",
+    "d": "IS 1343 : 2012"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 35,
+   "before": "",
+   "text": "Which one of the following statements is NOT correct related to the earthquake resistant design ?",
+   "options": {
+    "a": "Overall depth of a beam should not be greater than one-fourth of the clear span",
+    "b": "The percentage tensile reinforcement should not exceed 2.5",
+    "c": "The reinforcement resisting positive moments at a joint face must be less than half the negative moment reinforcement",
+    "d": "The width to depth ratio should be more than 0.30 to avoid lateral instability"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 36,
+   "before": "",
+   "text": "Consider the following statements related to isolation concepts in earthquake resistant design :\n1. Development of shock-isolation concepts are generally applied to earthquake resistant structures.\n2. The shock-isolation concept is a radical departure from current seismic design practice.\n3. The successful implementation of shock-isolation concept will ensure the simplification in the design of tall reinforced concrete structures\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 37,
+   "before": "",
+   "text": "Dozer primarily is",
+   "options": {
+    "a": "a pushing unit",
+    "b": "a lifting unit",
+    "c": "a digging unit",
+    "d": "a pulling unit"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 38,
+   "before": "",
+   "text": "The process of breaking a major project into its major and sub systems and discrete activities which can be identified easily is called",
+   "options": {
+    "a": "Line of balance technique",
+    "b": "Work break system",
+    "c": "Milestone chart technique",
+    "d": "PERT technique"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 39,
+   "before": "",
+   "text": "Which one of the following statements is NOT correct in respect of stages of construction ?",
+   "options": {
+    "a": "Conceptual stage is before study and evaluation",
+    "b": "Construction stage is after tendering stage",
+    "c": "Design stage is after tendering stage",
+    "d": "Study and evaluation stage is before design stage"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+20. Which one of the following state-
+ments is related to frequency hopping
+spread spectrum ?
+(a) It is a spread spectrum technique
+which allows for the coexistence
+of multiple networks in the same
+area by separating different
+networks using different hopping
+sequences
+(b) It is a spread spectrum technique
+which allows for the coexistence
+of multiple networks in the
+different area by separating
+different networks using different
+hopping sequences
+(c) It is a spread spectrum technique
+which does not allow for the
+coexistence of multiple networks
+in the same area by separating
+same networks using different
+hopping sequences
+(d) It is a spread spectrum technique
+which allows for the coexistence
+of single network in the different
+area by separating different
+networks using same hopping
+sequence
+21. Which one of the statements is NOT
+relevant to quantum computing ?
+(a) Quantum computing is that much
+more powerful functions may be
+computed using qubits and
+quantum gates
+MNGY-G-KBX - A
+(b)
+(c)
+(d)
+Quantum operations are well
+adapted to describe discrete state
+changes, that is, transformations
+between an initial state and final
+state, without explicit reference to
+the passage of time
+Quantum computation does not
+support, entanglement and
+measurements of a quantum
+computer's registers can yield
+only a small, discrete set of values
+Quantum computing is the use of
+quantum phenomena such as
+superposition and entanglement to
+perform the computation
+22. A device which exhibits irregular or
+unpredictable response times is called
+(a)
+(b)
+(c)
+(d)
+Asynchronous
+Synchronous
+Sharable
+Non-sharable
+23. Which one of the following tables is
+used by operating system to keep the
+track of many 1/0 requests at the same
+time ?
+(a)
+(b)
+(c)
+(d)
+File allocation table
+Device -- status table
+Memory status table
+Interrupt driven table
+6

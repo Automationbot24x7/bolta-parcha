@@ -1,0 +1,66 @@
+{
+"text": "Direction: Consider the following for the two (02) items that follow:\n\nLet \\( 2x^2 + 2y^2 + 2z^2 + 3x + 3y + 3z - 6 = 0 \\) be a sphere.\n\n65. What is the diameter of the sphere?\n(a) \\( \\frac{5\\sqrt{3}}{4} \\)\n(b) \\( \\frac{5\\sqrt{3}}{2} \\)\n(c) \\( \\frac{3\\sqrt{5}}{4} \\)\n(d) \\( \\frac{3\\sqrt{5}}{2} \\)\n\n66. The centre of the sphere lies on the plane\n(a) \\( 2x + 2y + 2z - 3 = 0 \\)\n(b) \\( 4x + 4y + 4z - 3 = 0 \\)\n(c) \\( 4x + 8y + 8z - 15 = 0 \\)\n(d) \\( 4x + 8y + 8z + 15 = 0 \\)\n\nDirection: Consider the following for the two (02) items that follow:\n\nLet \\( S \\) be the line of intersection of two planes \\( x + y + z = 1 \\) and \\( 2x + 3y - 4z = 8 \\).\n\n67. Which of the following are the direction ratios of \\( S \\)?\n(a) \\( \\langle -7, -6, 1 \\rangle \\)\n(b) \\( \\langle -7, 6, 1 \\rangle \\)\n(c) \\( \\langle -6, 5, 1 \\rangle \\)\n(d) \\( \\langle 6, 5, 1 \\rangle \\)\n\n68. If \\( \\langle l, m, n \\rangle \\) are direction cosines of \\( S \\), then what is the value of \\( 43(l^2 - m^2 - n^2) \\)?\n(a) 6\n(b) 5\n(c) 4\n(d) 1\n\nDirection: Consider the following for the two (02) items that follow:\n\nLet \\( L: x + y + z + 4 = 0 = 2x - y - z + 8 \\) be a line and \\( P: x + 2y + 3z + 1 = 0 \\) be a plane.\n\n69. What are the direction ratios of the line?\n(a) \\( \\langle 2, 1, -1 \\rangle \\)\n(b) \\( \\langle 0, -1, 2 \\rangle \\)\n(c) \\( \\langle 0, 1, -1 \\rangle \\)\n(d) \\( \\langle 2, 3, -3 \\rangle \\)\n\n70. What is the point of intersection of \\( L \\) and \\( P \\)?\n(a) \\( (4, 3, -3) \\)\n(b) \\( (4, -3, 3) \\)\n(c) \\( (-4, -3, -3) \\)\n(d) \\( (-4, -3, 3) \\)",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 710,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+119,
+":",
+0.519
+],
+[
+178,
+":\n\n",
+0.661
+],
+[
+184,
+" \\(",
+0.877
+],
+[
+285,
+"?\n",
+0.577
+],
+[
+287,
+"(a",
+0.505
+],
+[
+290,
+" \\(",
+0.842
+],
+[
+656,
+" \\(",
+0.611
+],
+[
+815,
+" \\",
+0.85
+],
+[
+826,
+" \\",
+0.701
+],
+[
+970,
+" \\",
+0.847
+],
+[
+1338,
+" \\",
+0.821
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nDirection: Consider the following for the two (02) items that follow:\n\nLet \\( 2x^2 + 2y^2 + 2z^2 + 3x + 3y + 3z - 6 = 0 \\) be a sphere.\n\n65. What is the diameter of the sphere?\n(a) \\( \\frac{5\\sqrt{3}}{4} \\)\n(b) \\( \\frac{5\\sqrt{3}}{2} \\)\n(c) \\( \\frac{3\\sqrt{5}}{4} \\)\n(d) \\( \\frac{3\\sqrt{5}}{2} \\)\n\n66. The centre of the sphere lies on the plane\n(a) \\( 2x + 2y + 2z - 3 = 0 \\)\n(b) \\( 4x + 4y + 4z - 3 = 0 \\)\n(c) \\( 4x + 8y + 8z - 15 = 0 \\)\n(d) \\( 4x + 8y + 8z + 15 = 0 \\)\n\nDirection: Consider the following for the two (02) items that follow:\n\nLet \\( S \\) be the line of intersection of two planes \\( x + y + z = 1 \\) and \\( 2x + 3y - 4z = 8 \\).\n\n67. Which of the following are the direction ratios of \\( S \\)?\n(a) \\( \\langle -7, -6, 1 \\rangle \\)\n(b) \\( \\langle -7, 6, 1 \\rangle \\)\n(c) \\( \\langle -6, 5, 1 \\rangle \\)\n(d) \\( \\langle 6, 5, 1 \\rangle \\)\n\n68. If \\( \\langle l, m, n \\rangle \\) are direction cosines of \\( S \\), then what is the value of \\( 43(l^2 - m^2 - n^2) \\)?\n(a) 6\n(b) 5\n(c) 4\n(d) 1\n\nDirection: Consider the following for the two (02) items that follow:\n\nLet \\( L: x + y + z + 4 = 0 = 2x - y - z + 8 \\) be a line and \\( P: x + 2y + 3z + 1 = 0 \\) be a plane.\n\n69. What are the direction ratios of the line?\n(a) \\( \\langle 2, 1, -1 \\rangle \\)\n(b) \\( \\langle 0, -1, 2 \\rangle \\)\n(c) \\( \\langle 0, 1, -1 \\rangle \\)\n(d) \\( \\langle 2, 3, -3 \\rangle \\)\n\n70. What is the point of intersection of \\( L \\) and \\( P \\)?\n(a) \\( (4, 3, -3) \\)\n(b) \\( (4, -3, 3) \\)\n(c) \\( (-4, -3, -3) \\)\n(d) \\( (-4, -3, 3) \\)"
+}

@@ -37,12 +37,15 @@
       <button class="way" data-mode="voice"><b>Read it to me</b><span>This page speaks by itself, one question at a time. Arrow keys to move, {{do}}, space to pause.</span></button>
     </div>
     <p class="check"><input type="checkbox" id="use-clock" checked> <label for="use-clock">Use the exam clock: {{clock}}</label></p>
-    <p class="check"><input type="checkbox" id="use-extra" checked> <label for="use-extra">Add the extra time for candidates with a disability, 20 minutes for each hour: {{extra}}</label></p>
+    <p class="check"><input type="checkbox" id="use-extra" checked> <label for="use-extra">Add {{extra}} of practice time (20 minutes per hour)</label></p>
+    <p class="hint">Use an installed English voice for offline speech. Answers stay in this browser. On a shared device, choose Start again after saving your work.</p>
   </div>
 </section>
 
 <section id="questions" aria-labelledby="q-title" hidden>
 <h1 id="q-title">{{title}}</h1>
+<p id="voice-error" role="alert" hidden>Speech is unavailable. Install an English voice or <button id="switch-reader">switch to the screen reader layout</button>.</p>
+<p id="storage-error" role="alert" hidden>Browser storage is unavailable. Save your answers before closing this file.</p>
 {{questions}}
 </section>
 
@@ -50,10 +53,12 @@
   <div class="path" aria-hidden="true"></div>
   <h1 id="end-title" tabindex="-1">Finished</h1>
   <p id="sum" class="facts"></p>
+  <p id="report" hidden><button id="review">Save a list for a reader to check</button> Includes locations and reading doubts only. Your answers stay private.</p>
   <p><button id="back">Go back to the questions</button> <button id="save">Save my answers as a text file</button> <button id="again">Start again</button></p>
   <div{{check}}>
   <h2>Check my answers</h2>
   <p id="key-help">Type or paste the official answer key, for example: 1 a, 2 c, 3 b. The official site publishes it as a separate file.</p>
+  <button id="sample-key" hidden>Use the model paper’s answer key</button>
   <p><label for="key">Answer key</label><br><textarea id="key" rows="4" aria-describedby="key-help"></textarea></p>
   <p><label for="minus">Marks taken off for a wrong answer, as a part of the marks for a right one</label> <input id="minus" value="{{minus}}" size="6"></p>
   <p><button id="mark">Check</button></p>
@@ -79,6 +84,7 @@
   <h2 id="list-title" tabindex="-1">Questions</h2>
   <p><label for="show">Show</label> <select id="show"><option value="all">all questions</option><option value="open">not answered</option><option value="mark">marked for later</option><option value="doubt">with a part that is not sure</option></select></p>
   <ul id="tiles" role="list"></ul>
+  <p id="tile-count" role="status"></p>
   <p><button class="close">Close</button></p>
 </dialog>
 

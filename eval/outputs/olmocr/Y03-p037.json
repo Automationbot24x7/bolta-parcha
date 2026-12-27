@@ -1,0 +1,36 @@
+{
+"text": "Passage - 4\n\nIndia should ensure the growth of the digital economy while keeping personal data of citizens secure and protected. No one will innovate in a surveillance-oriented environment or in a place where an individual’s personal information is compromised. The ultimate control of data must reside with the individuals who generate it; they should be enabled to use, restrict or monetise it as they wish. Therefore, data protection laws should enable the right kind of innovation \u2014 one that is user-centric and privacy protecting.\n\n64. Based on the above passage, the following assumptions have been made:\n1. Protection of privacy is not just a right, but it has value to the economy.\n2. There is a fundamental link between privacy and innovation.\nWhich of the above assumptions is/are valid?\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n65. In an examination, the maximum marks for each of the four papers namely P, Q, R and S are 100. Marks scored by the students are in integers. A student can score 99% in n different ways. What is the value of n?\n(a) 16\n(b) 17\n(c) 23\n(d) 35\n\n66. A flag has to be designed with 4 horizontal stripes using some or all of the colours red, green and yellow. What is the number of different ways in which this can be done so that no two adjacent stripes have the same colour?\n(a) 12\n(b) 18\n(c) 24\n(d) 36\n\n67. A rectangular floor measures 4 m in length and 2.2 m in breadth. Tiles of size 140 cm by 60 cm have to be laid such that the tiles do not overlap. A tile can be placed in any orientation so long as its edges are parallel to the edges of the floor. What is the maximum number of tiles that can be accommodated on the floor?\n(a) 6\n(b) 7\n(c) 8\n(d) 9\n\n68. There are five persons P, Q, R, S and T each one of whom has to be assigned one task. Neither P nor Q can be assigned Task-1. Task-2 must be assigned to either R or S. In how many ways can the assignment be done?\n(a) 6\n(b) 12\n(c) 18\n(d) 24",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 561,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+332,
+"’s",
+0.731
+],
+[
+719,
+":\n",
+0.675
+],
+[
+721,
+"1",
+0.698
+],
+[
+861,
+".\n",
+0.577
+],
+[
+1521,
+".",
+0.821
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nPassage - 4\n\nIndia should ensure the growth of the digital economy while keeping personal data of citizens secure and protected. No one will innovate in a surveillance-oriented environment or in a place where an individual’s personal information is compromised. The ultimate control of data must reside with the individuals who generate it; they should be enabled to use, restrict or monetise it as they wish. Therefore, data protection laws should enable the right kind of innovation \u2014 one that is user-centric and privacy protecting.\n\n64. Based on the above passage, the following assumptions have been made:\n1. Protection of privacy is not just a right, but it has value to the economy.\n2. There is a fundamental link between privacy and innovation.\nWhich of the above assumptions is/are valid?\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n65. In an examination, the maximum marks for each of the four papers namely P, Q, R and S are 100. Marks scored by the students are in integers. A student can score 99% in n different ways. What is the value of n?\n(a) 16\n(b) 17\n(c) 23\n(d) 35\n\n66. A flag has to be designed with 4 horizontal stripes using some or all of the colours red, green and yellow. What is the number of different ways in which this can be done so that no two adjacent stripes have the same colour?\n(a) 12\n(b) 18\n(c) 24\n(d) 36\n\n67. A rectangular floor measures 4 m in length and 2.2 m in breadth. Tiles of size 140 cm by 60 cm have to be laid such that the tiles do not overlap. A tile can be placed in any orientation so long as its edges are parallel to the edges of the floor. What is the maximum number of tiles that can be accommodated on the floor?\n(a) 6\n(b) 7\n(c) 8\n(d) 9\n\n68. There are five persons P, Q, R, S and T each one of whom has to be assigned one task. Neither P nor Q can be assigned Task-1. Task-2 must be assigned to either R or S. In how many ways can the assignment be done?\n(a) 6\n(b) 12\n(c) 18\n(d) 24"
+}

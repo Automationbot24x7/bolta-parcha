@@ -5,3 +5,16 @@ data/
 out/
 *.part
 sample/*.html
+eval/outputs/patram*/
+eval/outputs_photos/patram*/
+eval/outputs/live*/
+eval/outputs_photos/live*/
+eval/readings/live/
+*.log
+serve.txt
+written-demo.*
+exam-*.html
+exam-*.json
+exam-*.readings.jsonl
+exam-*.source.json
+/papers/

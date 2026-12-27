@@ -1,0 +1,101 @@
+{
+"text": "SECTION\u2014A\n\n1. (a) Obtain the expressions for survival function and hazard rates for Weibull and Rayleigh distributions. 8\n\n(b) Explain the following terms used in acceptance sampling:\n    (i) Average Sample Number (ASN)\n    (ii) Operating Characteristic Curve 4+4=8\n\n(c) Explain a double sampling inspection plan for attributes. 8\n\n(d) (i) Show that a dual of a dual problem is primal.\n    (ii) Construct the dual of the following problem:\n        Maximize \\( Z = 4x_1 + 2x_2 \\)\n        subject to the constraints\n        \\[\n        x_1 - 2x_2 \\geq 2 \\\\\n        x_1 + 2x_2 = 8 \\\\\n        x_1 - x_2 \\leq 10 \\\\\n        x_1 \\geq 0, \\ x_2 \\text{ unrestricted}\n        \\] 8\n\n(e) Two companies \\( A \\) and \\( B \\) are competing for the same product. Their different strategies are given in the following payoff matrix:\n\n<table>\n  <tr>\n    <th rowspan=\"2\">Company B</th>\n    <th colspan=\"3\">Company A</th>\n  </tr>\n  <tr>\n    <th>A<sub>1</sub></th>\n    <th>A<sub>2</sub></th>\n    <th>A<sub>3</sub></th>\n  </tr>\n  <tr>\n    <td>B<sub>1</sub></td>\n    <td>2</td>\n    <td>-2</td>\n    <td>3</td>\n  </tr>\n  <tr>\n    <td>B<sub>2</sub></td>\n    <td>-3</td>\n    <td>5</td>\n    <td>-1</td>\n  </tr>\n</table>\n\nSolve the above game graphically. What are the best strategies for both the companies? Also find out the value of the game. 8\n\n2. (a) A machine was set to deliver packets of a given weight. Ten samples of size 5 each were recorded. The relevant data are given below:\n\n<table>\n  <tr>\n    <th>Sample No.</th>\n    <th>1</th>\n    <th>2</th>\n    <th>3</th>\n    <th>4</th>\n    <th>5</th>\n    <th>6</th>\n    <th>7</th>\n    <th>8</th>\n    <th>9</th>\n    <th>10</th>\n  </tr>\n  <tr>\n    <th>Mean (\\( \\bar{X} \\))</th>\n    <td>18</td>\n    <td>17</td>\n    <td>15</td>\n    <td>18</td>\n    <td>17</td>\n    <td>14</td>\n    <td>18</td>\n    <td>15</td>\n    <td>17</td>\n    <td>16</td>\n  </tr>\n  <tr>\n    <th>Range (R)</th>\n    <td>12</td>\n    <td>7</td>\n    <td>4</td>\n    <td>9</td>\n    <td>8</td>\n    <td>7</td>\n    <td>12</td>\n    <td>4</td>\n    <td>11</td>\n    <td>5</td>\n  </tr>\n</table>\n\nCalculate the central line and control limits for the mean and range charts, and then comment on the state of control. Given that for subgroup of size 5 items, \\( A_2 = 0.577, D_3 = 0, D_4 = 2.114 \\). 15",
+"stop": "stop",
+"tokens_in": 1602,
+"tokens_out": 892,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+228,
+".",
+0.721
+],
+[
+292,
+":\n",
+0.516
+],
+[
+566,
+" \\(",
+0.645
+],
+[
+631,
+" \\",
+0.815
+],
+[
+642,
+" x",
+0.848
+],
+[
+737,
+",",
+0.727
+],
+[
+738,
+" \\",
+0.895
+],
+[
+740,
+" x",
+0.767
+],
+[
+746,
+"text",
+0.784
+],
+[
+775,
+"]",
+0.693
+],
+[
+797,
+" \\(",
+0.846
+],
+[
+1033,
+"<",
+0.418
+],
+[
+1125,
+"td",
+0.585
+],
+[
+1788,
+"(",
+0.742
+],
+[
+1791,
+"bar",
+0.731
+],
+[
+2350,
+",",
+0.77
+],
+[
+2351,
+" D",
+0.682
+],
+[
+2372,
+" \\",
+0.821
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION\u2014A\n\n1. (a) Obtain the expressions for survival function and hazard rates for Weibull and Rayleigh distributions. 8\n\n(b) Explain the following terms used in acceptance sampling:\n    (i) Average Sample Number (ASN)\n    (ii) Operating Characteristic Curve 4+4=8\n\n(c) Explain a double sampling inspection plan for attributes. 8\n\n(d) (i) Show that a dual of a dual problem is primal.\n    (ii) Construct the dual of the following problem:\n        Maximize \\( Z = 4x_1 + 2x_2 \\)\n        subject to the constraints\n        \\[\n        x_1 - 2x_2 \\geq 2 \\\\\n        x_1 + 2x_2 = 8 \\\\\n        x_1 - x_2 \\leq 10 \\\\\n        x_1 \\geq 0, \\ x_2 \\text{ unrestricted}\n        \\] 8\n\n(e) Two companies \\( A \\) and \\( B \\) are competing for the same product. Their different strategies are given in the following payoff matrix:\n\n<table>\n  <tr>\n    <th rowspan=\"2\">Company B</th>\n    <th colspan=\"3\">Company A</th>\n  </tr>\n  <tr>\n    <th>A<sub>1</sub></th>\n    <th>A<sub>2</sub></th>\n    <th>A<sub>3</sub></th>\n  </tr>\n  <tr>\n    <td>B<sub>1</sub></td>\n    <td>2</td>\n    <td>-2</td>\n    <td>3</td>\n  </tr>\n  <tr>\n    <td>B<sub>2</sub></td>\n    <td>-3</td>\n    <td>5</td>\n    <td>-1</td>\n  </tr>\n</table>\n\nSolve the above game graphically. What are the best strategies for both the companies? Also find out the value of the game. 8\n\n2. (a) A machine was set to deliver packets of a given weight. Ten samples of size 5 each were recorded. The relevant data are given below:\n\n<table>\n  <tr>\n    <th>Sample No.</th>\n    <th>1</th>\n    <th>2</th>\n    <th>3</th>\n    <th>4</th>\n    <th>5</th>\n    <th>6</th>\n    <th>7</th>\n    <th>8</th>\n    <th>9</th>\n    <th>10</th>\n  </tr>\n  <tr>\n    <th>Mean (\\( \\bar{X} \\))</th>\n    <td>18</td>\n    <td>17</td>\n    <td>15</td>\n    <td>18</td>\n    <td>17</td>\n    <td>14</td>\n    <td>18</td>\n    <td>15</td>\n    <td>17</td>\n    <td>16</td>\n  </tr>\n  <tr>\n    <th>Range (R)</th>\n    <td>12</td>\n    <td>7</td>\n    <td>4</td>\n    <td>9</td>\n    <td>8</td>\n    <td>7</td>\n    <td>12</td>\n    <td>4</td>\n    <td>11</td>\n    <td>5</td>\n  </tr>\n</table>\n\nCalculate the central line and control limits for the mean and range charts, and then comment on the state of control. Given that for subgroup of size 5 items, \\( A_2 = 0.577, D_3 = 0, D_4 = 2.114 \\). 15"
+}

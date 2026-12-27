@@ -1,0 +1,41 @@
+{
+"text": "48. \\(ABC\\) is a triangle right angled at \\(B\\). If \\(AB = 5\\) cm and \\(BC = 10\\) cm, then what is the length of the perpendicular drawn from the vertex \\(B\\) to the hypotenuse?\n\n(a) 4 cm\n\n(b) \\(2\\sqrt{5}\\) cm\n\n(c) \\(\\frac{4}{\\sqrt{5}}\\) cm\n\n(d) 8 cm\n\n49. Two cylinders of equal volume have their heights in the ratio 2 : 3. What is the ratio of their radii?\n\n(a) \\(\\sqrt{3} : 1\\)\n\n(b) \\(\\sqrt{3} : \\sqrt{2}\\)\n\n(c) \\(2 : \\sqrt{3}\\)\n\n(d) \\(\\sqrt{3} : 2\\)\n\n50. The length and breadth of a rectangle are increased by 20% and 10% respectively. What is the percentage increase in the area of the rectangle?\n\n(a) 32%\n\n(b) 30%\n\n(c) 25%\n\n(d) 15%\n\n51. If the length of the hypotenuse of a right angled triangle is 10 cm, then what is the maximum area of such a right angled triangle?\n\n(a) 100 cm\\(^2\\)\n\n(b) 50 cm\\(^2\\)\n\n(c) 25 cm\\(^2\\)\n\n(d) 10 cm\\(^2\\)\n\n52. A square is drawn such that its vertices are lying on a circle of radius 201 mm. What is the ratio of area of circle to that of square?\n\n(a) 11 : 7\n\n(b) 7 : 11\n\n(c) 20 : 19\n\n(d) 19 : 20\n\n53. A right circular cylinder has a diameter of 20 cm and its curved surface area is 1000 cm\\(^2\\). What is the volume of the cylinder?\n\n(a) 4000 cm\\(^3\\)\n\n(b) 4500 cm\\(^3\\)\n\n(c) 5000 cm\\(^3\\)\n\n(d) 5200 cm\\(^3\\)\n\n54. A piece of wire of length 33 cm is bent into an arc of a circle of radius 14 cm. What is the angle subtended by the arc at the centre of the circle?\n\n(a) 75°\n\n(b) 90°\n\n(c) 135°\n\n(d) 150°",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 587,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+116,
+"ABC",
+0.623
+],
+[
+170,
+"\\)",
+0.67
+],
+[
+429,
+" :",
+0.874
+],
+[
+524,
+" \\(",
+0.896
+],
+[
+893,
+" cm",
+0.877
+],
+[
+1519,
+"°",
+0.691
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n48. \\(ABC\\) is a triangle right angled at \\(B\\). If \\(AB = 5\\) cm and \\(BC = 10\\) cm, then what is the length of the perpendicular drawn from the vertex \\(B\\) to the hypotenuse?\n\n(a) 4 cm\n\n(b) \\(2\\sqrt{5}\\) cm\n\n(c) \\(\\frac{4}{\\sqrt{5}}\\) cm\n\n(d) 8 cm\n\n49. Two cylinders of equal volume have their heights in the ratio 2 : 3. What is the ratio of their radii?\n\n(a) \\(\\sqrt{3} : 1\\)\n\n(b) \\(\\sqrt{3} : \\sqrt{2}\\)\n\n(c) \\(2 : \\sqrt{3}\\)\n\n(d) \\(\\sqrt{3} : 2\\)\n\n50. The length and breadth of a rectangle are increased by 20% and 10% respectively. What is the percentage increase in the area of the rectangle?\n\n(a) 32%\n\n(b) 30%\n\n(c) 25%\n\n(d) 15%\n\n51. If the length of the hypotenuse of a right angled triangle is 10 cm, then what is the maximum area of such a right angled triangle?\n\n(a) 100 cm\\(^2\\)\n\n(b) 50 cm\\(^2\\)\n\n(c) 25 cm\\(^2\\)\n\n(d) 10 cm\\(^2\\)\n\n52. A square is drawn such that its vertices are lying on a circle of radius 201 mm. What is the ratio of area of circle to that of square?\n\n(a) 11 : 7\n\n(b) 7 : 11\n\n(c) 20 : 19\n\n(d) 19 : 20\n\n53. A right circular cylinder has a diameter of 20 cm and its curved surface area is 1000 cm\\(^2\\). What is the volume of the cylinder?\n\n(a) 4000 cm\\(^3\\)\n\n(b) 4500 cm\\(^3\\)\n\n(c) 5000 cm\\(^3\\)\n\n(d) 5200 cm\\(^3\\)\n\n54. A piece of wire of length 33 cm is bent into an arc of a circle of radius 14 cm. What is the angle subtended by the arc at the centre of the circle?\n\n(a) 75°\n\n(b) 90°\n\n(c) 135°\n\n(d) 150°"
+}

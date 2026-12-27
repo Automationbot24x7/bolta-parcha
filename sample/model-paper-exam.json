@@ -3,7 +3,7 @@
  "kicker": "Practice exam",
  "minutes": 30,
  "minus": "1/3",
- "footer": "Made by a machine from a scanned question paper, for candidates who cannot read print. It can contain errors. Not connected with the authority that holds the examination. When in doubt, the printed paper counts.",
+ "footer": "Bolta Parcha is built on BharatGen Patram 1.5 7B. Practice only. Independent of all examination bodies. Check disputed readings against the original.",
  "notes": [],
  "questions": [
   {
@@ -661,7 +661,7 @@
   "questions": 24,
   "not_sure": [],
   "looks": 0,
-  "seconds": 14.6,
+  "seconds": 18.4,
   "not_read": [],
   "notes": []
  }

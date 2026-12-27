@@ -41,6 +41,7 @@ input[type=text]{width:min(100%,40rem)}
 
 <section aria-labelledby="new">
   <h2 id="new">A new paper</h2>
+  {{notice}}
   <form id="form">
     <p><label for="file">Scanned question paper</label><span class="hint" id="file-hint">A PDF, or pictures of the pages in their order. A phone photo of each page will do.</span>
       <input type="file" id="file" multiple accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff,.webp" aria-describedby="file-hint" aria-invalid="false" required></p>
@@ -65,8 +66,21 @@ input[type=text]{width:min(100%,40rem)}
 </main>
 <footer>{{footer}}</footer>
 <script>
-const $ = s => document.querySelector(s), esc = t => { const e = document.createElement("i"); e.textContent = t; return e.innerHTML; };
+const $ = s => document.querySelector(s), esc = t => { const e = document.createElement("i"); e.textContent = t; return e.innerHTML.replaceAll('"',"&quot;"); };
 let named = false, last = "";
+for (const button of document.querySelectorAll('[data-paper]')) button.onclick = async () => {
+  const {paper,title}=button.dataset, status=$("#selection");
+  try {
+    const scan=await fetch("/sample/"+paper);
+    if (!scan.ok) throw Error("Missing scan");
+    const files=new DataTransfer();
+    files.items.add(new File([await scan.blob()],paper,{type:"application/pdf"}));
+    $("#file").files=files.files;
+    $("#name").value=title; $("#minutes").value="30"; named=false;
+    status.textContent=title+" selected. Check the settings above the button before starting.";
+    $("#go").focus();
+  } catch (_) {status.textContent="Download the scan and select it with the file chooser below.";}
+};
 $("#name").oninput = () => { named = true; };
 $("#file").onchange = () => { const f = $("#file").files[0]; if (f && !named) $("#name").value = f.name.replace(/\.\w+$/, "").replace(/[_-]+/g, " "); };
 const say = t => { if (t !== last) { last = t; $("#says").textContent = t; } };

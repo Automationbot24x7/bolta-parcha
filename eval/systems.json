@@ -33,7 +33,10 @@
   "name": "  + every page read a second time"
  },
  "patram_full": {
-  "name": "Bolta Parcha: + a closer look at every doubt, then a vote"
+  "name": "Bolta Parcha, frozen vote"
+ },
+ "patram_review": {
+  "name": "Bolta Parcha, after audit"
  },
  "patram-8bit_full": {
   "name": "Bolta Parcha, Patram in 8 bits"

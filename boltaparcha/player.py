@@ -49,11 +49,12 @@ def warning(q: dict, pages: Page, both, labels="ABCDE") -> str:
             elif not again:
                 lines.append(f"{start} was read in different ways.")
             again = "yes"
-        hindi = next((d for d in doubts if "hindi" in d), None)
-        if hindi and again:
-            lines.append(f"The Hindi page has “{hindi['hindi']}”.")
-        elif hindi:
-            lines.append(f"In {where} the English page has “{hindi['read']}”, and the Hindi page has “{hindi['hindi']}”.")
+        disagreements = [d for d in doubts if "hindi" in d]
+        # Say both values. A number replacing an unknown can disclose the answer.
+        disagreements.sort(key=lambda d:str(d["hindi"]).isalpha()==str(d["read"]).isalpha())
+        hindi = bool(disagreements)
+        for clash in disagreements[:3]:
+            lines.append(f"In {where} the English page has “{clash['read']}”, and the Hindi page has “{clash['hindi']}”.")
         for d in doubts:
             why, n = d["why"], round(d.get("lines", 0))
             if d.get("readings") or "hindi" in d or "hesitated" in why and (again or hindi):
@@ -62,6 +63,7 @@ def warning(q: dict, pages: Page, both, labels="ABCDE") -> str:
                          "Only one of the two readings of this page has this question." if "does not have" in why else
                          "Only one of the two readings of this page has options here. They may be made up." if "no options here" in why else
                          f"Near this question the paper holds more print than was read{f', about {n} lines' if n > 1 else ', about one line' if n else ''}. It may be a drawing or a missing part." if "printed here" in why
+                         else f"{start}. {why.capitalize()}." if "after a table" in why
                          else f"In {where} something is missing: {why}." if "missing" in why
                          else "The number of this question could not be read. It is counted from the question before." if "number was not read" in why
                          else f"The machine was not certain of {where}." if "hesitated" in why
@@ -92,7 +94,8 @@ def question_html(q: dict, p: Page, total: int, labels="ABCDE") -> tuple[str, di
             voice["shared"] = p.to_voice(shared["text"], both)
             parts.append(f'<div class="shared" role="group" aria-label="For {span}"><h3>For {span}</h3>{body}</div>')
         else:
-            voice["again"] = f"This question belongs to the shared text of {span}. Press Enter on it to open it."
+            voice["again"] = f"This question belongs to the shared text of {span}. Press S to hear it."
+            voice["passage"] = p.to_voice(shared["text"], both)
             parts.append(f'<details class="shared"><summary>Shared text for {span}</summary>{body.replace(" data-s", "")}</details>')
     text = q["text"] if q["text"].strip() else (f"Gap {n} in the text." if shared and re.search(rf"\(\s*{n}\s*\)", shared["text"]) else "")
     in_words = not any(q["options"].values())                     # (a), (b), (c) are then parts of the question, each on a line of its own
@@ -140,17 +143,21 @@ def build(exam: dict) -> str:
     doubtful = [d["n"] for d in data if d["v"]["doubt"]]
     few = len(doubtful)
     sure = (f'<div class="warned"><p><b>{"One question has" if few == 1 else f"{few} questions have"} a part that is not sure: {listing(doubtful)}.</b> You will hear a warning before '
-            f'{"it" if few == 1 else "each of them"}.</p></div>' if few else "<p>No question needed a warning.</p>")
+            f'{"it" if few == 1 else "each of them"}.</p></div>' if few else "<p>No conflicts flagged. The scan may still contain reading errors.</p>")
     sure += "".join(f'<div class="warned"><p>{html.escape(note)}</p></div>' for note in exam.get("notes", []))
     formulas = {x["id"]: {"say": x["say"], "mathml": x["mathml"], "steps": x["steps"]} for x in p.formulas.values() if x["steps"]}
-    ident = hashlib.sha1(json.dumps([exam["title"], [q["text"] for q in exam["questions"]]]).encode()).hexdigest()[:12]
+    ident = hashlib.sha256(json.dumps([exam["title"], minutes, labels, [
+        [q["n"],q["text"],q["options"],q.get("shared"),q.get("many")] for q in exam["questions"]
+    ]],sort_keys=True).encode()).hexdigest()[:20]
     blob = {"id": ident, "title": exam["title"], "minutes": minutes, "extra": extra, "labels": labels, "questions": data, "formulas": formulas}
+    if exam.get("sample_key"):
+        blob["sampleKey"] = exam["sample_key"]
     written = not any(any(q["options"].values()) for q in exam["questions"])
     most = max([4] + [len(q["options"]) for q in exam["questions"]])
     return fill_page("page.html", title=html.escape(exam["title"]), kicker=html.escape(exam.get("kicker", "Practice exam")), keys=f"{labels[0]} to {labels[most - 1]}",
                      do="Enter to write" if written else f"{labels[0]} to {labels[most - 1]} to answer", form="with a field for your answer" if written else "the options are radio buttons", check=" hidden" if written else "",
-                     facts=f"{count(len(data), 'question')}. Official time {duration(minutes)}.", sure=sure, clock=duration(minutes), extra=duration(extra),
-                     minus=html.escape(str(exam.get("minus", "1/3"))), footer=html.escape(exam.get("footer", "")), questions="\n".join(sections),
+                     facts=f"{count(len(data), 'question')}. Practice time {duration(minutes)}.", sure=sure, clock=duration(minutes), extra=duration(extra) or "0 minutes",
+                     minus=html.escape(str(exam.get("minus", "1/3"))), footer=html.escape(exam.get("footer", FOOTER)), questions="\n".join(sections),
                      script=_read("app.js"), data=json.dumps(blob, ensure_ascii=False).replace("</", "<\\/"))
 
 
@@ -167,5 +174,5 @@ def fill_page(name, **fill):
     return re.sub(r"\{\{(\w+)\}\}", lambda m: fill[m.group(1)], _read(name))
 
 
-FOOTER = ("Made by a machine from a scanned question paper, for candidates who cannot read print. It can contain errors. "
-          "Not connected with the authority that holds the examination. When in doubt, the printed paper counts.")
+FOOTER = ("Bolta Parcha is built on BharatGen Patram 1.5 7B. Practice only. "
+          "Independent of all examination bodies. Check disputed readings against the original.")

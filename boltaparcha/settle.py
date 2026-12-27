@@ -33,8 +33,12 @@ def _units(text):
     return [(m.start(), m.end(), b) for m in _UNIT.finditer(text) if m.end() not in dots and (b := _one_sign(bare(m.group(0))))]
 
 
-def _by_columns(text):
-    """Two lists side by side, read as a table, in the order of somebody who reads the left list first and then the right one."""
+def _by_columns(text, heads=False):
+    """Two lists side by side, read as a table, in the order of somebody who reads the left list first and then the right one.
+    heads: both headings come first, and then the lists."""
+    def in_turn(rows):
+        k = 1 if heads and len(rows) > 2 else 0
+        return [c for r in rows[:k] for c in r] + [r[i] for i in range(max(map(len, rows), default=0)) for r in rows[k:] if i < len(r)]
     out, rows = [], []
     for line in text.split("\n") + [""]:
         if line.count("|") > 1:
@@ -42,17 +46,17 @@ def _by_columns(text):
         elif rows and not line.strip():
             continue
         else:
-            out += [r[k] for k in range(max(map(len, rows), default=0)) for r in rows if k < len(r)] + [line]
+            out += in_turn(rows) + [line]
             rows = []
-    out += [r[k] for k in range(max(map(len, rows), default=0)) for r in rows if k < len(r)]
+    out += in_turn(rows)
     return "\n".join(out)
 
 
 def _same_lists(mine, other):
     """Is this the same text, with two lists read one after the other instead of side by side?"""
     a, b = mine.count("|") > 3, other.count("|") > 3
-    say = lambda t, table: [u[2] for u in _units(_by_columns(t) if table else t)]
-    return a != b and say(mine, a) == say(other, b)
+    say = lambda t, table, heads: [u[2] for u in _units(_by_columns(t, heads) if table else t)]
+    return a != b and any(say(mine, a, h) == say(other, b, h) for h in (False, True))
 
 
 def held(a, b):

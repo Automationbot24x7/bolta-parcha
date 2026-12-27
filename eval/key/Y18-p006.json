@@ -1,0 +1,61 @@
+{
+ "page": "Y18-p006",
+ "questions": [
+  {
+   "n": 20,
+   "before": "",
+   "text": "Which one of the following statements is related to frequency hopping spread spectrum ?",
+   "options": {
+    "a": "It is a spread spectrum technique which allows for the coexistence of multiple networks in the same area by separating different networks using different hopping sequences",
+    "b": "It is a spread spectrum technique which allows for the coexistence of multiple networks in the different area by separating different networks using different hopping sequences",
+    "c": "It is a spread spectrum technique which does not allow for the coexistence of multiple networks in the same area by separating same networks using different hopping sequences",
+    "d": "It is a spread spectrum technique which allows for the coexistence of single network in the different area by separating different networks using same hopping sequence"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 21,
+   "before": "",
+   "text": "Which one of the statements is NOT relevant to quantum computing ?",
+   "options": {
+    "a": "Quantum computing is that much more powerful functions may be computed using qubits and quantum gates",
+    "b": "Quantum operations are well adapted to describe discrete state changes, that is, transformations between an initial state and final state, without explicit reference to the passage of time",
+    "c": "Quantum computation does not support entanglement and measurements of a quantum computer's registers can yield only a small, discrete set of values",
+    "d": "Quantum computing is the use of quantum phenomena such as superposition and entanglement to perform the computation"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 22,
+   "before": "",
+   "text": "A device which exhibits irregular or unpredictable response times is called",
+   "options": {
+    "a": "Asynchronous",
+    "b": "Synchronous",
+    "c": "Sharable",
+    "d": "Non-sharable"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 23,
+   "before": "",
+   "text": "Which one of the following tables is used by operating system to keep the track of many I/O requests at the same time ?",
+   "options": {
+    "a": "File allocation table",
+    "b": "Device – status table",
+    "c": "Memory – status table",
+    "d": "Interrupt driven table"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

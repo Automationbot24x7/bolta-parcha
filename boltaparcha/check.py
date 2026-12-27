@@ -34,9 +34,24 @@ def same(name: str, x: str, y: str) -> bool:
 _ROMAN = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6}
 
 
+POINT = "a dash in it may be a decimal point"
+_DASHED = re.compile(r"(?<![\w.,/$-])(\d{1,2})-(\d{1,3})(?![\w.,/-]*\d|-)")
+
+
+def points_as_dashes(q):
+    """1\u00b7850 kg, with a raised point, may be read as 1-850 kg. Names of the parts with 2-050, or with one number before the dash and several behind it: 1-850 kg, 1-900 kg."""
+    found = [(name, m[1], m[2]) for name in PARTS for m in _DASHED.finditer(part(q, name))]
+    behind = {}
+    for name, a, b in found:
+        if name in OPTIONS:
+            behind.setdefault(a, set()).add(b)
+    odd = [name for name, a, b in found if len(b) > 1 and b[0] == "0" or name in OPTIONS and len(behind[a]) > 1 and all(int(b) > int(a) for b in behind[a]) and max(map(len, behind[a])) > 1]
+    return list(dict.fromkeys(odd))
+
+
 def oddities(q: dict) -> list[tuple[str, str]]:
     """[(part, what is odd)] for one question. An empty list does not prove that it is right."""
-    out = []
+    out = [(name, POINT) for name in points_as_dashes(q)]
     for name in PARTS:
         t = part(q, name)
         if re.search(r"\[unclear\]|\[illegible\]|\A\W*i don'?t know\W*\Z", t, re.I):
@@ -87,6 +102,9 @@ def _statements(q):
         named = [_ROMAN[r] for r in re.findall(r"\b(IV|VI|V|I{1,3})\b", opts)]
         if named and max(named) > max(romans):
             return [("text", "a statement named in the options is missing")]
+    named = [o for o in q["options"].values() if re.fullmatch(r"\W*(?:Both )?[1-6](?:\s*(?:,|and|&)\s*[1-6])+(?: only)?\W*", o)]
+    if len(named) > 2 and " and " in opts and not digits and not romans and not re.search(r"(?m)^\W{0,3}\d\s*[.)|]|\|", q["before"]) and not re.search(r"\b[1-4]\s*[.)]\s", text):
+        return [("text", "the statements are missing")]           # "1, 2 and 3" are the options, and the question has no list
     return []
 
 

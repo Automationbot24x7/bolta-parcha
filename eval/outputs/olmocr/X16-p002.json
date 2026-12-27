@@ -1,0 +1,46 @@
+{
+"text": "SECTION A\n(Compulsory Section)\n\nQ1. Write short notes on the following with neat, labelled diagrams, wherever necessary:  5×10=50\n\n(a) Pauling’s rule and coordination principle  5\n(b) Isochromes, melatopes (or melatope eyes) and isogyres  5\n(c) Partition coefficient or distribution coefficient and application of trace elements in petrogenesis  5\n(d) Petrogenetic implication of Samarium–Neodymium isotopic compositions  5\n(e) Myrmekite  5\n(f) IUGS classification of ultramafic rocks  5\n(g) Anatexis  5\n(h) P-T-t path for Granulite facies  5\n(i) Mantle plumes and their source  5\n(j) Magnetic field reversals  5",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 218,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+229,
+":",
+0.582
+],
+[
+233,
+"×",
+0.683
+],
+[
+244,
+" Paul",
+0.612
+],
+[
+252,
+"’s",
+0.512
+],
+[
+323,
+"at",
+0.88
+],
+[
+498,
+"–",
+0.674
+],
+[
+601,
+" Anat",
+0.711
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSECTION A\n(Compulsory Section)\n\nQ1. Write short notes on the following with neat, labelled diagrams, wherever necessary:  5×10=50\n\n(a) Pauling’s rule and coordination principle  5\n(b) Isochromes, melatopes (or melatope eyes) and isogyres  5\n(c) Partition coefficient or distribution coefficient and application of trace elements in petrogenesis  5\n(d) Petrogenetic implication of Samarium–Neodymium isotopic compositions  5\n(e) Myrmekite  5\n(f) IUGS classification of ultramafic rocks  5\n(g) Anatexis  5\n(h) P-T-t path for Granulite facies  5\n(i) Mantle plumes and their source  5\n(j) Magnetic field reversals  5"
+}

@@ -1,0 +1,61 @@
+{
+"text": "1. Which of the following are the elements of TQM?\n   1. Teamwork and Employee empowerment\n   2. Feedback mechanisms\n   3. Strong division of labour\n   4. Result oriented management\nSelect the correct answer using the code given below:\n(a) 1, 2 and 3 only\n(b) 1, 2 and 4 only\n(c) 3 and 4 only\n(d) 1, 2, 3 and 4\n\n2. The quality characteristics can be categorized in which of the following groupings?\n   1. Sensory characteristics\n   2. Structural characteristics\n   3. Statistical characteristics\n   4. Time oriented characteristics\nSelect the correct answer using the code given below:\n(a) 1, 2, 3 and 4\n(b) 1 and 4 only\n(c) 2 and 3 only\n(d) 1, 2 and 4 only\n\n3. What are the major categories for quality costs?\n   1. Prevention costs\n   2. Appraisal costs\n   3. Production costs\n   4. Internal failure costs\nSelect the correct answer using the code given below:\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3\n\nSelect the correct answer using the code given below:\n(a) 1, 2 and 3 only\n(b) 1, 2 and 4 only\n(c) 3 and 4 only\n(d) 1, 2, 3 and 4\n\n4. Consider the following statements regarding evaluating sampling plans:\n   1. If rectifying inspection is conducted for lots rejected by the sampling plan is the average total inspection.\n   2. The average number of items inspected for a series of lots in order to make a decision is the average sample number.\n   3. The average quality level of a series of batches that leave the inspection station after coming in for inspection at a certain quality level is the average outgoing quality limit.\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 522,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+159,
+"?\n",
+0.494
+],
+[
+292,
+"Select",
+0.839
+],
+[
+346,
+"(a",
+0.545
+],
+[
+422,
+"2",
+0.839
+],
+[
+972,
+"(a",
+0.815
+],
+[
+977,
+" and",
+0.763
+],
+[
+1039,
+"Select",
+0.677
+],
+[
+1091,
+":\n",
+0.789
+],
+[
+1093,
+"(a",
+0.705
+],
+[
+1098,
+",",
+0.619
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n1. Which of the following are the elements of TQM?\n   1. Teamwork and Employee empowerment\n   2. Feedback mechanisms\n   3. Strong division of labour\n   4. Result oriented management\nSelect the correct answer using the code given below:\n(a) 1, 2 and 3 only\n(b) 1, 2 and 4 only\n(c) 3 and 4 only\n(d) 1, 2, 3 and 4\n\n2. The quality characteristics can be categorized in which of the following groupings?\n   1. Sensory characteristics\n   2. Structural characteristics\n   3. Statistical characteristics\n   4. Time oriented characteristics\nSelect the correct answer using the code given below:\n(a) 1, 2, 3 and 4\n(b) 1 and 4 only\n(c) 2 and 3 only\n(d) 1, 2 and 4 only\n\n3. What are the major categories for quality costs?\n   1. Prevention costs\n   2. Appraisal costs\n   3. Production costs\n   4. Internal failure costs\nSelect the correct answer using the code given below:\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3\n\nSelect the correct answer using the code given below:\n(a) 1, 2 and 3 only\n(b) 1, 2 and 4 only\n(c) 3 and 4 only\n(d) 1, 2, 3 and 4\n\n4. Consider the following statements regarding evaluating sampling plans:\n   1. If rectifying inspection is conducted for lots rejected by the sampling plan is the average total inspection.\n   2. The average number of items inspected for a series of lots in order to make a decision is the average sample number.\n   3. The average quality level of a series of batches that leave the inspection station after coming in for inspection at a certain quality level is the average outgoing quality limit.\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3"
+}

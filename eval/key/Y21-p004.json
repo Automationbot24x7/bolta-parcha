@@ -1,0 +1,145 @@
+{
+ "page": "Y21-p004",
+ "questions": [
+  {
+   "n": 16,
+   "before": "",
+   "text": "Which one of the following statements regarding $B(OH)_3$ is correct ?",
+   "options": {
+    "a": "It is a hydroxide and a strong Brønsted base.",
+    "b": "It is a tribasic acid.",
+    "c": "It is a weak Lewis acid.",
+    "d": "It is a strong Brønsted acid."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 17,
+   "before": "",
+   "text": "The correct order of reducing nature of the oxy acids is :",
+   "options": {
+    "a": "$H_3PO_4 > H_3PO_3 > H_3PO_2$",
+    "b": "$H_3PO_2 > H_3PO_3 > H_3PO_4$",
+    "c": "$H_3PO_3 > H_3PO_4 > H_3PO_2$",
+    "d": "$H_3PO_2 > H_3PO_4 > H_3PO_3$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 18,
+   "before": "",
+   "text": "A salt with the stoichiometry $AB_2$ where $r(A^{4+}) = 63$ pm and $r(B^{2-}) = 140$ pm adopts :",
+   "options": {
+    "a": "Rutile structure",
+    "b": "Rock salt structure",
+    "c": "Fluorite structure",
+    "d": "Zinc Blende"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 19,
+   "before": "",
+   "text": "In $ZnS$ crystal lattice, $S^{2-}$ ions form two different close-packed arrays in which $Zn^{2+}$ occupies tetrahedral holes. Two structures adopted by $ZnS$ will be :",
+   "options": {
+    "a": "Zinc Blende (ccp), Wurtzrite (hcp)",
+    "b": "Zinc Blende (ccp), Wurtzrite (bcc)",
+    "c": "Zinc Blende (bcc), Wurtzrite (hcp)",
+    "d": "Zinc Blende (ccp), Wurtzrite (fcc)"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 20,
+   "before": "",
+   "text": "The cations $A^{+}$ will form the most ionic halide and $A^{3+}$ the most covalent halide with :",
+   "options": {
+    "a": "$I^{-}$ and $F^{-}$ respectively",
+    "b": "$F^{-}$ and $I^{-}$ respectively",
+    "c": "$F^{-}$ and $F^{-}$ respectively",
+    "d": "$I^{-}$ and $I^{-}$ respectively"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 21,
+   "before": "",
+   "text": "Doping $NiO$ with $Li_2O$ in presence of air/$O_2$ increases the electrical conductivity due to :",
+   "options": {
+    "a": "Formation of F centres in the $NiO$ lattice",
+    "b": "Formation of a Schottky defect in the $NiO$ lattice",
+    "c": "Formation of excess holes in the $NiO$ lattice",
+    "d": "Formation of a Frenkel defect in the $NiO$ lattice"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 22,
+   "before": "",
+   "text": "Which one of the following statements regarding ligand field theory is correct ?",
+   "options": {
+    "a": "It considers which atomic orbitals on the metal are used for bonding and predicts the shape and stability of the complex. However, it fails to explain electronic spectra and variation of magnetic properties with temperature.",
+    "b": "It considers that bonding in coordination compounds is purely electrostatic in nature arising due to ion-ion or ion-dipole attractions which remarkably explains the electronic spectra and magnetism in transition metal complexes.",
+    "c": "It provides some allowance for the possibility of some covalent interactions between the orbitals on the metal and ligand in form of $\\sigma$ overlap of orbitals, $\\pi$ overlap of orbitals or $d\\pi - p\\pi$ bonding (back bonding) due to $\\pi$ overlap of full d orbitals on the metal and with empty p orbitals on the ligands.",
+    "d": "It provides full allowance of both covalent and ionic contributions and much of the qualitative descriptions require symmetry and group theory approaches."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 23,
+   "before": "",
+   "text": "The hybridization of boron and oxygen atoms in boric acid ($H_3BO_3$) are respectively :",
+   "options": {
+    "a": "$sp^{3}$ and $sp^{2}$",
+    "b": "$sp^{3}$ and $sp^{3}$",
+    "c": "$sp^{2}$ and $sp^{2}$",
+    "d": "$sp^{2}$ and $sp^{3}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 24,
+   "before": "",
+   "text": "How many resonating structures are possible for $CO_3^{2-}$ ?",
+   "options": {
+    "a": "2",
+    "b": "3",
+    "c": "4",
+    "d": "5"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 25,
+   "before": "",
+   "text": "Which one of the following statements is not correct with respect to geometry and magnetism of the given complexes ?",
+   "options": {
+    "a": "$[Ni(CN)_4]^{2-}$ is square planar and diamagnetic.",
+    "b": "$[Ni(Cl)_4]^{2-}$ is tetrahedral and paramagnetic.",
+    "c": "$[Fe(CN)_6]^{4-}$ is octahedral and diamagnetic.",
+    "d": "$Ni(CO)_4$ is tetrahedral and paramagnetic."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

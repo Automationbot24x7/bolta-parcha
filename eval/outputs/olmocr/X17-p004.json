@@ -1,0 +1,176 @@
+{
+"text": "3.(c) विभिन्न प्रकार के एनार्थोसाइट्स के शैलवर्णनीय लक्षण बताएं। एनार्थोसाइट के शैलजन्तन पर रिप्पणी लिखिये।\n\nState the petrographic characters of different types of anorthosites. Write a note on petrogenesis of anorthosites.\n\n4.(a) अवसादी निष्केपण वातावरण से आप क्या समझते हैं? नदीय वातावरण का विवरण दीजिये।\n\nWhat do you understand by sedimentary depositional environment? Describe fluvial environment in detail.\n\n4.(b) खंडज अवसादी शैलों में प्रसंधन की विविध प्रक्रियाओं को समझाइये। साथ ही विभिन्न प्रसंधननीय संरचनाओं का वर्णन कीजिये।\n\nExplain different processes of diagenesis in clastic sedimentary rocks. Describe common diagenetic structures.\n\n4.(c) पेट्रोलियम संभावनाओं के आधार पर भारत के अवसादी द्रोणियों का वर्णन कीजिये।\n\nEnumerate the sedimentary basins of India based on their petroleum prospects.\n\nखण्ड 'B' SECTION 'B'\n\n5. निम्नलिखित में से प्रत्येक का उत्तर लगभग 150 शब्दों में दीजिए:\n\nAnswer the following in about 150 words each:\n\n5.(a) भौवैज्ञानिक समय अवधि में यूरेनियम निष्केपों के निर्माण में कौन कौन से प्रमुख परिवर्तन हुए हैं।\n\nWhat are the major changes in the process of formation of uranium deposits through geological time?\n\n5.(b) सिंघभूम अपरूपण क्षेत्र तथा खेत्री ताप्र पट्टिका में ताप्र निष्केपों के भौवैज्ञानिक विन्यास का वर्णन कीजिये।\n\nDescribe the geological setting of copper deposits in Singhbhum shear zone and Khetri copper belt.",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 789,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+21,
+" en",
+0.895
+],
+[
+111,
+".(",
+0.562
+],
+[
+136,
+"ार",
+0.726
+],
+[
+158,
+"न",
+0.643
+],
+[
+172,
+"ं",
+0.523
+],
+[
+173,
+"।",
+0.747
+],
+[
+186,
+" क",
+0.858
+],
+[
+197,
+"न",
+0.407
+],
+[
+201,
+" र",
+0.669
+],
+[
+203,
+"िप",
+0.849
+],
+[
+205,
+"्प",
+0.633
+],
+[
+207,
+"ण",
+0.792
+],
+[
+333,
+".\n\n",
+0.546
+],
+[
+336,
+"4",
+0.85
+],
+[
+350,
+"िष",
+0.829
+],
+[
+357,
+" व",
+0.557
+],
+[
+533,
+"ज",
+0.746
+],
+[
+557,
+"ध",
+0.69
+],
+[
+559,
+" क",
+0.551
+],
+[
+615,
+"न",
+0.697
+],
+[
+810,
+" द",
+0.501
+],
+[
+814,
+"ो",
+0.866
+],
+[
+818,
+"ो",
+0.898
+],
+[
+922,
+" '",
+0.817
+],
+[
+926,
+" SECTION",
+0.511
+],
+[
+1004,
+":\n\n",
+0.873
+],
+[
+1061,
+"ौ",
+0.844
+],
+[
+1062,
+"व",
+0.867
+],
+[
+1257,
+"5",
+0.867
+],
+[
+1266,
+"घ",
+0.807
+],
+[
+1273,
+"र",
+0.428
+],
+[
+1291,
+"ेत",
+0.881
+],
+[
+1298,
+"ाप",
+0.526
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n3.(c) विभिन्न प्रकार के एनार्थोसाइट्स के शैलवर्णनीय लक्षण बताएं। एनार्थोसाइट के शैलजन्तन पर रिप्पणी लिखिये।\n\nState the petrographic characters of different types of anorthosites. Write a note on petrogenesis of anorthosites.\n\n4.(a) अवसादी निष्केपण वातावरण से आप क्या समझते हैं? नदीय वातावरण का विवरण दीजिये।\n\nWhat do you understand by sedimentary depositional environment? Describe fluvial environment in detail.\n\n4.(b) खंडज अवसादी शैलों में प्रसंधन की विविध प्रक्रियाओं को समझाइये। साथ ही विभिन्न प्रसंधननीय संरचनाओं का वर्णन कीजिये।\n\nExplain different processes of diagenesis in clastic sedimentary rocks. Describe common diagenetic structures.\n\n4.(c) पेट्रोलियम संभावनाओं के आधार पर भारत के अवसादी द्रोणियों का वर्णन कीजिये।\n\nEnumerate the sedimentary basins of India based on their petroleum prospects.\n\nखण्ड 'B' SECTION 'B'\n\n5. निम्नलिखित में से प्रत्येक का उत्तर लगभग 150 शब्दों में दीजिए:\n\nAnswer the following in about 150 words each:\n\n5.(a) भौवैज्ञानिक समय अवधि में यूरेनियम निष्केपों के निर्माण में कौन कौन से प्रमुख परिवर्तन हुए हैं।\n\nWhat are the major changes in the process of formation of uranium deposits through geological time?\n\n5.(b) सिंघभूम अपरूपण क्षेत्र तथा खेत्री ताप्र पट्टिका में ताप्र निष्केपों के भौवैज्ञानिक विन्यास का वर्णन कीजिये।\n\nDescribe the geological setting of copper deposits in Singhbhum shear zone and Khetri copper belt."
+}

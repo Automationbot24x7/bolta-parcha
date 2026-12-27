@@ -1,0 +1,131 @@
+{
+"text": "खण्ड\u2014A / SECTION\u2014A\n\n1. निम्नलिखित पर टिप्पणियाँ लिखिये, जो प्रत्येक लगभग 150 शब्दों में हो :\nWrite notes on the following in about 150 words each : 10×5=50\n\n(a) उभयपक्षीय और द्विपक्षीय बंशानुक्रम\nBilineal and bilateral descents\n\n(b) धर्म और जादू-टोना के बीच अंतर\nDifference between religion and magic\n\n(c) संरचनात्मक-प्रकारीवाद के मूल सिद्धांत\nBasic tenets of structural-functionalism\n\n(d) अवचारिक संप्रेषण\nNon-verbal communication\n\n(e) प्रश्नावली\nQuestionnaire\n\n2. (a) नूर्विज्ञान में संस्कृति की संकल्पना के विकास की विवेचना कीजिए।\nDiscuss the development of the concept of culture in Anthropology. 20\n\n(b) बंधुतावाची शब्दावली के निर्धारकों पर प्रकाश डालिए।\nElucidate the determinants of Kinship terminology. 15\n\n(c) भारत के जनजातीय समाजों में अधिमान्य विवाह के विभिन्न रूपों की उपयुक्त उदाहरणों सहित विवेचना कीजिए।\nDiscuss the different forms of preferential marriage with suitable examples from tribal societies in India. 15\n\n3. (a) जनजातीय समाजों में धर्म के विभिन्न परम्परागत रूपों की विवेचना कीजिए।\nDiscuss the different traditional forms of religion in tribal societies. 20\n\n(b) बैंड के विशिष्ट लक्षणों का उपयुक्त उदाहरणों सहित उल्लेख कीजिए।\nMention the characteristic features of band with suitable examples. 15\n\n(c) विनिमय प्रणाली के विभिन्न रूपों की उचित उदाहरणों की सहायता से व्याख्या कीजिए।\nWith the help of appropriate examples, explain the various forms of exchange system. 15",
+"stop": "stop",
+"tokens_in": 1602,
+"tokens_out": 816,
+"batch_seconds": 258.4,
+"batch_size": 44,
+"low": [
+[
+21,
+" hi",
+0.897
+],
+[
+114,
+"\u2014",
+0.736
+],
+[
+161,
+"िय",
+0.573
+],
+[
+200,
+" :\n",
+0.898
+],
+[
+255,
+" :",
+0.409
+],
+[
+294,
+" ब",
+0.499
+],
+[
+297,
+"श",
+0.887
+],
+[
+358,
+"न",
+0.87
+],
+[
+433,
+"ी",
+0.383
+],
+[
+434,
+"व",
+0.337
+],
+[
+502,
+"च",
+0.627
+],
+[
+503,
+"ार",
+0.413
+],
+[
+510,
+"प",
+0.543
+],
+[
+579,
+" न",
+0.707
+],
+[
+581,
+"ू",
+0.86
+],
+[
+582,
+"र",
+0.45
+],
+[
+583,
+"्व",
+0.835
+],
+[
+630,
+"िव",
+0.663
+],
+[
+724,
+"ाव",
+0.887
+],
+[
+726,
+"ाच",
+0.882
+],
+[
+749,
+"क",
+0.895
+],
+[
+842,
+"ी",
+0.87
+],
+[
+858,
+"िम",
+0.766
+],
+[
+860,
+"ान",
+0.893
+]
+],
+"raw": "---\nprimary_language: hi\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nखण्ड\u2014A / SECTION\u2014A\n\n1. निम्नलिखित पर टिप्पणियाँ लिखिये, जो प्रत्येक लगभग 150 शब्दों में हो :\nWrite notes on the following in about 150 words each : 10×5=50\n\n(a) उभयपक्षीय और द्विपक्षीय बंशानुक्रम\nBilineal and bilateral descents\n\n(b) धर्म और जादू-टोना के बीच अंतर\nDifference between religion and magic\n\n(c) संरचनात्मक-प्रकारीवाद के मूल सिद्धांत\nBasic tenets of structural-functionalism\n\n(d) अवचारिक संप्रेषण\nNon-verbal communication\n\n(e) प्रश्नावली\nQuestionnaire\n\n2. (a) नूर्विज्ञान में संस्कृति की संकल्पना के विकास की विवेचना कीजिए।\nDiscuss the development of the concept of culture in Anthropology. 20\n\n(b) बंधुतावाची शब्दावली के निर्धारकों पर प्रकाश डालिए।\nElucidate the determinants of Kinship terminology. 15\n\n(c) भारत के जनजातीय समाजों में अधिमान्य विवाह के विभिन्न रूपों की उपयुक्त उदाहरणों सहित विवेचना कीजिए।\nDiscuss the different forms of preferential marriage with suitable examples from tribal societies in India. 15\n\n3. (a) जनजातीय समाजों में धर्म के विभिन्न परम्परागत रूपों की विवेचना कीजिए।\nDiscuss the different traditional forms of religion in tribal societies. 20\n\n(b) बैंड के विशिष्ट लक्षणों का उपयुक्त उदाहरणों सहित उल्लेख कीजिए।\nMention the characteristic features of band with suitable examples. 15\n\n(c) विनिमय प्रणाली के विभिन्न रूपों की उचित उदाहरणों की सहायता से व्याख्या कीजिए।\nWith the help of appropriate examples, explain the various forms of exchange system. 15"
+}

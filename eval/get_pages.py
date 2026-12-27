@@ -2,6 +2,8 @@
 
   python eval/get_pages.py --out pages              80 English test pages and the 52 Hindi pages that face them
   python eval/get_pages.py --out pages --practice   the 16 practice pages used while building
+  python eval/get_pages.py --out pages --fresh      the 24 pages of new papers, with 14 Hindi ones
+  python eval/get_pages.py --out pages --others     the 20 pages of the other exams, most of them answered in writing
   python eval/get_pages.py --out pages --whole 01   every page of one paper
 
 The papers are downloaded from the commission's own site and checked against the fingerprints in testset.json.
@@ -52,14 +54,16 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--pdf-dir", default=None)
     ap.add_argument("--practice", action="store_true")
+    ap.add_argument("--fresh", action="store_true")
+    ap.add_argument("--others", action="store_true")
     ap.add_argument("--whole", nargs="*", default=[])
     a = ap.parse_args()
     pdf_dir = a.pdf_dir or os.path.join(a.out, "pdf")
     os.makedirs(pdf_dir, exist_ok=True)
     os.makedirs(a.out, exist_ok=True)
-    papers = json.load(open(os.path.join(HERE, "devset.json" if a.practice else "testset.json"), encoding="utf-8"))["papers"]
+    papers = json.load(open(os.path.join(HERE, "devset.json" if a.practice else "fresh.json" if a.fresh else "others.json" if a.others else "testset.json"), encoding="utf-8"))["papers"]
     if a.whole:
-        papers = [p for f in ("testset.json", "devset.json") for p in json.load(open(os.path.join(HERE, f), encoding="utf-8"))["papers"] if p["id"] in a.whole]
+        papers = [p for f in ("testset.json", "devset.json", "fresh.json", "others.json") for p in json.load(open(os.path.join(HERE, f), encoding="utf-8"))["papers"] if p["id"] in a.whole]
     with ThreadPoolExecutor(4) as ex:
         for line in ex.map(one, [(p, pdf_dir, a.out, bool(a.whole)) for p in papers]):
             print(line, flush=True)
