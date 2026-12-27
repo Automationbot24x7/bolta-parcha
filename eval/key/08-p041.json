@@ -1,0 +1,89 @@
+{
+ "page": "08-p041",
+ "questions": [
+  {
+   "n": 68,
+   "before": "",
+   "text": "If every alternative letter of the English alphabet from B onwards (including B) is written in lower case (small letters) and the remaining letters are capitalized, then how is the first month of the second half of the year written ?",
+   "options": {
+    "a": "JuLY",
+    "b": "jULy",
+    "c": "jUly",
+    "d": "jUlY"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "",
+   "text": "Sunita cuts a sheet of paper into three pieces. Length of first piece is equal to the average of the three single digit odd prime numbers. Length of the second piece is equal to that of the first plus one-third the length of the third. The third piece is as long as the other two pieces together. The length of the original sheet of paper is",
+   "options": {
+    "a": "13 units",
+    "b": "15 units",
+    "c": "16 units",
+    "d": "30 units"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 70,
+   "before": "",
+   "text": "In the sequence 1, 5, 7, 3, 5, 7, 4, 3, 5, 7, how many such 5s are there which are not immediately preceded by 3 but are immediately followed by 7 ?",
+   "options": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "None"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 71,
+   "before": "",
+   "text": "A joint family consists of seven members A, B, C, D, E, F and G with three females. G is a widow and sister-in-law of D's father F. B and D are siblings and A is daughter of B. C is cousin of B. Who is E ?\n1. Wife of F\n2. Grandmother of A\n3. Aunt of C\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 72,
+   "before": "",
+   "text": "Each face of a cube can be painted in black or white colours. In how many different ways can the cube be painted ?",
+   "options": {
+    "a": "9",
+    "b": "10",
+    "c": "11",
+    "d": "12"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 73,
+   "before": "",
+   "text": "How many triplets $(x, y, z)$ satisfy the equation $x + y + z = 6$, where $x$, $y$ and $z$ are natural numbers ?",
+   "options": {
+    "a": "4",
+    "b": "5",
+    "c": "9",
+    "d": "10"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

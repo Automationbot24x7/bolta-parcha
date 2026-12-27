@@ -1,0 +1,668 @@
+{
+ "title": "Model paper: General Ability and Mathematics",
+ "kicker": "Practice exam",
+ "minutes": 30,
+ "minus": "1/3",
+ "footer": "Made by a machine from a scanned question paper, for candidates who cannot read print. It can contain errors. Not connected with the authority that holds the examination. When in doubt, the printed paper counts.",
+ "notes": [],
+ "questions": [
+  {
+   "n": 1,
+   "before": "",
+   "text": "How many digits does the number $5^5 \\times 2^8$ have?",
+   "options": {
+    "a": "5",
+    "b": "6",
+    "c": "7",
+    "d": "8"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, upper half",
+   "box": [
+    0,
+    115,
+    826,
+    466
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 2,
+   "before": "",
+   "text": "If $\\frac{x}{y} = \\frac{3}{4}$, then what is the value of $\\frac{x^2 + y^2}{x^2 - y^2}$?",
+   "options": {
+    "a": "$-\\frac{25}{7}$",
+    "b": "$\\frac{25}{7}$",
+    "c": "$-\\frac{7}{25}$",
+    "d": "$\\frac{7}{25}$"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, upper half",
+   "box": [
+    0,
+    463,
+    826,
+    1037
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 3,
+   "before": "",
+   "text": "If $\\alpha$ and $\\beta$ are the roots of the equation $x^2 - 7x + 12 = 0$, then what is $\\alpha^2 + \\beta^2$ equal to?",
+   "options": {
+    "a": "24",
+    "b": "25",
+    "c": "37",
+    "d": "49"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, middle",
+   "box": [
+    0,
+    1034,
+    826,
+    1447
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 4,
+   "before": "",
+   "text": "What is $\\int_0^{\\frac{\\pi}{2}} \\sin^2 x \\, dx$ equal to?",
+   "options": {
+    "a": "$\\frac{\\pi}{2}$",
+    "b": "$\\frac{\\pi}{4}$",
+    "c": "1",
+    "d": "$\\pi$"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, lower half",
+   "box": [
+    0,
+    1444,
+    826,
+    1801
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 5,
+   "before": "",
+   "text": "If $A = \\begin{bmatrix} 2 & 1 \\\\ 5 & 3 \\end{bmatrix}$, then what is $A^{-1}$ equal to ?",
+   "options": {
+    "a": "$\\begin{bmatrix} 3 & -1 \\\\ -5 & 2 \\end{bmatrix}$",
+    "b": "$\\begin{bmatrix} 3 & 1 \\\\ 5 & 2 \\end{bmatrix}$",
+    "c": "$\\begin{bmatrix} -3 & 1 \\\\ 5 & -2 \\end{bmatrix}$",
+    "d": "$\\begin{bmatrix} 2 & -1 \\\\ -5 & 3 \\end{bmatrix}$"
+   },
+   "doubts": [],
+   "witness": [
+    "looked again"
+   ],
+   "gap": false,
+   "place": "right column, upper half",
+   "box": [
+    834,
+    101,
+    1653,
+    698
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 6,
+   "before": "",
+   "text": "Propane burns completely in oxygen :\n$C_3H_8 + xO_2 \\rightarrow 3CO_2 + 4H_2O$\nWhat is the value of $x$ ?",
+   "options": {
+    "a": "3",
+    "b": "4",
+    "c": "5",
+    "d": "7"
+   },
+   "doubts": [],
+   "witness": [
+    "looked again"
+   ],
+   "gap": false,
+   "place": "right column, upper half",
+   "box": [
+    834,
+    695,
+    1653,
+    1129
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 7,
+   "before": "",
+   "text": "Match List I with List II and select the correct answer using the code given below the Lists :\n\n| List I (Quantity) | List II (Unit) |\n\n| A. Force | 1. pascal |\n| B. Power | 2. coulomb |\n| C. Pressure | 3. newton |\n| D. Electric charge | 4. watt |\n\nCode :",
+   "options": {
+    "a": "3 4 1 2",
+    "b": "3 1 4 2",
+    "c": "2 4 1 3",
+    "d": "4 3 1 2"
+   },
+   "doubts": [],
+   "witness": [
+    "looked again"
+   ],
+   "gap": false,
+   "place": "right column, lower half",
+   "box": [
+    834,
+    1126,
+    1653,
+    1938
+   ],
+   "sure": true,
+   "page": 3,
+   "shared": null
+  },
+  {
+   "n": 8,
+   "before": "",
+   "text": "Consider the following statements about braille :\n1. A braille cell usually has six dots.\n2. Bharati Braille gives one common system for the scripts of India.\n3. Braille was invented by Helen Keller.\nWhich of the statements given above are correct ?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, upper half",
+   "box": [
+    0,
+    115,
+    826,
+    844
+   ],
+   "sure": true,
+   "page": 5,
+   "shared": null
+  },
+  {
+   "n": 9,
+   "before": "",
+   "text": "Consider the following statements about the yellow tactile tiles on railway platforms :\n1. Raised bars show the direction in which one can walk.\n2. Raised dots warn of a danger ahead, such as the edge of the platform.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, middle",
+   "box": [
+    0,
+    840,
+    826,
+    1507
+   ],
+   "sure": true,
+   "page": 5,
+   "shared": null
+  },
+  {
+   "n": 10,
+   "before": "For the next three (03) items :\nThe table shows how many books a library lent in four months.\n\n| Month | Print | Braille | Audio |\n\n| January | 420 | 35 | 120 |\n| February | 380 | 42 | 150 |\n| March | 450 | 38 | 165 |\n| April | 500 | 45 | 180 |",
+   "text": "In which month was the share of audio books in all books lent the highest ?",
+   "options": {
+    "a": "January",
+    "b": "February",
+    "c": "March",
+    "d": "April"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, upper half",
+   "box": [
+    834,
+    645,
+    1653,
+    1009
+   ],
+   "sure": true,
+   "page": 5,
+   "shared": {
+    "text": "For the next three (03) items :\nThe table shows how many books a library lent in four months.\n\n| Month | Print | Braille | Audio |\n\n| January | 420 | 35 | 120 |\n| February | 380 | 42 | 150 |\n| March | 450 | 38 | 165 |\n| April | 500 | 45 | 180 |",
+    "first": 10,
+    "last": 12,
+    "options": {}
+   }
+  },
+  {
+   "n": 11,
+   "before": "",
+   "text": "How many braille books were lent in the four months together ?",
+   "options": {
+    "a": "150",
+    "b": "155",
+    "c": "160",
+    "d": "165"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, middle",
+   "box": [
+    834,
+    1006,
+    1653,
+    1369
+   ],
+   "sure": true,
+   "page": 5,
+   "shared": {
+    "text": "For the next three (03) items :\nThe table shows how many books a library lent in four months.\n\n| Month | Print | Braille | Audio |\n\n| January | 420 | 35 | 120 |\n| February | 380 | 42 | 150 |\n| March | 450 | 38 | 165 |\n| April | 500 | 45 | 180 |",
+    "first": 10,
+    "last": 12,
+    "options": {}
+   }
+  },
+  {
+   "n": 12,
+   "before": "",
+   "text": "By what percentage did the number of audio books lent rise from January to April ?",
+   "options": {
+    "a": "40%",
+    "b": "45%",
+    "c": "50%",
+    "d": "60%"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, lower half",
+   "box": [
+    834,
+    1366,
+    1653,
+    1724
+   ],
+   "sure": true,
+   "page": 5,
+   "shared": {
+    "text": "For the next three (03) items :\nThe table shows how many books a library lent in four months.\n\n| Month | Print | Braille | Audio |\n\n| January | 420 | 35 | 120 |\n| February | 380 | 42 | 150 |\n| March | 450 | 38 | 165 |\n| April | 500 | 45 | 180 |",
+    "first": 10,
+    "last": 12,
+    "options": {}
+   }
+  },
+  {
+   "n": 13,
+   "before": "",
+   "text": "In the circuit shown, what is the current that the battery supplies ?\n[figure]",
+   "options": {
+    "a": "1 A",
+    "b": "2 A",
+    "c": "3 A",
+    "d": "4 A"
+   },
+   "doubts": [],
+   "witness": [
+    "looked again"
+   ],
+   "gap": false,
+   "figure": "The drawing is a simple electrical circuit diagram. It shows a battery labeled \"12 V\" connected in series with a resistor labeled \"4 Ω\". This is followed by a parallel branch containing two resistors, one labeled \"6 Ω\" and the other \"3 Ω\". The entire circuit is connected to a common ground line at the bottom.",
+   "place": "left column, upper half",
+   "box": [
+    0,
+    114,
+    826,
+    792
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": null
+  },
+  {
+   "n": 14,
+   "before": "",
+   "text": "If $\\tan \\theta = \\frac{5}{12}$, where $0 < \\theta < \\frac{\\pi}{2}$, then what is $\\sin \\theta + \\cos \\theta$ equal to ?",
+   "options": {
+    "a": "$\\frac{17}{13}$",
+    "b": "$\\frac{13}{17}$",
+    "c": "$\\frac{7}{13}$",
+    "d": "1"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, middle",
+   "box": [
+    0,
+    789,
+    826,
+    1515
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": null
+  },
+  {
+   "n": 15,
+   "before": "Directions : In the next item some parts of a sentence have been jumbled up. Rearrange the parts labelled P, Q, R and S to make a correct sentence.",
+   "text": "[P] left the hall quietly [Q] who had finished early [R] before the bell rang [S] the candidates",
+   "options": {
+    "a": "SQPR",
+    "b": "SPQR",
+    "c": "QSRP",
+    "d": "RSPQ"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, lower half",
+   "box": [
+    0,
+    1512,
+    826,
+    1989
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": {
+    "text": "Directions : In the next item some parts of a sentence have been jumbled up. Rearrange the parts labelled P, Q, R and S to make a correct sentence.",
+    "first": 15,
+    "last": 15,
+    "options": {}
+   }
+  },
+  {
+   "n": 16,
+   "before": "",
+   "text": "She has been waiting ____ ten o'clock.",
+   "options": {
+    "a": "for",
+    "b": "since",
+    "c": "from",
+    "d": "by"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, upper half",
+   "box": [
+    834,
+    115,
+    1653,
+    431
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": null
+  },
+  {
+   "n": 17,
+   "before": "",
+   "text": "Through which one of the following States does the Tropic of Cancer pass ?",
+   "options": {
+    "a": "Kerala",
+    "b": "Punjab",
+    "c": "Madhya Pradesh",
+    "d": "Tamil Nadu"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, middle",
+   "box": [
+    834,
+    428,
+    1653,
+    1593
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": null
+  },
+  {
+   "n": 18,
+   "before": "Directions : Each of the next two (02) items consists of two statements, Statement (I) and Statement (II). Examine them and select the answer using the code given below :\n\n(a) Both statements are true and Statement (II) is the correct explanation of Statement (I)\n(b) Both statements are true but Statement (II) is not the correct explanation of Statement (I)\n(c) Statement (I) is true but Statement (II) is false\n(d) Statement (I) is false but Statement (II) is true",
+   "text": "Statement (I) : Sound travels faster in water than in air.\nStatement (II) : Water is much harder to compress than air.",
+   "options": {
+    "a": "Both statements are true and Statement (II) is the correct explanation of Statement (I)",
+    "b": "Both statements are true but Statement (II) is not the correct explanation of Statement (I)",
+    "c": "Statement (I) is true but Statement (II) is false",
+    "d": "Statement (I) is false but Statement (II) is true"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, lower half",
+   "box": [
+    834,
+    1590,
+    1653,
+    1850
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": {
+    "text": "Directions : Each of the next two (02) items consists of two statements, Statement (I) and Statement (II). Examine them and select the answer using the code given below :\n\n(a) Both statements are true and Statement (II) is the correct explanation of Statement (I)\n(b) Both statements are true but Statement (II) is not the correct explanation of Statement (I)\n(c) Statement (I) is true but Statement (II) is false\n(d) Statement (I) is false but Statement (II) is true",
+    "first": 18,
+    "last": 19,
+    "options": {
+     "a": "Both statements are true and Statement (II) is the correct explanation of Statement (I)",
+     "b": "Both statements are true but Statement (II) is not the correct explanation of Statement (I)",
+     "c": "Statement (I) is true but Statement (II) is false",
+     "d": "Statement (I) is false but Statement (II) is true"
+    }
+   },
+   "options_from_directions": true
+  },
+  {
+   "n": 19,
+   "before": "",
+   "text": "Statement (I) : The Moon always shows nearly the same face to the Earth.\nStatement (II) : The Moon does not rotate on its axis.",
+   "options": {
+    "a": "Both statements are true and Statement (II) is the correct explanation of Statement (I)",
+    "b": "Both statements are true but Statement (II) is not the correct explanation of Statement (I)",
+    "c": "Statement (I) is true but Statement (II) is false",
+    "d": "Statement (I) is false but Statement (II) is true"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, lower half",
+   "box": [
+    834,
+    1846,
+    1653,
+    2039
+   ],
+   "sure": true,
+   "page": 7,
+   "shared": {
+    "text": "Directions : Each of the next two (02) items consists of two statements, Statement (I) and Statement (II). Examine them and select the answer using the code given below :\n\n(a) Both statements are true and Statement (II) is the correct explanation of Statement (I)\n(b) Both statements are true but Statement (II) is not the correct explanation of Statement (I)\n(c) Statement (I) is true but Statement (II) is false\n(d) Statement (I) is false but Statement (II) is true",
+    "first": 18,
+    "last": 19,
+    "options": {
+     "a": "Both statements are true and Statement (II) is the correct explanation of Statement (I)",
+     "b": "Both statements are true but Statement (II) is not the correct explanation of Statement (I)",
+     "c": "Statement (I) is true but Statement (II) is false",
+     "d": "Statement (I) is false but Statement (II) is true"
+    }
+   },
+   "options_from_directions": true
+  },
+  {
+   "n": 20,
+   "before": "",
+   "text": "What is the next number in the sequence 2, 6, 12, 20, 30, ... ?",
+   "options": {
+    "a": "36",
+    "b": "40",
+    "c": "42",
+    "d": "44"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, upper half",
+   "box": [
+    0,
+    113,
+    826,
+    477
+   ],
+   "sure": true,
+   "page": 9,
+   "shared": null
+  },
+  {
+   "n": 21,
+   "before": "",
+   "text": "If $\\log_{10} 2 = 0.3010$, then what is $\\log_{10} 5$ equal to ?",
+   "options": {
+    "a": "0.6990",
+    "b": "0.6090",
+    "c": "0.3980",
+    "d": "0.7990"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, upper half",
+   "box": [
+    0,
+    474,
+    826,
+    838
+   ],
+   "sure": true,
+   "page": 9,
+   "shared": null
+  },
+  {
+   "n": 22,
+   "before": "",
+   "text": "What is the distance between the points $(-3, 4)$ and $(5, -2)$ ?",
+   "options": {
+    "a": "8",
+    "b": "10",
+    "c": "12",
+    "d": "14"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "left column, middle",
+   "box": [
+    0,
+    835,
+    826,
+    1140
+   ],
+   "sure": true,
+   "page": 9,
+   "shared": null
+  },
+  {
+   "n": 23,
+   "before": "",
+   "text": "A sum of ₹ 8,000 is invested at 10% per annum, compounded yearly. What is the amount after 2 years ?",
+   "options": {
+    "a": "₹ 9,600",
+    "b": "₹ 9,680",
+    "c": "₹ 9,860",
+    "d": "₹ 9,800"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, upper half",
+   "box": [
+    834,
+    116,
+    1653,
+    527
+   ],
+   "sure": true,
+   "page": 9,
+   "shared": null
+  },
+  {
+   "n": 24,
+   "before": "",
+   "text": "How many kinds of disability are listed in the Rights of Persons with Disabilities Act, 2016 ?",
+   "options": {
+    "a": "7",
+    "b": "19",
+    "c": "21",
+    "d": "25"
+   },
+   "doubts": [],
+   "witness": [],
+   "gap": false,
+   "place": "right column, upper half",
+   "box": [
+    834,
+    524,
+    1653,
+    881
+   ],
+   "sure": true,
+   "page": 9,
+   "shared": null
+  }
+ ],
+ "facts": {
+  "pages": 9,
+  "read": [
+   3,
+   5,
+   7,
+   9
+  ],
+  "without_questions": [
+   1
+  ],
+  "only_hindi": [
+   2,
+   4,
+   6,
+   8
+  ],
+  "twins": {
+   "1": null,
+   "3": "2",
+   "5": "4",
+   "7": "6",
+   "9": "8"
+  },
+  "questions": 24,
+  "not_sure": [],
+  "looks": 0,
+  "seconds": 14.6,
+  "not_read": [],
+  "notes": []
+ }
+}

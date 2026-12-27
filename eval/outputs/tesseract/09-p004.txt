@@ -1,0 +1,72 @@
+SRCY-S-ADN
+
+How many numbers between 100 and 1000
+can be formed with the digits 5, 6, 7,°8, 9, if
+the repetition of digits is not allowed ?
+
+(a). = 8°
+(b) 53
+(c) 120
+(d) 60
+
+The number of non-zero integral solutions of
+
+the equation |1-2i|*=5° is
+
+(a) Zero (No solution)
+(b) One
+
+(c) Two
+
+(d) Three
+
+If the ratio of AM to GM of two positive
+
+numbers a and b is 5: 8, then a:b is
+
+equal to
+
+(a) 3:5
+(b) ° 259
+(ey Deal
+(d) ° 623
+
+10.
+
+11.
+
+12.
+
+(4-A)
+
+If the coefficients of a™ and a® in. the
+expansion of (1 + a)™* are a and , then
+
+which one of the following is correct ?
+
+(a) a=26
+
+(b) a=B
+
+(c) 2a=f
+
+(d) a=(m+n)p
+
+If x + log,,(1 +.8*) = x log,,5 + log,, 12,
+
+where x is an integer, then what is x equal to ?
+
+(a) -38
+(b) 2
+(
+(d) 8
+
+How many four-digit numbers divisible by
+
+10 can be formed using 1, 5, 0, 6, 7 without
+
+repetition of digits ?
+(a) 24
+(b) 36
+(c) 44
+(d) 64

@@ -1,0 +1,61 @@
+{
+ "page": "05-p041",
+ "questions": [
+  {
+   "n": 68,
+   "before": "",
+   "text": "The average rainfall in a city for the first four days was recorded to be 0.40 inch. The rainfall on the last two days was in the ratio of 4 : 3. The average of six days was 0.50 inch. What was the rainfall on the fifth day?",
+   "options": {
+    "a": "0.60 inch",
+    "b": "0.70 inch",
+    "c": "0.80 inch",
+    "d": "0.90 inch"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "Directions for the following 3 (three) items : Consider the given information and answer the three items that follow.\nA, B, C, D, E, F and G are Lecturers from different cities\u2014Hyderabad, Delhi, Shillong, Kanpur, Chennai, Mumbai and Srinagar (not necessarily in the same order) who participated in a conference. Each one of them is specialized in a different subject, viz., Economics, Commerce, History, Sociology, Geography, Mathematics and Statistics (not necessarily in the same order). Further\n1. Lecturer from Kanpur is specialized in Geography\n2. Lecturer D is from Shillong\n3. Lecturer C from Delhi is specialized in Sociology\n4. Lecturer B is specialized in neither History nor Mathematics\n5. Lecturer A who is specialized in Economics does not belong to Hyderabad\n6. Lecturer F who is specialized in Commerce belongs to Srinagar\n7. Lecturer G who is specialized in Statistics belongs to Chennai",
+   "text": "Who is specialized in Geography?",
+   "options": {
+    "a": "B",
+    "b": "D",
+    "c": "E",
+    "d": "Cannot be determined as data are inadequate"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 70,
+   "before": "",
+   "text": "To which city does the Lecturer specialized in Economics belong?",
+   "options": {
+    "a": "Hyderabad",
+    "b": "Mumbai",
+    "c": "Neither Hyderabad nor Mumbai",
+    "d": "Cannot be determined as data are inadequate"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 71,
+   "before": "",
+   "text": "Who of the following belongs to Hyderabad?",
+   "options": {
+    "a": "B",
+    "b": "E",
+    "c": "Neither B nor E",
+    "d": "Cannot be determined as data are inadequate"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

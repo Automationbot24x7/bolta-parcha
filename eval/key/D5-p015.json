@@ -1,0 +1,75 @@
+{
+ "page": "D5-p015",
+ "questions": [
+  {
+   "n": 34,
+   "before": "",
+   "text": "A locomotive engine can go 40 km/hr. Its speed gets reduced by a quantity that varies directly as the square root of the number of wagons attached. It is known that its speed becomes 16 km/hr if 36 wagons are attached. What is the smallest number of wagons with which the engine is unable to move ?",
+   "options": {
+    "a": "100",
+    "b": "81",
+    "c": "64",
+    "d": "49"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 35,
+   "before": "",
+   "text": "Two numbers P and Q are such that $P : Q = x : y$. If 1 is added to both the numbers, the ratio becomes 7 : 10. If 3 is added to both the numbers, the ratio becomes 3 : 4. What is $(x + y) : (x - y)$ equal to ?",
+   "options": {
+    "a": "$-5$",
+    "b": "$-3$",
+    "c": "3",
+    "d": "Cannot be determined due to insufficient data"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 36,
+   "before": "",
+   "text": "ABC is a triangle right-angled at C. A semicircle is drawn on AB as diameter. Let P be any point on AC produced such that AP = AB = 10 cm. Further, B and P are joined. If BC = 8 cm, then what is BP equal to ?",
+   "options": {
+    "a": "$4\\sqrt{5}$ cm",
+    "b": "9 cm",
+    "c": "10 cm",
+    "d": "$5\\sqrt{5}$ cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 37,
+   "before": "",
+   "text": "All possible groups of 3 distinct numbers from among A, B, C, D and E are formed. If the aggregate of sums of numbers of each group is 120, then what is the arithmetic mean of A, B, C, D and E ?",
+   "options": {
+    "a": "4",
+    "b": "5",
+    "c": "10",
+    "d": "20"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 38,
+   "before": "",
+   "text": "The arithmetic mean of 100 observations is 50. If 10 is added to each observation then what will be the new arithmetic mean ?",
+   "options": {
+    "a": "50",
+    "b": "55",
+    "c": "60",
+    "d": "65"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

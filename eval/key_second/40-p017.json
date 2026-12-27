@@ -1,0 +1,61 @@
+{
+ "page": "40-p017",
+ "questions": [
+  {
+   "n": 75,
+   "before": "",
+   "text": "Consider the following statements :\nStatement-1 : In fetal growth restriction there is always oligohydramnios\nStatement-2 : In fetal growth restriction there is placental insufficiency leading to redistribution of blood flow to fetal brain shunting it from fetal kidney\nWhich one of the following is correct in respect of the above statements ?",
+   "options": {
+    "a": "Both Statement-1 and Statement-2 are true and Statement-2 is the correct explanation for Statement-1",
+    "b": "Both Statement-1 and Statement-2 are true and Statement-2 is not the correct explanation for Statement-1",
+    "c": "Statement-1 is true but Statement-2 is false",
+    "d": "Statement-2 is true but Statement-1 is false"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 76,
+   "before": "",
+   "text": "Which of the following are correct regarding failure rate of contraceptive methods ?\n1. Depot medroxyprogesterone acetate 0 to 1 per HWY\n2. Norplant 0.1 per HWY\n3. LNG-IUS 0.02 per HWY\n4. Levonorgestrel 3 per HWY\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 77,
+   "before": "",
+   "text": "Consider the following in respect of Ormeloxifene :\n1. It is a research product of Central Drug Research Institute, Lucknow\n2. It is a steroidal compound\n3. It is a potent antiestrogen with weak estrogenic properties\n4. It does not inhibit ovulation\nWhich of the above are correct ?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "1, 3 and 4",
+    "c": "2, 3 and 4",
+    "d": "1, 2 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 78,
+   "before": "",
+   "text": "Steroidal contraceptives available in the basket of contraceptive choice from Ministry of Health & Family Welfare, Government of India are",
+   "options": {
+    "a": "Monophasic",
+    "b": "Biphasic",
+    "c": "Triphasic",
+    "d": "Estrogen only pills"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

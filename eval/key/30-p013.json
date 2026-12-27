@@ -1,0 +1,75 @@
+{
+ "page": "30-p013",
+ "questions": [
+  {
+   "n": 60,
+   "before": "",
+   "text": "Consider the following statements regarding internet of things (IoT) :\n1. IoT extends the communication via internet to all the things that surround us\n2. IoT is M2M communication\n3. IoT uses only wireless technology\n4. The major objectives for IoT are the creation of smart environments/spaces and self-aware things\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1 and 3",
+    "b": "2 and 3",
+    "c": "1 and 4",
+    "d": "2 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 61,
+   "before": "",
+   "text": "Consider the following statements regarding SMOG :\n1. SMOG was coined during the 1950's to describe a mixture of smoke and fog experienced in London\n2. The principal pollutants in London SMOG are particulates and sulphur compounds\n3. The London SMOG occurs generally early in the morning on cold wet winter days\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1 and 2 only",
+    "c": "1 and 3 only",
+    "d": "2 and 3 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 62,
+   "before": "",
+   "text": "Besides species diversity and ecosystem diversity, which of the following is included in the term 'bio-diversity' ?",
+   "options": {
+    "a": "Genetic diversity",
+    "b": "Climatic diversity",
+    "c": "Cultural diversity",
+    "d": "Lingual diversity"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 63,
+   "before": "",
+   "text": "Consider the following statements regarding Holostore :\n1. It is a device that reads and writes data in an optical form\n2. It is a computer storage device\n3. It refers to Institutions where holography is taught\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1 and 3 only",
+    "c": "1 and 2 only",
+    "d": "2 and 3 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 64,
+   "before": "",
+   "text": "Qualities expected of the manager of a new project are :\n1. Confidence of owner entrepreneur\n2. Leadership quality and authority\n3. Quick decision making\n4. Awareness of jobs completed so far, bottlenecks being faced and funds availability\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1, 2 and 3 only",
+    "b": "1, 3 and 4 only",
+    "c": "2, 3 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

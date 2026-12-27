@@ -1,0 +1,89 @@
+{
+ "page": "19-p009",
+ "questions": [
+  {
+   "n": 23,
+   "before": "",
+   "text": "If the area of a square is $2401x^4 + 196x^2 + 4$, then what is its side length ?",
+   "options": {
+    "a": "$49x^2 + 3x + 2$",
+    "b": "$49x^2 - 3x + 2$",
+    "c": "$49x^2 + 2$",
+    "d": "$59x^2 + 2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 24,
+   "before": "",
+   "text": "If $x$ varies as $yz$, then $y$ varies inversely as",
+   "options": {
+    "a": "$xz$",
+    "b": "$\\frac{x}{z}$",
+    "c": "$\\frac{z}{x}$",
+    "d": "$\\frac{1}{(xz)}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 25,
+   "before": "",
+   "text": "If the points $P$ and $Q$ represent real numbers $0.7\\overline{3}$ and $0.5\\overline{6}$ on the number line, then what is the distance between $P$ and $Q$ ?",
+   "options": {
+    "a": "$\\frac{1}{6}$",
+    "b": "$\\frac{1}{5}$",
+    "c": "$\\frac{16}{45}$",
+    "d": "$\\frac{11}{90}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 26,
+   "before": "",
+   "text": "What is the point on the $xy$-plane satisfying $5x + 2y = 7xy$ and $10x + 3y = 8xy$ ?",
+   "options": {
+    "a": "$\\left(-1, \\frac{1}{6}\\right)$",
+    "b": "$\\left(\\frac{1}{6}, -1\\right)$",
+    "c": "$\\left(1, \\frac{1}{6}\\right)$",
+    "d": "$\\left(-\\frac{1}{6}, -1\\right)$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 27,
+   "before": "",
+   "text": "The price of an article $X$ increases by 20% every year and price of article $Y$ increases by 10% every year. In the year 2010, the price of article $X$ was ₹5000 and price of article $Y$ was ₹2000. In which year the difference in their prices exceeded ₹5000 for the first time ?",
+   "options": {
+    "a": "2012",
+    "b": "2013",
+    "c": "2014",
+    "d": "2015"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 28,
+   "before": "",
+   "text": "The ratio of speeds of $X$ and $Y$ is 5 : 6. If $Y$ allows $X$ a start of 70 m in a 1.2 km race, then who will win the race and by what distance ?",
+   "options": {
+    "a": "$X$ wins the race by 30 m",
+    "b": "$Y$ wins the race by 90 m",
+    "c": "$Y$ wins the race by 130 m",
+    "d": "The race finishes in a dead heat"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

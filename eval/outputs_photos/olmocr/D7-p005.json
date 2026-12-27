@@ -1,0 +1,51 @@
+{
+"text": "25. Pachyderm:\n(a) A thick-skinned mammal\n(b) A strong-corded silk fabric\n(c) A thick flour paste\n(d) Patchy skin\n\n26. Ubiquitous:\n(a) Something with limited presence\n(b) Something with skewed presence\n(c) Something with wide presence\n(d) Something with selective presence\n\n27. Desiccate:\n(a) To remove salt from diet\n(b) To chop into little shards\n(c) To dry out items of consumption\n(d) To slice vegetables thinly\n\n28. Deleterious:\n(a) Effecting a deletion\n(b) An untrue proposition\n(c) Causing harm or damage\n(d) The process of deletion\n\n29. Equivocate:\n(a) To give equal weightage to both arguments\n(b) To advocate equally for both sides\n(c) To change sides frequently\n(d) To use vague language to conceal the truth\n\n30. Indolent:\n(a) Lazy\n(b) Bountiful\n(c) Indulgent\n(d) Poverty-stricken\n\nDirections: In this section each item consists of six sentences that comprise a passage. The first and sixth sentences are given in the beginning as S1 and S6. The sequence of the four sentences in the middle, labelled as P, Q, R, and S, has been jumbled. You are required to find the proper sequence of the four jumbled sentences and mark your response on the Answer Sheet accordingly.\n\n31. S1: The word science originates from the Latin verb Scientia meaning \"to know\".\nS6: By the middle of the twentieth century, science had become a truly international enterprise, with many cultures and countries contributing to its rapid growth.\nP: Science, in a broad sense, is as old as the human species.\nQ: From the sixteenth century onwards, great strides were also made in science in Europe.\nR: The early civilisations of Egypt, India, China, Greece, Mesopotamia and many others made vital contributions to its progress.\nS: The Sanskrit word Vijnāna and the Arabic word Ilm convey a similar meaning, namely knowledge.\n(a) QPRS\n(b) SPRQ\n(c) SQRP\n(d) SQPR",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 498,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+113,
+" P",
+0.893
+],
+[
+123,
+":\n",
+0.581
+],
+[
+125,
+"(a",
+0.473
+],
+[
+391,
+"ic",
+0.512
+],
+[
+1538,
+".\n",
+0.858
+],
+[
+1841,
+" V",
+0.717
+],
+[
+1846,
+"ā",
+0.434
+],
+[
+1939,
+" SQ",
+0.73
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n25. Pachyderm:\n(a) A thick-skinned mammal\n(b) A strong-corded silk fabric\n(c) A thick flour paste\n(d) Patchy skin\n\n26. Ubiquitous:\n(a) Something with limited presence\n(b) Something with skewed presence\n(c) Something with wide presence\n(d) Something with selective presence\n\n27. Desiccate:\n(a) To remove salt from diet\n(b) To chop into little shards\n(c) To dry out items of consumption\n(d) To slice vegetables thinly\n\n28. Deleterious:\n(a) Effecting a deletion\n(b) An untrue proposition\n(c) Causing harm or damage\n(d) The process of deletion\n\n29. Equivocate:\n(a) To give equal weightage to both arguments\n(b) To advocate equally for both sides\n(c) To change sides frequently\n(d) To use vague language to conceal the truth\n\n30. Indolent:\n(a) Lazy\n(b) Bountiful\n(c) Indulgent\n(d) Poverty-stricken\n\nDirections: In this section each item consists of six sentences that comprise a passage. The first and sixth sentences are given in the beginning as S1 and S6. The sequence of the four sentences in the middle, labelled as P, Q, R, and S, has been jumbled. You are required to find the proper sequence of the four jumbled sentences and mark your response on the Answer Sheet accordingly.\n\n31. S1: The word science originates from the Latin verb Scientia meaning \"to know\".\nS6: By the middle of the twentieth century, science had become a truly international enterprise, with many cultures and countries contributing to its rapid growth.\nP: Science, in a broad sense, is as old as the human species.\nQ: From the sixteenth century onwards, great strides were also made in science in Europe.\nR: The early civilisations of Egypt, India, China, Greece, Mesopotamia and many others made vital contributions to its progress.\nS: The Sanskrit word Vijnāna and the Arabic word Ilm convey a similar meaning, namely knowledge.\n(a) QPRS\n(b) SPRQ\n(c) SQRP\n(d) SQPR"
+}

@@ -1,0 +1,311 @@
+{
+"text": "102. The major product formed in the following reaction is\n\n![Reaction scheme: Alkene with CN and COOC2H5 groups, benzoyl peroxide, and heat symbol](page_120_120_400_120.png)\n\n(a)\n\n![Structure: Hexagonal ring with H, NC, and COOC2H5 groups](page_120_320_400_120.png)\n\n(b)\n\n![Structure: Hexagonal ring with Me, H, NC, and COOC2H5 groups](page_120_420_400_120.png)\n\n(c)\n\n![Structure: Hexagonal ring with NC and COOC2H5 groups](page_120_520_400_120.png)\n\n(d)\n\n![Structure: Two hexagonal rings with NC and COOC2H5 groups](page_120_620_400_120.png)\n\n103. Consider the catalytic hydrogenation of compounds P, Q and R as indicated in the table. The number of carbocyclic rings and \\( \\pi \\)-bonds present in compounds P, Q and R have been indicated. Complete the table by identifying the missing positions described by notations W, X, Y and Z\n\n<table>\n  <tr>\n    <th>Compound</th>\n    <th>Molecular formula before hydrogenation</th>\n    <th>Molecular formula after hydrogenation</th>\n    <th>Number of carbocyclic rings present</th>\n    <th>Number of \\( \\pi \\)-bonds present</th>\n  </tr>\n  <tr>\n    <td>P</td>\n    <td>C<sub>40</sub>H<sub>56</sub></td>\n    <td>W</td>\n    <td>2</td>\n    <td>11</td>\n  </tr>\n  <tr>\n    <td>Q</td>\n    <td>X</td>\n    <td>C<sub>10</sub>H<sub>18</sub></td>\n    <td>2</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>R</td>\n    <td>C<sub>15</sub>H<sub>24</sub></td>\n    <td>C<sub>15</sub>H<sub>30</sub></td>\n    <td>Y</td>\n    <td>Z</td>\n  </tr>\n</table>\n\n(a) \\( W = C_{40}H_{82},\\ X = C_{10}H_{22},\\ Y = 3 \\) and \\( Z = 1 \\)\n\n(b) \\( W = C_{40}H_{80},\\ X = C_{10}H_{20},\\ Y = 2 \\) and \\( Z = 2 \\)\n\n(c) \\( W = C_{40}H_{76},\\ X = C_{10}H_{22},\\ Y = 0 \\) and \\( Z = 4 \\)\n\n(d) \\( W = C_{40}H_{78},\\ X = C_{10}H_{16},\\ Y = 1 \\) and \\( Z = 3 \\)",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 763,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+99,
+" False",
+0.861
+],
+[
+170,
+"![",
+0.549
+],
+[
+172,
+"Reaction",
+0.737
+],
+[
+180,
+" scheme",
+0.787
+],
+[
+187,
+":",
+0.399
+],
+[
+188,
+" Al",
+0.133
+],
+[
+191,
+"k",
+0.605
+],
+[
+195,
+" with",
+0.546
+],
+[
+200,
+" CN",
+0.784
+],
+[
+203,
+" and",
+0.88
+],
+[
+215,
+" groups",
+0.463
+],
+[
+222,
+",",
+0.693
+],
+[
+223,
+" benz",
+0.507
+],
+[
+240,
+",",
+0.814
+],
+[
+241,
+" and",
+0.336
+],
+[
+245,
+" heat",
+0.378
+],
+[
+250,
+" symbol",
+0.418
+],
+[
+257,
+"](",
+0.692
+],
+[
+264,
+"1",
+0.685
+],
+[
+265,
+"2",
+0.225
+],
+[
+266,
+"0",
+0.675
+],
+[
+268,
+"1",
+0.818
+],
+[
+269,
+"2",
+0.39
+],
+[
+272,
+"4",
+0.338
+],
+[
+273,
+"0",
+0.205
+],
+[
+274,
+"0",
+0.635
+],
+[
+276,
+"1",
+0.828
+],
+[
+277,
+"2",
+0.425
+],
+[
+288,
+")\n\n",
+0.564
+],
+[
+291,
+"![",
+0.72
+],
+[
+293,
+"Structure",
+0.442
+],
+[
+302,
+":",
+0.235
+],
+[
+303,
+" Hex",
+0.105
+],
+[
+307,
+"agonal",
+0.451
+],
+[
+318,
+" with",
+0.591
+],
+[
+323,
+" H",
+0.4
+],
+[
+325,
+",",
+0.715
+],
+[
+326,
+" NC",
+0.781
+],
+[
+330,
+" and",
+0.733
+],
+[
+342,
+" groups",
+0.7
+],
+[
+349,
+"](",
+0.886
+],
+[
+356,
+"1",
+0.717
+],
+[
+360,
+"3",
+0.656
+],
+[
+361,
+"2",
+0.405
+],
+[
+364,
+"4",
+0.527
+],
+[
+368,
+"1",
+0.825
+],
+[
+415,
+" Me",
+0.716
+],
+[
+456,
+"4",
+0.675
+],
+[
+457,
+"2",
+0.588
+],
+[
+491,
+" Hex",
+0.701
+],
+[
+514,
+" and",
+0.642
+],
+[
+579,
+" Two",
+0.466
+],
+[
+583,
+" hex",
+0.412
+],
+[
+599,
+" with",
+0.567
+],
+[
+783,
+" \\(",
+0.755
+],
+[
+1222,
+"<",
+0.736
+],
+[
+1583,
+" \\(",
+0.469
+],
+[
+1586,
+" W",
+0.764
+],
+[
+1602,
+"},",
+0.622
+],
+[
+1604,
+"\\",
+0.489
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n102. The major product formed in the following reaction is\n\n![Reaction scheme: Alkene with CN and COOC2H5 groups, benzoyl peroxide, and heat symbol](page_120_120_400_120.png)\n\n(a)\n\n![Structure: Hexagonal ring with H, NC, and COOC2H5 groups](page_120_320_400_120.png)\n\n(b)\n\n![Structure: Hexagonal ring with Me, H, NC, and COOC2H5 groups](page_120_420_400_120.png)\n\n(c)\n\n![Structure: Hexagonal ring with NC and COOC2H5 groups](page_120_520_400_120.png)\n\n(d)\n\n![Structure: Two hexagonal rings with NC and COOC2H5 groups](page_120_620_400_120.png)\n\n103. Consider the catalytic hydrogenation of compounds P, Q and R as indicated in the table. The number of carbocyclic rings and \\( \\pi \\)-bonds present in compounds P, Q and R have been indicated. Complete the table by identifying the missing positions described by notations W, X, Y and Z\n\n<table>\n  <tr>\n    <th>Compound</th>\n    <th>Molecular formula before hydrogenation</th>\n    <th>Molecular formula after hydrogenation</th>\n    <th>Number of carbocyclic rings present</th>\n    <th>Number of \\( \\pi \\)-bonds present</th>\n  </tr>\n  <tr>\n    <td>P</td>\n    <td>C<sub>40</sub>H<sub>56</sub></td>\n    <td>W</td>\n    <td>2</td>\n    <td>11</td>\n  </tr>\n  <tr>\n    <td>Q</td>\n    <td>X</td>\n    <td>C<sub>10</sub>H<sub>18</sub></td>\n    <td>2</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>R</td>\n    <td>C<sub>15</sub>H<sub>24</sub></td>\n    <td>C<sub>15</sub>H<sub>30</sub></td>\n    <td>Y</td>\n    <td>Z</td>\n  </tr>\n</table>\n\n(a) \\( W = C_{40}H_{82},\\ X = C_{10}H_{22},\\ Y = 3 \\) and \\( Z = 1 \\)\n\n(b) \\( W = C_{40}H_{80},\\ X = C_{10}H_{20},\\ Y = 2 \\) and \\( Z = 2 \\)\n\n(c) \\( W = C_{40}H_{76},\\ X = C_{10}H_{22},\\ Y = 0 \\) and \\( Z = 4 \\)\n\n(d) \\( W = C_{40}H_{78},\\ X = C_{10}H_{16},\\ Y = 1 \\) and \\( Z = 3 \\)"
+}

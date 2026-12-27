@@ -1,0 +1,120 @@
+33. Consider the following statements
+
+regarding the ionic product of water :
+
+(where C,,+ and Cp,,- are the concen-
+tration of hydrogen and hydroxide ions
+
+of water, respectively and Ky is the
+
+ionic product of water)
+
+1. The value of Ky at 25°C is
+1x 10-4
+
+2. Cy+ = Coy- in pure water
+
+3. Ky increases with temperature
+
+4. Cy+ = Ke for pure water
+
+- Which of the statements given above
+are correct ?
+
+(a) 1 and 2 only
+(b) 1 and 3 only
+(c) 2 and 4 only
+(d) 1, 2,3 and 4
+
+34. An aqueous solution contains 0-3 mol/
+
+litre of KHSO, and 0-6 mol/litre of
+K,SO,. The pH of the solution will be
+
+(The pKa value for HSO, is 2-0 and
+log 2-0 = 0-30)
+
+(a) 2:3
+(b) 0-3
+(c) 2-0
+(d) 43
+
+35. Which one of the following does
+
+NOT act as Buffer in its aqueous
+solution ?
+
+(a) Borax
+
+(b) NH,HF,
+
+(c) CH,;COONa
+(d) NH, +NH,Cl
+
+36.
+
+Kee
+
+Which one of the following is the
+correct form of Henderson’s equation
+for calculating the pH of a weak acid
+solution containing its salt ?
+
+[acid]
+
+(a) pH = pK, + log
+[conjugate base]
+
+[conjugate base]
+
+b H = pK, + lo
+(b) p pK, g [acid
+
+[acid]
+[conjugate base]
+
+(c) pH = pK, \u2014 log
+
+[conjugate acid |
+
+d) pH = pK: \u2014o
+(d) p pK, g [base]
+
+Which one of the following equations
+is used to get molarity (M) of a
+
+standard solution ?
+
+Weight of solute in gm
+
+(a) M=
+Molecular weight of solute
+
+1000
+Volume of solution (mL)
+
+Weight of solute in gm
+Equivalent weight of solute
+
+1000
+Volume of solution (mL)
+
+(b) M=
+
+Volume of solute (mL)
+Molecular weight of solute
+
+1000
+Weight of solution (gm)
+
+(c)
+
+Volume of solute (mL)
+Equivalent weight of solute
+
+1000 3
+Weight of solution (gm)
+
+(d) M=
+
+A \u2014 BBSP-T-CMT

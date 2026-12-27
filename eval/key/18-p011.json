@@ -1,0 +1,117 @@
+{
+ "page": "18-p011",
+ "questions": [
+  {
+   "n": 36,
+   "before": "",
+   "text": "What is\n$\\frac{(a-b)^2}{(b-c)(c-a)}+\\frac{(b-c)^2}{(c-a)(a-b)}+\\frac{(c-a)^2}{(a-b)(b-c)}-3$\nequal to, where $a \\neq b \\neq c$ ?",
+   "options": {
+    "a": "0",
+    "b": "3",
+    "c": "$a+b+c$",
+    "d": "$3(a-b)(b-c)(c-a)$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 37,
+   "before": "",
+   "text": "Given that $\\frac{100 \\times 99 \\times 98 \\times \\ldots \\times 3 \\times 2 \\times 1}{100^n}$ is an integer. What is the largest value of $n$ for which this is true ?",
+   "options": {
+    "a": "20",
+    "b": "21",
+    "c": "24",
+    "d": "None of the above"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 38,
+   "before": "",
+   "text": "A man starting from a place P went $x$ metre ($x > 120$ m) East before turning South. He went 40 m straight before turning to West. He went 60 m to reach a place Q. From Q he went 200 m North and reached a place R. If $PR = 200$ m, then what is $x$ equal to ?",
+   "options": {
+    "a": "150 m",
+    "b": "180 m",
+    "c": "200 m",
+    "d": "240 m"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 39,
+   "before": "",
+   "text": "If $x^2+y^2+z^2 = 3$, where $x$, $y$ and $z$ are integers, then how many values can $(xy+yz+zx)$ have ?",
+   "options": {
+    "a": "One",
+    "b": "Two",
+    "c": "Three",
+    "d": "Four"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 40,
+   "before": "",
+   "text": "If $x, y, z$ are real numbers such that $x+y+z = 10$ and $xy+yz+zx = 18$, then what is the value of $x^3+y^3+z^3-3xyz$ ?",
+   "options": {
+    "a": "400",
+    "b": "440",
+    "c": "460",
+    "d": "500"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 41,
+   "before": "",
+   "text": "What is $\\sqrt{17-4\\sqrt{15}}+\\sqrt{8-2\\sqrt{15}}$ equal to ?",
+   "options": {
+    "a": "$\\sqrt{3}$",
+    "b": "$2\\sqrt{3}$",
+    "c": "$2(\\sqrt{5}-\\sqrt{3})$",
+    "d": "$2(\\sqrt{5}+\\sqrt{3})$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 42,
+   "before": "",
+   "text": "What is the maximum value of the sum of the numbers 36, 33, 30, 27, 24, ... ?",
+   "options": {
+    "a": "240",
+    "b": "237",
+    "c": "234",
+    "d": "231"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 43,
+   "before": "",
+   "text": "There are two natural numbers $m$ and $n$ ($m > n$). When $m$ is divided by 12, it leaves a remainder 4. When $n$ is divided by 12, it leaves a remainder 6. Which of the following statements is/are correct ?\nI. The remainder when $(m+n)$ is divided by 12 is 10.\nII. The remainder when $(m-n)$ is divided by 12 is 10.\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

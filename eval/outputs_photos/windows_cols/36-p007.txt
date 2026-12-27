@@ -1,0 +1,73 @@
+33. Consider the following statements
+regarding the ionic product of water :
+(where and Cou- are the concen-
+tration of hydrogen and hydroxide ions
+of water, respectively and Kw is the
+ionic product of water)
+1. The value of Kwat 250C is
+1 x 10-14
+2. = Con- in pure water
+3. Kwincreases with temperature
+4. = Kw for pure water
+- Which of the statements given above
+are correct ?
+(a) 1 and 2 only
+(b) 1 and 3 only
+(c) 2 and 4 only
+34. An aqueous solution contains 0-3 moll
+litre of KHS04 and mol/litre of
+K2S04. The pH of the solution will be
+(The pKa value for HSC.ü is and
+log 2-0 = 030)
+(a) 2-3
+(b) 0-3
+(c) 20
+(d) 4-3
+35. Which one of the following
+NOT act as Buffer in its aqueou
+solution ?
+(a)
+(c)
+(d)
+Borax
+CH3COONa
+NH3 + NH4C1
+7
+36. Which one of the following is the
+correct form of Henderson's equation
+for calculating the pH Of a weak acid
+solution containing its salt ?
+[acid]
+= pKa + log
+[conjugate base)
+[conjugate basel
+pKa + log
+[acid]
+[acid)
+= pKa \u2014 log
+[conjugate base]
+[conjugate acidl
+= pKa \u2014 log
+[base)
+37. Which one of the following equations
+is used to get molarity (M) of a
+standard solution ?
+Weight of solute in gm
+Molecular weight of solute
+1000
+Volume of solution (mL)
+Weight ot solute in gm
+x
+Equivalent weight of solute
+1000
+Volume of solution (mL)
+Volumed solute (mL)
+Molecular weight of solute
+1000
+Weight of solution (gm)
+Volume of solute (mL)
+x
+Equivalent weight ofsolute
+I ooo
+Weight of solution (gm)
+A - BBSP-T-CMT

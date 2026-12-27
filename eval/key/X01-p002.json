@@ -1,0 +1,148 @@
+{
+ "page": "X01-p002",
+ "questions": [
+  {
+   "n": 1,
+   "letter": "a",
+   "before": "SECTION 'A'\nAnswer the following in about 150 words each : 8×5=40",
+   "text": "Differentiate between IAA and IBA. Give their role in Agriculture.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "b",
+   "before": "",
+   "text": "Describe testing, release and notification of crop varieties.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "c",
+   "before": "",
+   "text": "Describe meristem culture and production of virus-free plants.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "d",
+   "before": "",
+   "text": "Describe the role of micro and macromutations in crop improvement.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "e",
+   "before": "",
+   "text": "Give the importance of 'economic threshold' and 'economic injury level' in integrated pest management.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "a",
+   "before": "Distinguish between the following : 10×4=40",
+   "text": "Gametogenesis and sporogenesis.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "b",
+   "before": "",
+   "text": "Photoperiodism and vernalization.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "c",
+   "before": "",
+   "text": "Isolation and Roguing in seed plots.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "d",
+   "before": "",
+   "text": "Interspecific and intergeneric hybrids.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "a",
+   "before": "Answer the following : 10×4=40",
+   "text": "Enlist various types of male sterility. Describe briefly about cytoplasmic male sterility.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "b",
+   "before": "",
+   "text": "Discuss engineering plants for tolerance to insect damage.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "c",
+   "before": "",
+   "text": "Discuss food grain procurement and distribution constraints in India.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "d",
+   "before": "",
+   "text": "What are vascular wilts ? Give main pathogens associated with this disease.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+127. What is the mode for the following 129. An engine is to be designed to have a
+
+distribution? minimum reliability of 08 and
+minimum availability of 0-98 over a
+Gross profit as Number of period of 2x 10° hr. The MTTR is nearly
+percentage of sales companies
+0-7 19 (a) 168 hr
+7-14 25
+(b) 174 hr
+14-21 36
+21-28 12 (c) 183 hr
+28-35 51
+35-42 43 (a) 188 hr
+42-49 28
+(a) 19°55 130. Which one of the following relations with
+(b) 21-40 usual notations will hold good in a
+dynamic vibration absorber system
+(c) 23-25 under tuned conditions?
+(d) 25:10
+
+(a) kkg =mm,
+
+128. Consider the following data for qualit
+accept: . “_ OB) + Shit: = Me
+ptance process :
+(c) km, =kgmo
+N= 10000
+
+(d) kj +kg=m,+m
+
+131. In ultrasonic waves, the frequencies for
+non-destructive testing of materials are
+P, = 0-9397 in the range of
+
+p=0-01 (incoming lots of quality)
+
+(a) 0-5 MHz to 10 MHz -
+The AOQ will be
+
+(a) 0:93% (b) 10 MHz to 20 MHz
+(b) 0:84%
+
+(c) 20 MHz to 30 MHz
+(c) 0:75%
+(d) 066% (d) 30 MHz to 40 MHz
+
+VBY-S-MCH/50A 24

@@ -1,0 +1,76 @@
+58.
+59.
+60.
+The wrapping-up of data and functions
+into a single unit is known as
+(a)
+(b)
+(c)
+(d)
+encapsulation
+abstraction
+inheritance
+polymorphism
+Which one of the following file operations
+is used with random access files to first
+position read/ write pointer to a specific
+place in file so that the data can be read
+from, or written to that position?
+(a)
+(b)
+(c)
+(d)
+Read
+Write
+Seek
+Set attribute
+Which one of the following not only
+translates the code into machine
+language but also executes it?
+(a)
+(b)
+(c)
+(d)
+Interpreter
+Linker
+Loader
+Compiler
+ASNP-T-ELEN/S9A
+61.
+62.
+63.
+12
+The leakage current ICEO from collector
+to emitter with the base lead open in
+common-emitter configuration is
+(a)
+Ico(l + ßDC)
+Ico(l ¯ßDC)
+(c)
+(d)
+Ico(l DC)
+where, Ico
+is leakage current from
+collector to base with the emitter
+open
+a DC is DC current gain in
+common-base configuration
+ßDC is DC current gain in
+common-emitter configuration
+Which one of the following represents
+the level of energr of the valence
+electrons of an atom bound under the
+effect of electromagnetic force between
+the electrons and nucleus?
+(a) VB
+(b) CB
+Ripple is the variation of output voltage
+about DC which is
+(a)
+(b)
+(c)
+(d)
+quite small in a half-rectified wave
+same in a half-rectified wave
+quite large in a half-rectified wave
+same in a full-rectified wave

@@ -1,0 +1,36 @@
+{
+"text": "126. The chemical name of baking soda is\n(a) Na_2CO_3\n(b) NaHCO_3\n(c) CaCO_3\n(d) NaOH\n\n127. Which one of the following elements is used in pencil-lead?\n(a) Zinc\n(b) Lead\n(c) Carbon (Graphite)\n(d) Tin\n\n128. Who among the following is one of the authors of the book \"Philosophy of the Bomb\"?\n(a) Bhagat Singh\n(b) Jawaharlal Nehru\n(c) Surya Sen\n(d) Yashpal\n\n129. Which of the following statements about the Chittagong group is NOT correct?\n(a) Its membership included a large number of youth including Ganesh Ghosh, Lokenath Baul and Anant Singh\n(b) Its leader Surya Sen had been a lawyer in Dhaka before joining the group\n(c) Surya Sen and his group were closely associated with Congress work in Chittagong\n(d) This group had prepared an action plan to occupy the armouries in Chittagong\n\n130. Which one of the following was a significant feature of the Quit India Movement?\n(a) Women did not play an important role in the movement\n(b) Nasik in Maharashtra was an important regional base during the movement\n(c) It was marked by anti-zamindar violence\n(d) It was marked by the emergence of parallel governments in different parts of India\n\n131. Which one of the following characteristics does NOT describe the Khilafat movement?\n(a) Mahatma Gandhi sought to link it to the Non-Cooperation movement\n(b) It was not supported by the Congress\n(c) It demanded that the Turkish Sultan must retain control over Muslim sacred spaces in the erstwhile Ottoman empire\n(d) It was led by Muhammad Ali and Shaukat Ali\n\n132. Which one of the following was NOT a feature of railways in colonial India?\n(a) The main purpose of the setting up of railways in India was to serve the interest of the empire\n(b) British capital investments were invited with 15% guaranteed interest to be paid if necessary from Indian revenues\n(c) The construction work disturbed ecology\n(d) The construction of the railways was planned in such a way that it connected the internal markets with the ports, but provided no interconnection between internal market cities",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 533,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+151,
+"(a",
+0.727
+],
+[
+157,
+"_",
+0.387
+],
+[
+373,
+" \"",
+0.824
+],
+[
+397,
+"\"",
+0.614
+],
+[
+2096,
+"connection",
+0.678
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n126. The chemical name of baking soda is\n(a) Na_2CO_3\n(b) NaHCO_3\n(c) CaCO_3\n(d) NaOH\n\n127. Which one of the following elements is used in pencil-lead?\n(a) Zinc\n(b) Lead\n(c) Carbon (Graphite)\n(d) Tin\n\n128. Who among the following is one of the authors of the book \"Philosophy of the Bomb\"?\n(a) Bhagat Singh\n(b) Jawaharlal Nehru\n(c) Surya Sen\n(d) Yashpal\n\n129. Which of the following statements about the Chittagong group is NOT correct?\n(a) Its membership included a large number of youth including Ganesh Ghosh, Lokenath Baul and Anant Singh\n(b) Its leader Surya Sen had been a lawyer in Dhaka before joining the group\n(c) Surya Sen and his group were closely associated with Congress work in Chittagong\n(d) This group had prepared an action plan to occupy the armouries in Chittagong\n\n130. Which one of the following was a significant feature of the Quit India Movement?\n(a) Women did not play an important role in the movement\n(b) Nasik in Maharashtra was an important regional base during the movement\n(c) It was marked by anti-zamindar violence\n(d) It was marked by the emergence of parallel governments in different parts of India\n\n131. Which one of the following characteristics does NOT describe the Khilafat movement?\n(a) Mahatma Gandhi sought to link it to the Non-Cooperation movement\n(b) It was not supported by the Congress\n(c) It demanded that the Turkish Sultan must retain control over Muslim sacred spaces in the erstwhile Ottoman empire\n(d) It was led by Muhammad Ali and Shaukat Ali\n\n132. Which one of the following was NOT a feature of railways in colonial India?\n(a) The main purpose of the setting up of railways in India was to serve the interest of the empire\n(b) British capital investments were invited with 15% guaranteed interest to be paid if necessary from Indian revenues\n(c) The construction work disturbed ecology\n(d) The construction of the railways was planned in such a way that it connected the internal markets with the ports, but provided no interconnection between internal market cities"
+}

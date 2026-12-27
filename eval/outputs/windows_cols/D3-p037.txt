@@ -1,0 +1,60 @@
+100. If q(x) =fog(x), then which of the
+following statements is/are correct ?
+I. q(x) is continuous at x = 0.
+II. q(x) is differentiable at x = 0.
+Select the answer using the code given
+below :
+(a)
+(b)
+(c)
+(d)
+For
+I only
+II only
+Both 1 and 11
+Neither I nor II
+the next five (05) items that
+follow :
+A 4-digit number is selected at random
+formed by using the digits 0, 1, 2, 3
+and 4 (where repetition of digits is not
+allowed).
+101. What is the probability that the number
+selected is divisible by 2 ?
+5
+(a)
+8
+3
+(b)
+8
+1
+(c)
+8
+5
+(d)
+24
+102. What is the probability that the number
+selected is divisible by 3 ?
+9
+(a)
+28
+(b)
+(c)
+16
+(d)
+25
+103. What is the probability that the number
+selected is divisible by 4 ?
+(a)
+(b)
+16
+16
+16
+104. What is the probability that the number
+selected is divisible by 6 ?
+48
+(b)
+(c)
+(d)
+37
+A - NPSS-A-HMT

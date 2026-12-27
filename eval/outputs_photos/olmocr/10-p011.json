@@ -1,0 +1,71 @@
+{
+"text": "26. p, q, r and s are in AP such that p + s = 8 and qr = 15. What is the difference between largest and smallest numbers?\n\n(a) 6\n(b) 5\n(c) 4\n(d) 3\n\n27. Consider the following statements for a fixed natural number n:\n\n1. C(n, r) is greatest if n = 2r\n2. C(n, r) is greatest if n = 2r - 1 and n = 2r + 1\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n28. m parallel lines cut n parallel lines giving rise to 60 parallelograms. What is the value of (m + n)?\n\n(a) 6\n(b) 7\n(c) 8\n(d) 9\n\n29. Let x be the number of permutations of the word 'PERMUTATIONS' and y be the number of permutations of the word 'COMBINATIONS'. Which one of the following is correct?\n\n(a) x = y\n(b) y = 2x\n(c) x = 4y\n(d) y = 4x\n\n30. 5-digit numbers are formed using the digits 0, 1, 2, 4, 5 without repetition. What is the percentage of numbers which are greater than 50,000?\n\n(a) 20%\n(b) 25%\n(c) \\( \\frac{100}{3} \\% \\)\n(d) \\( \\frac{110}{3} \\% \\)\n\nConsider the following for the next two (02) items that follow:\n\nLet sinβ be the GM of sinα and cosα; tanγ be the AM of sinα and cosα.\n\n31. What is cos2β equal to?\n\n(a) \\( (\\cos \\alpha - \\sin \\alpha)^2 \\)\n(b) \\( (\\cos \\alpha + \\sin \\alpha)^2 \\)\n(c) \\( (\\cos \\alpha - \\sin \\alpha)^3 \\)\n(d) \\( \\frac{(\\cos \\alpha - \\sin \\alpha)^2}{2} \\)",
+"stop": "stop",
+"tokens_in": 1832,
+"tokens_out": 520,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+113,
+" p",
+0.713
+],
+[
+147,
+" p",
+0.845
+],
+[
+230,
+"?\n\n",
+0.84
+],
+[
+324,
+":\n\n",
+0.762
+],
+[
+329,
+" C",
+0.726
+],
+[
+1040,
+" \\(",
+0.645
+],
+[
+1056,
+"}",
+0.676
+],
+[
+1057,
+" \\%",
+0.818
+],
+[
+1164,
+"β",
+0.425
+],
+[
+1193,
+" tan",
+0.553
+],
+[
+1260,
+" \\(",
+0.654
+],
+[
+1269,
+" \\",
+0.856
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n26. p, q, r and s are in AP such that p + s = 8 and qr = 15. What is the difference between largest and smallest numbers?\n\n(a) 6\n(b) 5\n(c) 4\n(d) 3\n\n27. Consider the following statements for a fixed natural number n:\n\n1. C(n, r) is greatest if n = 2r\n2. C(n, r) is greatest if n = 2r - 1 and n = 2r + 1\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n28. m parallel lines cut n parallel lines giving rise to 60 parallelograms. What is the value of (m + n)?\n\n(a) 6\n(b) 7\n(c) 8\n(d) 9\n\n29. Let x be the number of permutations of the word 'PERMUTATIONS' and y be the number of permutations of the word 'COMBINATIONS'. Which one of the following is correct?\n\n(a) x = y\n(b) y = 2x\n(c) x = 4y\n(d) y = 4x\n\n30. 5-digit numbers are formed using the digits 0, 1, 2, 4, 5 without repetition. What is the percentage of numbers which are greater than 50,000?\n\n(a) 20%\n(b) 25%\n(c) \\( \\frac{100}{3} \\% \\)\n(d) \\( \\frac{110}{3} \\% \\)\n\nConsider the following for the next two (02) items that follow:\n\nLet sinβ be the GM of sinα and cosα; tanγ be the AM of sinα and cosα.\n\n31. What is cos2β equal to?\n\n(a) \\( (\\cos \\alpha - \\sin \\alpha)^2 \\)\n(b) \\( (\\cos \\alpha + \\sin \\alpha)^2 \\)\n(c) \\( (\\cos \\alpha - \\sin \\alpha)^3 \\)\n(d) \\( \\frac{(\\cos \\alpha - \\sin \\alpha)^2}{2} \\)"
+}

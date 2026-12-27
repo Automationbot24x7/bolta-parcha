@@ -1,0 +1,91 @@
+36. Whatis
+(a\u2014b)? (b - c)”
+(b \u2014c)(c\u2014a) (-alta\u2014b)
+(ca)?
+(a\u2014b)(b\u2014c) |
+equal to, where a#b#c?
+(a) 0
+(b) 3
+(c) a+bt+e
+(d) 38(a\u2014b)(b-c)(c\u2014a)
+37. Given that 100 x 99 x 98x...x3x2x1 ia
+100”
+integer. What is the largest value of n for which
+this is true ?
+(a) 20
+(ps2)
+(c) 24
+(d) None of the above
+38. A man starting from a place P went x metre
+(x > 120 m) East before turning South. He went
+40 m straight before turning to West. He went
+60 m to reach a place Q. From Q he went 200 m
+North and reached a place R. If PR = 200 m,
+then what is x equal to ?
+(a) 150m
+(b) 180m
+(c) 200m
+(d) . 240m
+39. Ifx?+y?+z?=3, where x, y andz are integers,
+then how many values can (xy + yz + zx) have?
+(a) One
+(b) Two
+(c) Three
+(d) Four
+40. Ifx, y, z are real numbers such that
+x+y+z=10 and xy+yz+zx=18, then what
+is the value of x° + y® + z? \u2014 3xyz?
+(a) 400
+(b) 440
+(c) 460
+(d) 500
+CEBN-T-EMT
+
+41.
+
+42.
+
+43.
+
+(11-A)
+
+What is /17- 4/15 + /8-2V15 equal to?
+(a) 4B
+
+(b) 2/3
+(c) 2(5 - 3)
+(ad) 2(J5 +3)
+
+What is the maximum value of the sum of the
+numbers 36, 33, 30, 27, 24, ... ?
+
+(a) 240
+(b) 237
+(c) 234
+(d) 231
+
+There are two natural numbers m and n
+(m > n). When m is divided by 12, it leaves a
+remainder 4. When n is divided by 12, it leaves
+a remainder 6. Which of the following
+
+statements is/are correct ?
+
+I. The remainder when (m +n) is divided by
+12 is 10.
+
+II. The remainder when (m \u2014 n) is divided by
+12 is 10.
+
+Select the correct answer using the code given
+below :
+
+(a)
+(b)
+(c) BothI and II
+
+T only
+
+TI only
+
+(d) Neither I nor II

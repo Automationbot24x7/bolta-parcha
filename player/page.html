@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-IN" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}, practice exam</title>
+<style>{{style}}</style>
+<noscript><style>[hidden]{display:block!important}.js{display:none!important}</style></noscript>
+</head>
+<body>
+<header id="bar" hidden>
+  <div class="bar-in">
+    <p id="clock"><span class="say">Time left: </span><b id="left">0 min</b></p>
+    <p id="done"></p>
+    <nav aria-label="Exam">
+      <button id="b-list">Questions</button>
+      <button id="b-time">Time left</button>
+      <button id="b-set">Settings</button>
+      <button id="b-help">Help</button>
+      <button id="b-end">Finish</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="start" aria-labelledby="title">
+  <div class="path" aria-hidden="true"></div>
+  <p class="kicker">{{kicker}}</p>
+  <h1 id="title" tabindex="-1">{{title}}</h1>
+  <p class="facts">{{facts}}</p>
+  {{sure}}
+  <div class="js">
+    <p id="resume" hidden></p>
+    <h2>How do you want to work?</h2>
+    <div class="ways">
+      <button class="way" data-mode="reader"><b>With my screen reader</b><span>All questions on one page. Each question is a heading, {{form}}, formulas are read as words.</span></button>
+      <button class="way" data-mode="voice"><b>Read it to me</b><span>This page speaks by itself, one question at a time. Arrow keys to move, {{do}}, space to pause.</span></button>
+    </div>
+    <p class="check"><input type="checkbox" id="use-clock" checked> <label for="use-clock">Use the exam clock: {{clock}}</label></p>
+    <p class="check"><input type="checkbox" id="use-extra" checked> <label for="use-extra">Add the extra time for candidates with a disability, 20 minutes for each hour: {{extra}}</label></p>
+  </div>
+</section>
+
+<section id="questions" aria-labelledby="q-title" hidden>
+<h1 id="q-title">{{title}}</h1>
+{{questions}}
+</section>
+
+<section id="end" aria-labelledby="end-title" hidden>
+  <div class="path" aria-hidden="true"></div>
+  <h1 id="end-title" tabindex="-1">Finished</h1>
+  <p id="sum" class="facts"></p>
+  <p><button id="back">Go back to the questions</button> <button id="save">Save my answers as a text file</button> <button id="again">Start again</button></p>
+  <div{{check}}>
+  <h2>Check my answers</h2>
+  <p id="key-help">Type or paste the official answer key, for example: 1 a, 2 c, 3 b. The official site publishes it as a separate file.</p>
+  <p><label for="key">Answer key</label><br><textarea id="key" rows="4" aria-describedby="key-help"></textarea></p>
+  <p><label for="minus">Marks taken off for a wrong answer, as a part of the marks for a right one</label> <input id="minus" value="{{minus}}" size="6"></p>
+  <p><button id="mark">Check</button></p>
+  <div id="score" tabindex="-1"></div>
+  </div>
+</section>
+</main>
+
+<div id="pad" class="js" hidden>
+  <button data-do="prev">Back</button><button data-do="play">Read</button><button data-do="next">Next</button>
+</div>
+
+<dialog id="d-walk" aria-labelledby="walk-title">
+  <h2 id="walk-title" tabindex="-1">Walk through a formula</h2>
+  <p id="walk-where"></p>
+  <div id="walk-see" aria-hidden="true"></div>
+  <div id="walk-tree"></div>
+  <p class="hint">Right arrow goes into a part, left arrow comes back out, up and down move between the parts.</p>
+  <p><button id="walk-prev">Previous formula</button> <button id="walk-next">Next formula</button> <button class="close">Close</button></p>
+</dialog>
+
+<dialog id="d-list" aria-labelledby="list-title">
+  <h2 id="list-title" tabindex="-1">Questions</h2>
+  <p><label for="show">Show</label> <select id="show"><option value="all">all questions</option><option value="open">not answered</option><option value="mark">marked for later</option><option value="doubt">with a part that is not sure</option></select></p>
+  <ul id="tiles" role="list"></ul>
+  <p><button class="close">Close</button></p>
+</dialog>
+
+<dialog id="d-set" aria-labelledby="set-title">
+  <h2 id="set-title" tabindex="-1">Settings</h2>
+  <p><label for="s-size">Size of the text</label> <input type="range" id="s-size" min="90" max="260" step="10"></p>
+  <p><label for="s-theme">Colours</label> <select id="s-theme"><option value="day">black on white</option><option value="night">white on black</option><option value="yellow">yellow on black</option></select></p>
+  <p><label for="s-maths">Formulas for my screen reader</label> <select id="s-maths"><option value="words">as words</option><option value="mathml">let my screen reader read the formula (MathML)</option></select></p>
+  <p><label for="s-rate">Speed of the built-in voice</label> <input type="range" id="s-rate" min="0.6" max="3" step="0.1"></p>
+  <p><label for="s-voice">Voice</label> <select id="s-voice"></select></p>
+  <p class="check"><input type="checkbox" id="s-keys"> <label for="s-keys">Letter keys work in the reading mode ({{keys}}, N, P, R, T and others)</label></p>
+  <p><button class="close">Close</button></p>
+</dialog>
+
+<dialog id="d-help" aria-labelledby="help-title">
+  <h2 id="help-title" tabindex="-1">Help</h2>
+  <div id="help-text"></div>
+  <p><button class="close">Close</button></p>
+</dialog>
+
+<dialog id="d-ask" aria-labelledby="ask-title">
+  <h2 id="ask-title" tabindex="-1"></h2>
+  <p id="ask-text"></p>
+  <p><button id="ask-yes">Yes</button> <button class="close">No</button></p>
+</dialog>
+
+<p id="polite" class="say" role="status"></p>
+<p id="now" class="say" role="alert"></p>
+<footer>{{footer}}</footer>
+<script type="application/json" id="data">{{data}}</script>
+<script>{{script}}</script>
+</body>
+</html>

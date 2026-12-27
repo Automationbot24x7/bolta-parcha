@@ -1,0 +1,41 @@
+{
+"text": "21. Consider the following statements with reference to India’s response to climate change:\n\nI. India’s Long-Term Low Emission Development Strategy (LT-LEDS) is a crucial tool for achieving net-zero emissions by 2070.\n\nII. India’s 4th Biennial Update Report (BUR-4) submitted in December, 2024 recorded around 8% decrease in Greenhouse gas emissions in 2020 over 2019.\n\nIII. Climate-resilient development necessarily depends on quick and short-term achievement of emission reduction targets.\n\nWhich of the following relationships among the above statements is/are correct?\n\n1. Statement I is empirically supported by statement II.\n\n2. Statement III contradicts the approach implicit in statement I.\n\n3. Statement I and statement III together establish the premise of long-term sustainability.\n\nSelect the answer using the code given below:\n\n(a) 1 only\n\n(b) 1 and 2\n\n(c) 2 and 3\n\n(d) 3 only\n\n22. With respect to the Western Hoolock Gibbons, which of the following statements is/are correct?\n\n1. A Sanctuary in North-east India is home to this ape species listed as Endangered in the International Union for Conservation of Nature (IUCN) Red List.\n\n2. They have specialized brachiation and can easily swing between trees.\n\n3. They possess a strong and heavy build like gorillas, yet are remarkably agile tree climbers.\n\nSelect the answer using the code given below:\n\n(a) 1 only\n\n(b) 1 and 2\n\n(c) 2 and 3\n\n(d) 3 only\n\n23. Which of the following best explain(s) the rationale for protecting mangrove ecosystems in the context of climate resilience?\n\n1. Mangroves reduce tidal energy and store freshwater, making them ideal sites for paddy cultivation in saline estuarine belts.\n\n2. Their salt-sensitive roots filter seawater, making mangroves key to converting coastal land into freshwater aquaculture zones.\n\n3. By withstanding tidal surges and offering biomass resources, mangroves function both as natural bio-shields and livelihood bases for rural communities.\n\nSelect the answer using the code given below:\n\n(a) 1 only\n\n(b) 1 and 2\n\n(c) 2 and 3\n\n(d) 3 only",
+"stop": "stop",
+"tokens_in": 1694,
+"tokens_out": 517,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+171,
+"’s",
+0.719
+],
+[
+200,
+":\n\n",
+0.85
+],
+[
+681,
+"?\n\n",
+0.828
+],
+[
+739,
+".\n\n",
+0.715
+],
+[
+948,
+":\n\n",
+0.55
+],
+[
+1001,
+"2",
+0.877
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n21. Consider the following statements with reference to India’s response to climate change:\n\nI. India’s Long-Term Low Emission Development Strategy (LT-LEDS) is a crucial tool for achieving net-zero emissions by 2070.\n\nII. India’s 4th Biennial Update Report (BUR-4) submitted in December, 2024 recorded around 8% decrease in Greenhouse gas emissions in 2020 over 2019.\n\nIII. Climate-resilient development necessarily depends on quick and short-term achievement of emission reduction targets.\n\nWhich of the following relationships among the above statements is/are correct?\n\n1. Statement I is empirically supported by statement II.\n\n2. Statement III contradicts the approach implicit in statement I.\n\n3. Statement I and statement III together establish the premise of long-term sustainability.\n\nSelect the answer using the code given below:\n\n(a) 1 only\n\n(b) 1 and 2\n\n(c) 2 and 3\n\n(d) 3 only\n\n22. With respect to the Western Hoolock Gibbons, which of the following statements is/are correct?\n\n1. A Sanctuary in North-east India is home to this ape species listed as Endangered in the International Union for Conservation of Nature (IUCN) Red List.\n\n2. They have specialized brachiation and can easily swing between trees.\n\n3. They possess a strong and heavy build like gorillas, yet are remarkably agile tree climbers.\n\nSelect the answer using the code given below:\n\n(a) 1 only\n\n(b) 1 and 2\n\n(c) 2 and 3\n\n(d) 3 only\n\n23. Which of the following best explain(s) the rationale for protecting mangrove ecosystems in the context of climate resilience?\n\n1. Mangroves reduce tidal energy and store freshwater, making them ideal sites for paddy cultivation in saline estuarine belts.\n\n2. Their salt-sensitive roots filter seawater, making mangroves key to converting coastal land into freshwater aquaculture zones.\n\n3. By withstanding tidal surges and offering biomass resources, mangroves function both as natural bio-shields and livelihood bases for rural communities.\n\nSelect the answer using the code given below:\n\n(a) 1 only\n\n(b) 1 and 2\n\n(c) 2 and 3\n\n(d) 3 only"
+}

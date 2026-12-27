@@ -1,0 +1,155 @@
+Directions : In the following items, two lists of
+words are provided. You are required to match the
+associations between List I and List II and mark
+your answer using the given code.
+101. Match Listl with List II :
+B.
+c.
+D.
+List 1
+(Game)
+Golf
+Cricket
+Polo
+Tennis
+Code :
+(b)
+(c)
+(d)
+A
+3
+3
+1
+1
+I.
+2.
+3.
+4.
+B
+2
+4
+4
+2
+List 11
+(Arena)
+Court
+Pitch
+Course
+Ground
+c
+4
+2
+2
+4
+D
+1
+1
+3
+3
+102. Match List I with List II :
+List I
+(Animal)
+A. Dolphin
+B. Elephant
+C. Monkey
+D. Cheetah
+Code :
+I.
+2.
+3.
+4.
+List 11
+(Sound)
+Trumpet
+Chatter
+Chirp
+Click
+(a)
+(b)
+(c)
+(d)
+3
+4
+4
+3
+B
+2
+2
+1
+1
+c
+1
+1
+2
+2
+D
+4
+3
+3
+4
+RAKU-F-ENG
+03. Match List I with List II :
+List I
+Fish
+B. Ducks
+C. Ants
+D. Crows
+Code :
+I.
+2.
+3.
+4.
+List 11
+(Grouping)
+Colony of
+Flock of
+Paddling of
+School of
+(a)
+(b)
+(c)
+2
+4
+4
+2
+04. Match List I with List II :
+(Grouping)
+A. Clump of
+B. Bunch of
+C. Stack of
+D. Bundle of
+Code :
+(a)
+I.
+2.
+3.
+4.
+List 11
+(Object)
+Clothes
+Firewood
+Flowers
+Grass
+105. Match List I with List II :
+List I
+(Sport)
+A. Swimming
+B. Kho Kho
+C. Kabaddi
+D. Fencing
+Code :
+I.
+2.
+3.
+4.
+List 11
+(Related word)
+Touché
+Butterfly
+Chaser
+Ankle hold
+(a)
+(c)
+2
+1
+2

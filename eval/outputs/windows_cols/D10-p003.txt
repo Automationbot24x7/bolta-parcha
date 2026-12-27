@@ -1,0 +1,104 @@
+5.
+6.
+Consider the following statements
+regarding modulation :
+1.
+2.
+3.
+In low-level modulation, linear
+amplifiers are required in order to
+avoid any waveform distortion.
+High-efficiency class B amplifiers
+are used in high-level modulation.
+In high level, modulation takes
+place in the last RF amplifier stage
+of the transmitter.
+Which of the above statements are
+correct?
+(a)
+(b)
+(c)
+(d)
+1 and 2 only
+1 and 3 only
+2 and 3 only
+1, 2 and 3
+Consider the following statements
+regarding detectors .
+1.
+2.
+3.
+Synchronous detectors suffer with
+diagonal clipping errors.
+Operating principle of envelope
+detector is to rectify the incoming
+signal and pass it through an LPF.
+Envelope detector is used for
+DSB-SC.
+Which of the above statements is/ are
+not correct?
+(a)
+(b)
+(c)
+(d)
+1 only
+2 only
+1 and 3
+2 and 3
+RSPV-T-TLEE/64A
+7.
+8.
+3
+Consider the following statements
+sideband
+suppression
+regarding
+methods
+1.
+2.
+3.
+Frequency discrimination method
+can be used to generate SSB at
+higher frequency.
+Up conversion is needed in phase
+discrimination method.
+In phase discrimination method,
+unwanted sideband is cancelled
+out by shifting AF and RF signals to
+balance modulator by 900.
+Which of the above statements are not
+correct?
+(a)
+(b)
+(c)
+(d)
+1 and 2 only
+1 and 3 only
+2 and 3 only
+1, 2 and 3
+Consider the following statements
+regarding various pulse analog
+modulation techniques .
+1.
+2.
+3.
+Noise interference is minimum in
+PAM as compared to PWM and
+PPM.
+The instantaneous power of the
+transmitter remains constant in
+PWM.
+In PAM, the bandwidth of the
+transmission channel depends on
+width of the pulse.
+Which of the above statements are not
+correct?
+(a)
+(b)
+(c)
+(d)
+1 and 2 only
+1 and 3 only
+2 and 3 only
+1, 2 and 3
+[ P.T.O.

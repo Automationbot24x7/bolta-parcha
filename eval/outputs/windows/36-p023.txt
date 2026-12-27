@@ -1,0 +1,71 @@
+102. The major product formed in the
+following reaction is
+103. Consider the catalytic hydrogenation of
+compounds P, Q and R as indicated in
+the table. The number of calbocyclic
+rings and It-bonds present m com-
+pounds P, Q and R have been indicated.
+Complete the table by identifying the
+missing positions described by notations
+(a)
+(b)
+(c)
+(d)
+CN
+COOC2H5
+benzoyl peroxide
+COOC2H5
+COOC2H5
+W, X, Y and Z
+Com- Mole- Mole-
+pound cular cular
+formula formula
+Q
+Me
+before
+hydro-
+gena-
+tion
+x
+15 24
+after
+hydro-
+gena-
+tion
+W
+15 30
+Num-
+ber of
+carbo-
+cyclic
+rings
+present
+2
+2
+Y
+Num-
+ber of
+It-bonds
+present
+11
+1
+z
+NC
+COOC2H5
+NC
+COOC2H5
+23
+(a) W = C40H82, X
+C10H22, Y =
+and Z = 1
+(b) W = C40H80, X C10H20, Y =
+and Z = 2
+(c) W = C40H76, X
+C10H22, Y
+and Z = 4
+(d) W = C40H78, X - C10H16, Y
+and Z = 3
+3
+2
+1
+A - BBSP-T-CMT

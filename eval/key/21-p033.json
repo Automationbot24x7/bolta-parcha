@@ -1,0 +1,89 @@
+{
+ "page": "21-p033",
+ "questions": [
+  {
+   "n": 81,
+   "before": "",
+   "text": "Which of the following statements regarding the Industrial Revolution is/are correct?\n1. It was change of a society from a rural and agricultural lifestyle to one in which most people earned their living in the industrial or secondary sector of the economy.\n2. The first Industrial Revolution began in Germany in the early eighteenth century.\n3. During Industrial Revolution, technological advances in iron smelting, and later steel production, were accompanied by the invention of steam engine.\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 82,
+   "before": "",
+   "text": "Which of the following statements regarding insolation is/are correct?\n1. Insolation is predominantly shortwave radiation, with wavelengths in the range of 0.39 micrometre to 0.76 micrometre.\n2. Insolation is evenly distributed across the Earth because of the Earth's curved surface.\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": "Statement 1: 'short-' ends a line and 'wave' starts the next, typed as 'shortwave'; the word may be the hyphenated 'short-wave'."
+  },
+  {
+   "n": 83,
+   "before": "",
+   "text": "Which of the following statements regarding river meanders is/are correct?\n1. It is a U-shaped bend in a river.\n2. An extremely tight meander is called a gooseneck; it is likely to become a cutoff, or oxbow lake, after a flood.\n3. Tectonic uplift can cause a river to continue downcutting along its meandering course, producing incised or entrenched meanders.\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "1 and 2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 84,
+   "before": "",
+   "text": "How can one determine the relative humidity on a particular day at a given place?",
+   "options": {
+    "a": "If temperature is given",
+    "b": "If absolute humidity is given",
+    "c": "If both temperature and absolute humidity are given",
+    "d": "If percentage of absolute humidity is given"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 85,
+   "before": "",
+   "text": "Which greenhouse gas has maximum average residence time in the atmosphere?",
+   "options": {
+    "a": "CFC",
+    "b": "$CH_4$",
+    "c": "$N_2O$",
+    "d": "Water vapour"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 86,
+   "before": "",
+   "text": "What does BW stand for as per the Koeppen climate classification?",
+   "options": {
+    "a": "Steppe climate",
+    "b": "Desert climate",
+    "c": "Tundra climate",
+    "d": "Mesothermal climate"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

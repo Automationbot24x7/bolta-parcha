@@ -1,0 +1,75 @@
+{
+ "page": "38-p006",
+ "questions": [
+  {
+   "n": 21,
+   "before": "",
+   "text": "Which one of the following refers to ‘the Big Splat’?",
+   "options": {
+    "a": "Formation of the Moon",
+    "b": "Formation of the Earth",
+    "c": "Formation of the Sun",
+    "d": "Formation of the Universe"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 22,
+   "before": "",
+   "text": "The International Date Line is made zigzag to avoid which one of the following island groups?",
+   "options": {
+    "a": "Aleutian Islands",
+    "b": "Bonin Islands",
+    "c": "Solomon Islands",
+    "d": "Cook Islands"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 23,
+   "before": "",
+   "text": "Consider the following statements regarding earthquake :\nI. Tectonic earthquakes originate due to sliding of rocks along a fault plane.\nII. Volcanic earthquake is a special class of tectonic earthquake.\nIII. The intensity of an earthquake is measured by the Richter scale.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and III only",
+    "b": "I and II only",
+    "c": "II and III only",
+    "d": "I, II and III"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 24,
+   "before": "",
+   "text": "Consider the following statements regarding metamorphic rocks :\nI. They undergo recrystallization and reorganization of the original minerals.\nII. Foliation and banding are associated with these rocks.\nIII. Gneissoid and syenite are examples of these rocks.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 25,
+   "before": "",
+   "text": "Consider the following statements :\nStatement–I :\nWeathering results in mechanical disintegration and chemical decomposition of rocks.\nStatement–II :\nWeathering is controlled by geologic and geomorphic processes but is independent of climatic factors.\nWhich one of the following is correct in respect of the above statements?",
+   "options": {
+    "a": "Both Statement–I and Statement–II are correct and Statement–II explains Statement–I",
+    "b": "Both Statement–I and Statement–II are correct but Statement–II does not explain Statement–I",
+    "c": "Statement–I is correct but Statement–II is not correct",
+    "d": "Statement–I is not correct but Statement–II is correct"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

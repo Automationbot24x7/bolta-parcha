@@ -1,0 +1,119 @@
+"""Every number of this project, from one command.
+
+  python evaluate.py                                      replays what the models answered (kept in eval/readings) and prints all tables.
+                                                          No graphics card, no download, about three minutes.
+  python evaluate.py --live http://localhost:8000/v1      reads the 80 test pages again with your own server, then prints the same tables.
+                                                          Needs the page pictures: python eval/get_pages.py fetches the papers from the official site.
+                                                          --steps full --clean asks only the complete converter, on the clean scans.
+  python evaluate.py --errors patram_full [--photos]      every wrong question of one system, with what was printed and what was read
+
+Nothing is taken over from an earlier run: the converter is run again on the stored answers of the model, its result is
+written to eval/outputs, and then every system is judged by the same function against the same typed key.
+"""
+import argparse, glob, json, os, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path[:0] = [HERE, os.path.join(HERE, "eval"), os.path.join(HERE, "runs")]
+import copies, score
+from boltaparcha.convert import STEPS, convert
+from boltaparcha.readings import Readings, Server
+from run_pipeline import page_list, pictures, save
+
+READ = os.path.join(HERE, "eval", "readings")
+
+
+def replay(which, photos, engine=None, pages=None, model="patram", steps=STEPS):
+    """The converter, step by step, on the stored answers of one model. Returns the names of the written systems."""
+    path = os.path.join(READ, model, which + ("-photos" if photos else "") + ".jsonl")
+    if not os.path.exists(path) and engine is None:
+        return []
+    book, done = Readings(path, engine, pictures(pages, photos) if pages else None), []
+    for plan in steps:
+        try:
+            res = convert(page_list(which), book, plan)
+        except KeyError as e:                              # this step was not run with this model
+            print(f"({model}, {which}{', photos' if photos else ''}: step '{plan.name}' is not on file: {e})")
+            continue
+        name = f"{model}_{plan.name}"
+        save(res, os.path.join(HERE, "eval", "outputs_photos" if photos else "outputs", name))
+        done.append(name)
+    return done
+
+
+def on_file(name):
+    path = os.path.join(HERE, "eval", name)
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else None
+
+
+def print_speed():
+    """Speed and cost of the runs behind the tables above (written by runs/, see eval/speed.json)."""
+    d = on_file("speed.json")
+    if not d:
+        return
+    print("SPEED AND COST" + f": {d['what']}\n")
+    lines = []
+    for r in d["runs"]:
+        per_hour = d["prices"][r["machine"]]["usd_per_hour"]
+        pages_hour = 3600 * r["pages"] / r["seconds"]
+        lines.append([r["name"] + {"plain": ", one plain look at each page"}.get(r.get("plan"), ""), r["machine"], f"{r['weights_gb']:.1f}", f"{pages_hour / 60:.1f}", f"{r['one_page_seconds']:.0f}", f"{r['looks'] / r['pages']:.1f}", f"{1000 * per_hour / pages_hour:.2f}"])
+    score.table(["reader", "machine", "GB of weights", "pages per minute", "seconds for one page alone", "looks per page", "US$ per 1,000 pages"], lines, "speed")
+    for k, p in d["prices"].items():
+        print(f"{k}: US$ {p['usd_per_hour']} per hour, {p['source']}, looked up {p['date']}")
+    print()
+
+
+def print_public():
+    """olmOCR-bench, the parts that are nearest to exam papers, judged by its official script (runs/score_public.sh)."""
+    d = on_file("public.json")
+    if not d:
+        return
+    parts = d["parts"]
+    print("PUBLIC BENCHMARK: olmOCR-bench, tests passed in %\n")
+    lines = [[r["name"]] + [f"{100 * r['passed'][p] / parts[p]['tests']:.1f}" if "passed" in r else f"{r['percent'][p]:.1f}" for p in parts] + [r["source"]] for r in d["systems"]]
+    score.table(["system"] + [f"{p['name']} ({p['tests']})" for p in parts.values()] + ["who measured"], lines, "public")
+
+
+def write_readme():
+    """Put the tables that were just printed between the marks <!-- table: NAME --> and <!-- end --> of README.md."""
+    import re
+    path = os.path.join(HERE, "README.md"); text = open(path, encoding="utf-8").read()
+    for name, head, lines in score.TABLES:
+        rows = [head, ["---"] + ["---:"] * (len(head) - 1)] + [[re.sub(r"^  \\+ ", "&nbsp;&nbsp;+ ", str(c)) for c in x] for x in lines]
+        body = "\n".join("| " + " | ".join(str(c) for c in r) + " |" for r in rows)
+        text = re.sub(rf"(<!-- table: {name} -->\n).*?(<!-- end -->)", lambda m: m.group(1) + body + "\n" + m.group(2), text, flags=re.S)
+    open(path, "w", encoding="utf-8", newline="\n").write(text); print("README.md now holds these tables.")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter, epilog=__doc__)
+    ap.add_argument("--live", help="address of a server with Patram, for example http://localhost:8000/v1"); ap.add_argument("--model", default="patram", help="its name on that server")
+    ap.add_argument("--pages", default=os.path.join(HERE, "data", "pages"), help="folder with the page pictures (only for --live)")
+    ap.add_argument("--readme", action="store_true", help="also write the tables into README.md"); ap.add_argument("--errors"); ap.add_argument("--photos", action="store_true"); ap.add_argument("--practice", action="store_true"); ap.add_argument("--others", action="store_true", help="only the second set: 20 pages of other exams, most of them answered in writing")
+    ap.add_argument("--steps", help="with --live: only these steps, separated by commas, for example plain,full"); ap.add_argument("--clean", action="store_true", help="with --live: leave out the pages made to look like photos")
+    a = ap.parse_args()
+    if a.errors:
+        return score.main(["--errors", a.errors] + ["--photos"] * a.photos + ["--practice"] * a.practice + ["--others"] * a.others)
+    t, which = time.time(), "practice" if a.practice else "others" if a.others else "test"
+    models = sorted(os.path.basename(d.rstrip("/\\")) for d in glob.glob(os.path.join(READ, "*", "")))
+    if a.live:
+        models = ["live"]
+        for photos in (False, True)[: 1 if a.clean else 2]:
+            replay(which, photos, Server(a.live, a.model, threads=8), a.pages, "live", [p for p in STEPS if not a.steps or p.name in a.steps.split(",")])
+    else:
+        for m in models:
+            for photos in (False, True):                       # the smaller versions of the model ran the complete converter only
+                replay(which, photos, model=m, steps=[p for p in STEPS if m == "patram" or p.name == "full"])
+    for photos in (False, True)[: 1 if a.others or a.live and a.clean else 2]:
+        score.main(["--photos"] * photos + ["--practice"] * a.practice + ["--others"] * a.others)
+    if which == "test" and not a.live and os.path.exists(os.path.join(READ, "patram", "others.jsonl")):
+        replay("others", False, steps=[p for p in STEPS if p.name in ("plain", "full")])
+        score.main(["--others"])
+    if which == "test" and not a.live:
+        print_speed(); print_public(); copies.main()
+    print(f"All tables printed in {time.time() - t:.0f} s.")
+    if a.readme:
+        write_readme()
+
+
+if __name__ == "__main__":
+    main()

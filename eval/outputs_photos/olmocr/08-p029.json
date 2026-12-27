@@ -1,0 +1,41 @@
+{
+"text": "Passage - 5\n\nA vast majority of Indians are poor, with barely 10 percent employed in the organised sector. We are being convinced that vigorous economic growth is generating substantial employment. But this is not so. When our economy was growing at 3 percent per year, employment in the organised sector was growing at 2 percent per year. As the economy began to grow at 7 - 8 percent per year, the rate of growth of employment in the organised sector actually declined to 1 percent per year.\n\n46. The above passage seems to imply that\n1. most of modern economic growth is based on technological progress.\n2. much of modern Indian economy does not nurture sufficient symbiotic relationship with labour-intensive, natural resource-based livelihoods.\n3. service sector in India is not very labour-intensive.\n4. literate rural population is not willing to enter organised sector.\n\nWhich of the statements given above are correct?\n(a) 1 and 2 only\n(b) 3 and 4 only\n(c) 1, 2 and 3 only\n(d) 1, 2, 3 and 4\n\nPassage - 6\n\nIndia has banking correspondents, who help bring people in the hinterland into the banking fold. For them to succeed, banks cannot crimp on costs. They also cannot afford to ignore investing in financial education and literacy. Banking correspondents are way too small to be viewed as a systemic risk. Yet India's banking regulator has restricted them to serving only one bank, perhaps to prevent arbitrage. Efforts at banking outreach may succeed only if there are better incentives at work for such last-mile workers and also those providers who ensure not just basic bank accounts but also products such as accident and life insurance and micro pension schemes.\n\n47. Which one of the following is the most logical, rational and crucial inference that can be derived from the above passage?\n(a) Efforts to bring people in India's hinterland into the banking system are not successful.\n(b) For meaningful financial inclusion, India's banking system needs more number of banking correspondents and other such last-mile workers.\n(c) Meaningful financial inclusion in India requires that banking correspondents have diverse skills.\n(d) Better banking outreach would be impossible unless each banking correspondent is allowed to serve a number of banks.",
+"stop": "stop",
+"tokens_in": 1832,
+"tokens_out": 503,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+117,
+" -",
+0.681
+],
+[
+483,
+" -",
+0.682
+],
+[
+647,
+"1",
+0.59
+],
+[
+986,
+".\n\n",
+0.679
+],
+[
+1036,
+"?\n",
+0.892
+],
+[
+1915,
+"?\n",
+0.763
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nPassage - 5\n\nA vast majority of Indians are poor, with barely 10 percent employed in the organised sector. We are being convinced that vigorous economic growth is generating substantial employment. But this is not so. When our economy was growing at 3 percent per year, employment in the organised sector was growing at 2 percent per year. As the economy began to grow at 7 - 8 percent per year, the rate of growth of employment in the organised sector actually declined to 1 percent per year.\n\n46. The above passage seems to imply that\n1. most of modern economic growth is based on technological progress.\n2. much of modern Indian economy does not nurture sufficient symbiotic relationship with labour-intensive, natural resource-based livelihoods.\n3. service sector in India is not very labour-intensive.\n4. literate rural population is not willing to enter organised sector.\n\nWhich of the statements given above are correct?\n(a) 1 and 2 only\n(b) 3 and 4 only\n(c) 1, 2 and 3 only\n(d) 1, 2, 3 and 4\n\nPassage - 6\n\nIndia has banking correspondents, who help bring people in the hinterland into the banking fold. For them to succeed, banks cannot crimp on costs. They also cannot afford to ignore investing in financial education and literacy. Banking correspondents are way too small to be viewed as a systemic risk. Yet India's banking regulator has restricted them to serving only one bank, perhaps to prevent arbitrage. Efforts at banking outreach may succeed only if there are better incentives at work for such last-mile workers and also those providers who ensure not just basic bank accounts but also products such as accident and life insurance and micro pension schemes.\n\n47. Which one of the following is the most logical, rational and crucial inference that can be derived from the above passage?\n(a) Efforts to bring people in India's hinterland into the banking system are not successful.\n(b) For meaningful financial inclusion, India's banking system needs more number of banking correspondents and other such last-mile workers.\n(c) Meaningful financial inclusion in India requires that banking correspondents have diverse skills.\n(d) Better banking outreach would be impossible unless each banking correspondent is allowed to serve a number of banks."
+}

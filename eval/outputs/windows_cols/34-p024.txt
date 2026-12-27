@@ -1,0 +1,83 @@
+127.
+What is the mode
+distribution?
+Gross profit as
+percentage of sates
+128.
+n = 89
+for the following
+Number of
+companies
+19
+25
+36
+72
+51
+43
+28
+(a)
+(b)
+(c)
+(d)
+0-7
+7-14
+21-28
+28-35
+35-42
+42\u201449
+19•55
+21 •40
+2325
+25•10
+Consider the following data for quality
+acceptance process •
+N = 10000
+p = O • 01 (incoming lots of quality)
+Pa = 0-9397
+The AOQ will be
+(a)
+(b)
+(c)
+(d)
+0750/0
+VBY-S-MCH/ 50A
+129.
+An engine is to be designed to have a
+minimum reliability of and
+minimum availability of 0•98 over a
+period of 2 x 103 hr. The MFITR is nearly
+130.
+klml = kr.zm2
+131.
+24
+(a)
+(b)
+(c)
+(d)
+168 hr
+174 hr
+183 hr
+188 hr
+Which one of the following relations with
+usual notations will hold good in a
+dynamic vibration absorber system
+under tuned conditions?
+(a)
+(b)
+(c)
+(d)
+klk2
+klTYL2
+= mlrn2
+= mlk2
+In ultrasonic waves, the frequencies for
+non-destructive testing of materials are
+in the range of
+(a)
+(b)
+(c)
+(d)
+MHz to 10 MHz
+10 MHz to 20 MHz
+20 MHz to 30 MHz
+30 MHz to 40 MHz

@@ -1,0 +1,31 @@
+{
+"text": "83. A Writ of Prohibition is an order issued by the Supreme Court or High Courts to:\n\n(a) a government officer prohibiting him from taking a particular action.\n\n(b) the Parliament/Legislative Assembly to pass a law on Prohibition.\n\n(c) the lower court prohibiting continuation of proceedings in a case.\n\n(d) the Government prohibiting it from following an unconstitutional policy.\n\n84. Consider the following statements:\n\n1. It is the Governor of the State who recognizes and declares any community of that State as a Scheduled Tribe.\n\n2. A community declared as a Scheduled Tribe in a State need not be so in another State.\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n85. With reference to Union Budget, consider the following statements:\n\n1. The Union Finance Minister on behalf of the Prime Minister lays the Annual Financial Statement before both the Houses of Parliament.\n\n2. At the Union level, no demand for a grant can be made except on the recommendation of the President of India.\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n86. Who of the following is the author of the books \"The India Way\" and \"Why Bharat Matters\"?\n\n(a) Bhupender Yadav\n\n(b) Nalin Mehta\n\n(c) Shashi Tharoor\n\n(d) Subrahmanyam Jaishankar\n\n87. Consider the following pairs:\n\n<table>\n  <tr>\n    <th>Country</th>\n    <th>Reason for being in the news</th>\n  </tr>\n  <tr>\n    <td>1. Argentina</td>\n    <td>Worst economic crisis</td>\n  </tr>\n  <tr>\n    <td>2. Sudan</td>\n    <td>War between the country's regular army and paramilitary forces</td>\n  </tr>\n  <tr>\n    <td>3. Turkey</td>\n    <td>Rescinded its membership of NATO</td>\n  </tr>\n</table>\n\nHow many of the pairs given above are correctly matched?\n\n(a) Only one pair\n\n(b) Only two pairs\n\n(c) All three pairs\n\n(d) None of the pairs",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 537,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+193,
+":\n\n",
+0.704
+],
+[
+921,
+":\n\n",
+0.756
+],
+[
+1225,
+"?\n\n",
+0.893
+],
+[
+1454,
+"many",
+0.883
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n83. A Writ of Prohibition is an order issued by the Supreme Court or High Courts to:\n\n(a) a government officer prohibiting him from taking a particular action.\n\n(b) the Parliament/Legislative Assembly to pass a law on Prohibition.\n\n(c) the lower court prohibiting continuation of proceedings in a case.\n\n(d) the Government prohibiting it from following an unconstitutional policy.\n\n84. Consider the following statements:\n\n1. It is the Governor of the State who recognizes and declares any community of that State as a Scheduled Tribe.\n\n2. A community declared as a Scheduled Tribe in a State need not be so in another State.\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n85. With reference to Union Budget, consider the following statements:\n\n1. The Union Finance Minister on behalf of the Prime Minister lays the Annual Financial Statement before both the Houses of Parliament.\n\n2. At the Union level, no demand for a grant can be made except on the recommendation of the President of India.\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n\n(b) 2 only\n\n(c) Both 1 and 2\n\n(d) Neither 1 nor 2\n\n86. Who of the following is the author of the books \"The India Way\" and \"Why Bharat Matters\"?\n\n(a) Bhupender Yadav\n\n(b) Nalin Mehta\n\n(c) Shashi Tharoor\n\n(d) Subrahmanyam Jaishankar\n\n87. Consider the following pairs:\n\n<table>\n  <tr>\n    <th>Country</th>\n    <th>Reason for being in the news</th>\n  </tr>\n  <tr>\n    <td>1. Argentina</td>\n    <td>Worst economic crisis</td>\n  </tr>\n  <tr>\n    <td>2. Sudan</td>\n    <td>War between the country's regular army and paramilitary forces</td>\n  </tr>\n  <tr>\n    <td>3. Turkey</td>\n    <td>Rescinded its membership of NATO</td>\n  </tr>\n</table>\n\nHow many of the pairs given above are correctly matched?\n\n(a) Only one pair\n\n(b) Only two pairs\n\n(c) All three pairs\n\n(d) None of the pairs"
+}

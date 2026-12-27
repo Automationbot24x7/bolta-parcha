@@ -1,0 +1,36 @@
+{
+"text": "Consider the information given below and answer the two items (02) that follow:\n\nIn a class, 54 students are good in Hindi only, 63 students are good in Mathematics only and 41 students are good in English only. There are 18 students who are good in both Hindi and Mathematics. 10 students are good in all three subjects.\n\n13. What is the number of students who are good in either Hindi or Mathematics but not in English?\n\n(a) 99\n(b) 107\n(c) 125\n(d) 130\n\n14. What is the number of students who are good in Hindi and Mathematics but not in English?\n\n(a) 18\n(b) 12\n(c) 10\n(d) 8\n\n15. If \\( \\alpha \\) and \\( \\beta \\) are different complex numbers with \\( |\\alpha| = 1 \\), then what is \\( \\left| \\frac{\\alpha - \\beta}{1 - \\alpha \\beta} \\right| \\) equal to?\n\n(a) \\( |\\beta| \\)\n(b) 2\n(c) 1\n(d) 0\n\n16. The equation \\( |1 - x| + x^2 = 5 \\) has\n\n(a) a rational root and an irrational root\n(b) two rational roots\n(c) two irrational roots\n(d) no real roots\n\n17. The binary number expression of the decimal number 31 is\n\n(a) 1111\n(b) 10111\n(c) 11011\n(d) 11111\n\n18. What is \\( i^{1000} + i^{1001} + i^{1002} + i^{1003} \\) equal to (where \\( i = \\sqrt{-1} \\))?\n\n(a) 0\n(b) \\( i \\)\n(c) \\( -i \\)\n(d) 1",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 460,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+530,
+"?\n\n",
+0.646
+],
+[
+760,
+" |\\",
+0.716
+],
+[
+795,
+"left",
+0.71
+],
+[
+835,
+"beta",
+0.809
+],
+[
+922,
+" -",
+0.87
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nConsider the information given below and answer the two items (02) that follow:\n\nIn a class, 54 students are good in Hindi only, 63 students are good in Mathematics only and 41 students are good in English only. There are 18 students who are good in both Hindi and Mathematics. 10 students are good in all three subjects.\n\n13. What is the number of students who are good in either Hindi or Mathematics but not in English?\n\n(a) 99\n(b) 107\n(c) 125\n(d) 130\n\n14. What is the number of students who are good in Hindi and Mathematics but not in English?\n\n(a) 18\n(b) 12\n(c) 10\n(d) 8\n\n15. If \\( \\alpha \\) and \\( \\beta \\) are different complex numbers with \\( |\\alpha| = 1 \\), then what is \\( \\left| \\frac{\\alpha - \\beta}{1 - \\alpha \\beta} \\right| \\) equal to?\n\n(a) \\( |\\beta| \\)\n(b) 2\n(c) 1\n(d) 0\n\n16. The equation \\( |1 - x| + x^2 = 5 \\) has\n\n(a) a rational root and an irrational root\n(b) two rational roots\n(c) two irrational roots\n(d) no real roots\n\n17. The binary number expression of the decimal number 31 is\n\n(a) 1111\n(b) 10111\n(c) 11011\n(d) 11111\n\n18. What is \\( i^{1000} + i^{1001} + i^{1002} + i^{1003} \\) equal to (where \\( i = \\sqrt{-1} \\))?\n\n(a) 0\n(b) \\( i \\)\n(c) \\( -i \\)\n(d) 1"
+}

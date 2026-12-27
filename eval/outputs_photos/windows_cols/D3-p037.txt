@@ -1,0 +1,39 @@
+100. If q(x) then which of the
+following statements is/are correct ?
+I. q(x) is continuous at x
+II. q(x) is differentiable at x
+Select the answer using the code given
+below :
+(a) I only
+(b) II only
+(c) Both land 11
+(d) Neither I nor II
+For the next five (05) items that
+follow :
+A 4-digit number is selected at random
+formed by using the digits O, l, 2, 3
+and 4 (where repetition of digits is not
+allowed).
+101. What is the probability that the number
+selected is divisible by 2 ?
+5
+(a)
+3
+8
+1
+8
+5
+24
+102. What is the probability that the number
+selected is divisible by 3 ?
+9
+28
+16
+103. What is the probability that the number
+selected is divisible by 4 ?
+16
+16
+16
+104. What is the probability that the number
+selected is divisible by 6 ?
+A - NPSS-A-HMT

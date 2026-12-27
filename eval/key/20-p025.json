@@ -1,0 +1,89 @@
+{
+ "page": "20-p025",
+ "questions": [
+  {
+   "n": 65,
+   "before": "",
+   "text": "A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\nQuestion : ABC is a triangle inscribed in a semi-circle such that AC coincides with the diameter of the semi-circle. Let P be any point on the arc of the semi-circle. What is $AP^2+CP^2+AC^2$ equal to ?\nStatement I : The radius of the circle is 5 cm.\nStatement II : $AB = 6$ cm and $BC = 8$ cm.\nWhich one of the following is correct in respect of the above Question and Statements ?",
+   "options": {
+    "a": "The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.",
+    "b": "The Question can be answered by using either Statement alone.",
+    "c": "The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.",
+    "d": "The Question can be answered even without using both the Statements."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 66,
+   "before": "",
+   "text": "A thin metallic sheet, 1.92 $m^2$ in area, is cut into two equal pieces. One piece is used to make a hollow cube of volume P (in $m^3$) and the other is used to make a hollow cuboid of volume Q (in $m^3$) with dimensions in the ratio 4 : 2 : 1. If no sheet is wasted, which one of the following is correct ?",
+   "options": {
+    "a": "$343Q^2 = 216P^2$",
+    "b": "$343Q^2 = 225P^2$",
+    "c": "$49Q^2 = 64P^2$",
+    "d": "$49Q^2 = 25P^2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 67,
+   "before": "",
+   "text": "ABC is a triangle such that $\\angle ABC = 120^\\circ$. If BD is the bisector of $\\angle B$ that meets AC at D, then what is the ratio of the area of $\\Delta ABD$ to the area of $\\Delta CBD$ ?",
+   "options": {
+    "a": "AB : BC",
+    "b": "BC : AB",
+    "c": "$AB^2 : BC^2$",
+    "d": "1 : 1"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 68,
+   "before": "",
+   "text": "Consider the following statements :\nI. The areas of two similar triangles are in the ratio of the squares of the corresponding medians.\nII. The areas of two similar triangles are in the ratio of the squares of the corresponding heights.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "",
+   "text": "If two similar scalene triangles ABC and PQR have the same area, then which of the following statements is/are correct ?\nI. Both the triangles are congruent.\nII. Both the triangles have equal perimeters.\nSelect the answer using the code given below :",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 70,
+   "before": "",
+   "text": "In a triangle ABC, $AB = 8$ cm and D and E are points on AB and AC respectively such that DE is parallel to BC. If $BC = 5DE$, then what is $AD \\times BD$ equal to ?",
+   "options": {
+    "a": "10 $cm^2$",
+    "b": "10.24 $cm^2$",
+    "c": "10.56 $cm^2$",
+    "d": "12 $cm^2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+93.
+
+96.
+
+For the next two (02) items that
+follow :
+
+ax(x-1), x<]1
+Let f(x)=4x-1, 1sx<3
+px? +qx+2, x>3
+
+Given that f(x) is continuous for all x
+but not differentiable at x = 1. Further
+f(x) is continuous at x = 3.
+
+What is the value of p ?
+
+(a)
+
+ae
+
+(c)
+
+Wile
+
+(d) 1
+
+What is the value of q ?
+
+(a) -l
+1
+(b) =
+©) +
+(d) 1
+
+For the next two (02) items that
+follow :
+
+Consider the differential equation
+ety dy as er? .
+2 :
+
+35
+
+97.
+
+98.
+
+99.
+
+3 2
+What is f & equal to ?
+dx* \.dy
+(a) -2
+(b) -1
+(c) 0
+(d) 2
+What is the solution of the differential
+
+equation with y(0) =0?
+(a) y=In(2x+1)
+(b) y=In(2x\u20141)
+(c) 2y=In(QQx+1)
+(d) 2y=In(2x-1)
+For the next two (02) items that
+follow :
+Let f(x) = tan (x’) and
+g(x) =a|x| for|x| </>
+If p(x) = f(x)g(x), then which of the
+following statements is/are correct ?
+I. p(x) is continuous at x= 0.
+II. p(x) is differentiable at x = 0.
+
+Select the answer using the code given
+below :
+
+(a) I only
+
+(b) II only
+
+(c) Both I and II
+(d) Neither I nor II
+
+A \u2014 NPSS-A-HMT

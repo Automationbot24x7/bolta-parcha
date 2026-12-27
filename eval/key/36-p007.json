@@ -1,0 +1,75 @@
+{
+ "page": "36-p007",
+ "questions": [
+  {
+   "n": 33,
+   "before": "",
+   "text": "Consider the following statements regarding the ionic product of water :\n(where $C_{H^+}$ and $C_{OH^-}$ are the concentration of hydrogen and hydroxide ions of water, respectively and $K_W$ is the ionic product of water)\n1. The value of $K_W$ at 25°C is $1 \\times 10^{-14}$\n2. $C_{H^+} = C_{OH^-}$ in pure water\n3. $K_W$ increases with temperature\n4. $C_{H^+} = K_W^{1/2}$ for pure water\nWhich of the statements given above are correct ?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 4 only",
+    "d": "1, 2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 34,
+   "before": "",
+   "text": "An aqueous solution contains 0.3 mol/litre of $KHSO_4$ and 0.6 mol/litre of $K_2SO_4$. The pH of the solution will be\n(The pKa value for $HSO_4^-$ is 2.0 and $\\log 2.0 = 0.30$)",
+   "options": {
+    "a": "2.3",
+    "b": "0.3",
+    "c": "2.0",
+    "d": "4.3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 35,
+   "before": "",
+   "text": "Which one of the following does NOT act as Buffer in its aqueous solution ?",
+   "options": {
+    "a": "Borax",
+    "b": "$NH_4HF_2$",
+    "c": "$CH_3COONa$",
+    "d": "$NH_3 + NH_4Cl$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 36,
+   "before": "",
+   "text": "Which one of the following is the correct form of Henderson's equation for calculating the pH of a weak acid solution containing its salt ?",
+   "options": {
+    "a": "$pH = pK_a + \\log \\frac{[\\text{acid}]}{[\\text{conjugate base}]}$",
+    "b": "$pH = pK_a + \\log \\frac{[\\text{conjugate base}]}{[\\text{acid}]}$",
+    "c": "$pH = pK_a - \\log \\frac{[\\text{acid}]}{[\\text{conjugate base}]}$",
+    "d": "$pH = pK_a - \\log \\frac{[\\text{conjugate acid}]}{[\\text{base}]}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 37,
+   "before": "",
+   "text": "Which one of the following equations is used to get molarity ($M$) of a standard solution ?",
+   "options": {
+    "a": "$M = \\frac{\\text{Weight of solute in gm}}{\\text{Molecular weight of solute}} \\times \\frac{1000}{\\text{Volume of solution (mL)}}$",
+    "b": "$M = \\frac{\\text{Weight of solute in gm}}{\\text{Equivalent weight of solute}} \\times \\frac{1000}{\\text{Volume of solution (mL)}}$",
+    "c": "$M = \\frac{\\text{Volume of solute (mL)}}{\\text{Molecular weight of solute}} \\times \\frac{1000}{\\text{Weight of solution (gm)}}$",
+    "d": "$M = \\frac{\\text{Volume of solute (mL)}}{\\text{Equivalent weight of solute}} \\times \\frac{1000}{\\text{Weight of solution (gm)}}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

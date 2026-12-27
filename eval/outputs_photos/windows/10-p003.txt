@@ -1,0 +1,49 @@
+1. If (D is a non-real cube root of 1, then
+what is the value of
+2
+0+0
+4
+2. What is the number of 6-digit numbers
+that can be formed only by using
+0, I, 2, 3, 4 and 5 (each once); and
+divisible by 6 ?
+(a) 96
+(b) 120
+(c) 192
+(d) 312
+3. What is the binary number equivalent
+to decimal number 1011 ?
+(a) 1011
+(b) 111011
+4. Let A be a matrix of order 3x3
+IA! -4. If 12
+what is the value of (a+ß) ?
+(a) 12
+(b) 13
+and
+then
+(a)
+(d)
+3
+(c) 17
+(d) 24
+5. If a and are the distinct roots of
+equation x2 \u2014x +1 = 0, then what is the
+100 100
+value of
+100 100
+1
+6. Let A and B be symmetric matrices
+of same order, then which one of
+the following is correct regarding
+(AB-BA)?
+1. Its diagonal entries are equal but
+2. The sum of its non-diagonal
+entries is zero
+Select the correct answer using the
+code given below :
+1 only
+(b) 2 only
+Both 1 and 2
+Neither 1 nor 2
+A - ASGT-B-GNL

@@ -1,0 +1,76 @@
+Sh,
+
+52.
+
+53.
+
+If (a, b) is the centre and c is the radius
+of the circle x7 +y?+2x+6y+1=0,
+then what is the value of a2 + b* + c*?
+
+(a) 19
+(b) 18.
+(c) 17
+
+(d) 11
+
+If (1, -1, 2) and (2, 1, \u20141) are the end
+points of a diameter of a sphere
+x? + y* +22 + 2ux t+ 2vy + 2wz-1=0,
+then what is: u+v+w equal to?
+
+(a) 2
+(b) -1
+(c) 1
+
+(d) 2
+
+The number of points represented by
+the equation x = 5 on the xy-plane is
+
+(a) Zero
+
+(b) One
+
+(c) Two
+
+(d) Infinitely many
+
+21
+
+54. If</, m,n > are the direction cosines of
+a normal to the plane
+2x \u20143y + 6z+4=0,
+then what is the value of
+49(71? + m? \u2014 n*) ?
+
+(a) 0
+(b) 1
+(c) 3
+
+(d) 71
+
+55. A line through (1, \u20141, 2) with direction
+
+ratios <3, 2,2> meets the plane
+x + 2y + 3z = 18. What is the point of
+intersection of line and plane ?
+
+(a) (4, 4, 1)
+(b) (2, 4, 1)
+(c) (4, 1, 4)
+
+(d) (, 4, 7)
+
+56. If p is the perpendicular distance from
+
+origin to the plane passing through
+(1, 0, 0), (0, 1, 0) and (0, 0, 1), then
+what is 3p” equal to ?
+
+(a) 4
+(b) 3
+() 2
+(d) 1
+
+A \u2014 RRAN-B-MTH

@@ -1,0 +1,107 @@
+56.
+
+57.
+
+58.
+
+59.
+
+Which one of the following is formed
+due to large friction and stronger
+adhesion between chips and tool face ?
+
+(a) Continuous chip
+
+(b) Discontinuous chip
+
+(c) Continuous chip with built-up
+edge
+
+(d) Discontinuous chip with built-up
+edge
+
+Total Quality Management (TQM) and
+Quality assurance are the responsibility
+of everyone involved in designing and
+manufacturing of the product. Who
+among the following pioneers has NOT
+been quality control heightened ?
+
+(a) Deming
+
+(b) Taguchi
+
+(c) Juran
+
+(d) B. F. Skinner
+
+Which one of the following is the
+angle between the planes of end flank
+immediately below the end cutting
+edge and line perpendicular to the base
+and right angle to the axis ?
+
+(a) Back rake angle
+(b) Side rake angle
+(c) End relief angle
+(d) Side relief angle
+
+Consider the following statements
+related to stepless drive of machine
+tools :
+
+1. The spindle speeds available are
+fixed, it is not possible to use
+optimum cutting speeds with any
+of the workpiece diameters.
+
+PKL-D-MCH \u2014 A
+
+12
+
+2. Charging the axial distance of the
+discs will vary the point of contact
+between the belt and disc.
+
+3. The surface finish achieved will
+not be uniform.
+
+Which of the above statements are
+correct ?
+
+(a) 1 and 2 only
+(b) 2 and 3 only
+(c) 1 and 3 only
+(d) 1, 2 and 3
+
+60. Consider the following statements
+
+regarding machine vibration :
+
+1. If the mechanical stresses are
+below the acceptable safe working
+stress levels of the materials
+involved, no direct protection
+methods are required.
+
+2. If the stresses exceed the safe
+levels, corrective measures such
+as stiffening, reduction of inertia
+and bending moment effects, and
+incorporation of further support
+members, as well as possible uses
+of isolators, may be required.
+
+3. Shock isolators differ from vibra-
+tion isolators in that shock
+requires a stiffer spring and a
+higher natural frequency for the
+resilient element.
+
+Which of the above statements are
+correct ?
+
+(a) 1 and 2 only
+(b) 2 and 3 only
+(c) 1 and 3 only
+(d) 1, 2 and 3

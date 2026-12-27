@@ -1,0 +1,46 @@
+78. What is the equation of tangent to the
+curve at P ?
+(b) mx 2m
+(c) y = m2x + 2m
+= m2x + m
+Directions for the following two (02) items :
+Read the following infonnation and answer
+the two items that follow •
+Letf(x) = x2, g(x) = tan x and h(x) = In x.
+79. For x =
+what is the value of
+2
+(c)
+4
+(d)
+2
+80. What is equal to ?
+(d) 256
+(c)
+16
+dx
+81. What is
+equal to ?
+2x2 \u2014 2x -F I
+tan-I (2x \u2014 1)
+(a)
+2
+tan-I (2x + 1)
+(c)
+2
+(d) tan-I (2x\u2014 1) + c
+82. What is
+equal to (n 1) ?
++ In -x)n
+1
+(a)
+(n In 1
+1\u2014n
+(b)
+(1+1nx)1 n
+(c)
+(1 + In x)n+l
+(d)
+27
+1
+A BEM-D-HTM

@@ -1,0 +1,12 @@
+(c)
+Define the following with respect to the compression process in a
+centrifugal compressor :
+(i)
+Isentropic compression efficiency
+(ii) Slip
+(iii) Pressure coefficient or Loading coefficient
+(iv) Power input factor
+Also establish a relationship amongst them.
+10
+JBNV-B-MCHE
+11

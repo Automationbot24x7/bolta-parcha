@@ -1,0 +1,75 @@
+{
+ "page": "D3-p037",
+ "questions": [
+  {
+   "n": 100,
+   "before": "",
+   "text": "If $q(x) = f \\circ g(x)$, then which of the following statements is/are correct ?\nI. $q(x)$ is continuous at $x = 0$.\nII. $q(x)$ is differentiable at $x = 0$.\nSelect the answer using the code given below :",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 101,
+   "before": "For the next five (05) items that follow :\nA 4-digit number is selected at random formed by using the digits 0, 1, 2, 3 and 4 (where repetition of digits is not allowed).",
+   "text": "What is the probability that the number selected is divisible by 2 ?",
+   "options": {
+    "a": "$\\frac{5}{8}$",
+    "b": "$\\frac{3}{8}$",
+    "c": "$\\frac{1}{8}$",
+    "d": "$\\frac{5}{24}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 102,
+   "before": "",
+   "text": "What is the probability that the number selected is divisible by 3 ?",
+   "options": {
+    "a": "$\\frac{9}{28}$",
+    "b": "$\\frac{3}{8}$",
+    "c": "$\\frac{3}{16}$",
+    "d": "$\\frac{8}{25}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 103,
+   "before": "",
+   "text": "What is the probability that the number selected is divisible by 4 ?",
+   "options": {
+    "a": "$\\frac{1}{2}$",
+    "b": "$\\frac{7}{16}$",
+    "c": "$\\frac{9}{16}$",
+    "d": "$\\frac{5}{16}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 104,
+   "before": "",
+   "text": "What is the probability that the number selected is divisible by 6 ?",
+   "options": {
+    "a": "$\\frac{7}{48}$",
+    "b": "$\\frac{2}{3}$",
+    "c": "$\\frac{1}{4}$",
+    "d": "$\\frac{3}{8}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

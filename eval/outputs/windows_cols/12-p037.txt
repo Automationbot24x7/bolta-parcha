@@ -1,0 +1,64 @@
+Consider the following for the next two (02)
+items that follow :
+The circle 0 is partitioned by
+line y = x in two segments. Let Al, A2 be
+the areas of major and minor segments
+respectively.
+97. What is the value of Al ?
+It\u20142
+(a)
+4
+(b)
+4
+3r-2
+(c)
+4
+37t+2
+(d)
+4
++ .42)
+98. What is the value of
+Al -34
+Consider the following for the next two (02)
+items that follow :
+1
+Let 3f(x) +f
+x
+1
+x
+99. What isf(x) equal to ?
+1
+3
+(b)
+8x
+37
+8x 8 4
+(d)
+8x 8 4
+100. What is equal to ?
+(a) In(8Ce)
+(b) Inge)
+(d) In 2-1
+101. A bag contains 5 black and 4 white
+balls. A man selects two balls at
+random. What is the probability that
+both of these are of the same colour ?
+1
+(a)
+6
+5
+(b)
+108
+4
+(c)
+9
+5
+(d)
+18
+102. If a random variable (x) follows
+binomial distribution with mean 5
+and variance 4, and 3) = x4x
+then what is the value of X ?
+(c) 23
+(d) 25
+A - RRAN-B-MTH

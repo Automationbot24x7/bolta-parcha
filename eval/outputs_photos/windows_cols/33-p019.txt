@@ -1,0 +1,63 @@
+99.
+For a unity feedback control system, the
+f0Ntard path transfer function is given
+by
+10
+(0-5S+
+The position and velocity error
+constants for this system will be
+respectively
+(a) 2 and
+(b) 2 and O
+(c) 20 and
+(d) 20 and O
+100. A "stem is described by the differential
+equation
+d2c(t) dc(t)
++ 5\u2014 + c(t) = r(t) + 3r(t \u20142)
+3
+dt2
+dt
+The transfer function of the system is
+1 + 3e-2s
+(a)
+1 \u2014 3e\u20142s
+I + 3e¯2s
+(c)
+3S2 + 5S+I
+1-3e-2S
+(d)
+3s2 + 5S+ 1
+ASNP-T-ELEN/S9A
+101.
+The steady-state errors for type 1, type 2
+and type 3 systems with parabolic input
+are respectively
+(a) infinite, constant value and zero
+(b) constant value, infinite and zero
+(c) infinite, zero and constant value
+(d) constant value, zero and infinite
+102.
+The Laplace transform of the function
+is
+n!
+(a)
+(s + a)n+l
+n!
+(b)
+n!
+(c)
+(s+a)n I
+n!
+(d)
+(s \u2014a)n+l
+If any root of the characteristic equation
+103.
+has a positive real part or if there is
+a repeated root on the jayaxis, the
+system is
+(a) conditionally stable
+(b) limitedly stable
+(c) stable
+(d) unstable
+I P.T.O.

@@ -1,0 +1,80 @@
+Directions : In the following items, two lists of
+words are provided. You are required to match the
+associations between List I and List II and mark
+your answer using the given code.
+101. Match List I with List II:
+List I List II
+(Game) (Arena)
+A. Golf 1. Court
+B. Cricket 2. Pitch
+C. Polo 3. Course
+D. Tennis 4. Ground
+Code: 104.
+A B Cc D
+(a) 3 2 4 ul
+(De 3 4 2 1
+(eo) 4 2 3
+(d) 1 2 4 3
+102. Match List I with List II:
+List I List IT
+(Animal) (Sound)
+A. Dolphin 1. Trumpet
+105.
+B. Elephant 2. Chatter
+C. Monkey 3. Chirp
+D. Cheetah 4. Click
+Code:
+A B Cc D
+(a) 3 2 1 4
+(b) 4 2 1 3
+(c) 4 1 2 3
+(dq) 3 1 2, 4
+RAKU-F-ENG (18-A)
+
+103. Match List I with List IT:
+
+List I List IT
+(Animal) (Grouping)
+A. Fish 1. Colony of
+B. Ducks 2. Flock of
+C. Ants 3. Paddling of
+D. Crows 4. School of
+Code:
+
+A B Cc D
+(aye. 2 i 3 4
+(b) 4 3 il 2
+(c). | 4 1 3 2
+2 3 il 4
+Match List I with List II :
+
+List I List IT
+
+(Grouping) (Object)
+A. Clump of 1. Clothes
+B. Bunch of 2. Firewood
+C. Stack of 3. Flowers
+D. Bundle of 4. Grass
+Code:
+
+A B Cc D
+(a) <1 3 2 4
+(b). 1 2 3) 4
+(c) 4 2 3 1
+(d) 4 3 2 ‘i
+Match List I with List IT:
+
+List I List IT
+
+(Sport) (Related word)
+A. Swimming 1. Touché
+B. Kho Kho 2. Butterfly
+C. Kabaddi 3. Chaser
+D. Fencing 4. Ankle hold
+Code:
+
+A B Cc D
+(a)ik2 4 3 1
+(b), <3 4 3 2
+(ee | 3 4 2
+(d) (2 3 Sac paiaree f

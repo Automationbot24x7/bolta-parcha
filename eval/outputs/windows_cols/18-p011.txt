@@ -1,0 +1,92 @@
+36.
+37.
+38.
+39.
+40.
+What is
+-3
+equal to, where a b c ?
+(a)
+(b)
+(c)
+(d)
+3
+100 99 98 x
+Given that
+is an
+loon
+integer. What is the largest value of n for which
+this is true ?
+(a) 20
+(b) 21
+(c) 24
+(d) None of the above
+A man starting from a place P went x metre
+(x > 120 m) East before turning South. He went
+40 m straight before turning to West. He went
+60 m to reach a place Q. From Q he went 200 m
+North and reached a place R. If PR = 200 m,
+then what is x equal to ?
+(a)
+150 m
+(b)
+180 m
+(c) 200 m
+(d) 240 m
+Ifx2 + Y2 + z2 = 3, where x, y and z are integers,
+then how many values can (xy + yz + zx) have ?
+(a) One
+(b) Two
+(c) Three
+(d) Four
+If x, y, z are real numbers such that
+x + y + z = 10 and xy + yz + zx = 18, then what
+is the value of x + y + z \u20143xyz ?
+(a)
+(b)
+(c)
+(d)
+400
+440
+460
+500
+CEBN-T-EMT
+(11
+41.
+42.
+43.
+What is 17-
+(a)
+(b)
+(c)
+(d)
+8 \u2014 equal to ?
+What is the maximum value of the sum of the
+numbers 36, 33, 30, 27, 24 'P
+(a)
+(b)
+(c)
+(d)
+240
+237
+234
+231
+There are two natural numbers m and n
+(m > n). When m is divided by 12, it leaves a
+remainder 4. When n is divided by 12, it leaves
+a remainder 6. Which of the following
+statements is/are correct ?
+I. The remainder when (m + n) is divided by
+12 is 10.
+II. The remainder when (m \u2014 n) is divided by
+12 is 10.
+Select the correct answer using the code given
+below :
+(a)
+(b)
+(c)
+(d)
+I only
+II only
+Both 1 and 11
+Neither I nor II

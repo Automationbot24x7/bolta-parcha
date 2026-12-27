@@ -1,0 +1,103 @@
+{
+ "page": "17-p025",
+ "questions": [
+  {
+   "n": 86,
+   "before": "",
+   "text": "In a right triangle ABC, BD is perpendicular on hypotenuse AC. If $AC = 9$ cm and $AD = 4$ cm, then what is $AB+BC$ approximately equal to?",
+   "options": {
+    "a": "12 cm",
+    "b": "12.2 cm",
+    "c": "12.4 cm",
+    "d": "12.6 cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 87,
+   "before": "",
+   "text": "In a triangle ABC, AD is the bisector of $\\angle BAC$. If $AB = 12$ cm, $BD = 10$ cm and $DC = 5$ cm, then what is the perimeter of the triangle?",
+   "options": {
+    "a": "30 cm",
+    "b": "31 cm",
+    "c": "33 cm",
+    "d": "35 cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 88,
+   "before": "",
+   "text": "What is the radius of the circle inscribed in a triangle whose sides are 4 cm, 7.5 cm and 8.5 cm?",
+   "options": {
+    "a": "1.5 cm",
+    "b": "2 cm",
+    "c": "2.5 cm",
+    "d": "3 cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 89,
+   "before": "",
+   "text": "In a shower, 5 cm of rain falls. What is the volume of water that falls on 2 hectare area of land?",
+   "options": {
+    "a": "100 cubic metre",
+    "b": "1000 cubic metre",
+    "c": "4000 cubic metre",
+    "d": "10000 cubic metre"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 90,
+   "before": "",
+   "text": "A bicycle wheel of radius 35 cm makes $n$ revolutions in moving 11 km. What is the value of $n$? (Take $\\pi = \\frac{22}{7}$)",
+   "options": {
+    "a": "500",
+    "b": "1000",
+    "c": "2500",
+    "d": "5000"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 91,
+   "before": "Direction : Consider the following data for the two (02) items that follow :\nThe table below gives the age-wise population percentage of a city :\nAge group | Percentage\nBelow 30 years | 14.00\n30–34.99 | 29.75\n35–39.99 | 26.25\n40–44.99 | 0\n45–49.99 | 18.50\n50 years and above | 11.50\nThe number of persons below the age of 40 years is 10.5 lakhs.",
+   "text": "What is the total population of the city (in lakhs)?",
+   "options": {
+    "a": "21",
+    "b": "18",
+    "c": "15",
+    "d": "12"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 92,
+   "before": "",
+   "text": "If the ratio of taxpayers to other persons in the same age group below 30 years is 1 : 2, then what is the number of taxpayers (in lakhs) in that age group?",
+   "options": {
+    "a": "0.4",
+    "b": "0.7",
+    "c": "0.85",
+    "d": "1.05"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

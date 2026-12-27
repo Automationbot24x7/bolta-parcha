@@ -1,0 +1,6 @@
+{
+ "text": "66. Consider the following statements:\n\n1. Flash type ADCs are considered the fastest\n2. In successive approximation type ADCs, conversion time depends upon the magnitude of the analog voltage\n3. Counter-type ADCs work with fixed conversion time\n4. Dual slope ADCs are considered the slowest\n\nWhich of the above statements are correct?\n\n(a) 2 and 3 only\n(b) 2 and 4 only\n(c) 1 and 4 only\n(d) 1 and 3 only\n\n67.\n\nFor the feedback control system shown, if the steady state error is 20% for the unit step input signal, then the value of K must be\n\n(a) 80\n(b) 40\n(c) 20\n(d) 4\n\n68.\n\nThe closed-loop transfer function \\( \\frac{C(s)}{R(s)} \\) of the system represented by the signal flow graph as shown in figure is\n\n(a) \\( \\frac{G_1 G_2 G_3 G_4}{(1+G_1+G_2)} \\)\n(b) \\( \\frac{G_1 G_2 G_3 G_4}{(1+G_3+G_4)} \\)\n(c) \\( \\frac{G_1 G_2 G_3 G_4}{(1+G_1+G_2)(1+G_3+G_4)} \\)\n(d) \\( \\frac{G_1 G_2 G_3 G_4}{(1+G_1 G_2)(1+G_3 G_4)} \\)\n\n69.\n\nFor the block diagram as shown in figure, the overall transfer function \\( \\frac{C}{R} \\) is\n\n(a) \\( \\frac{G_1 G_2 H_1}{(1-G_1 H_1-G_2 H_2)} \\)\n(b) \\( \\frac{G_1 G_2}{(1-G_1 H_1+G_2 H_2)} \\)\n(c) \\( \\frac{G_1 G_2 H_2}{(1+G_1 H_1+G_2 H_2)} \\)\n(d) \\( \\frac{G_1 G_2}{(1+G_1 H_1-G_2 H_2)} \\)",
+ "stop": "stop",
+ "tokens_in": 1602,
+ "tokens_out": 536
+}

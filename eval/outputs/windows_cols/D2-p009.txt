@@ -1,0 +1,68 @@
+14.
+IS.
+Eight persons P, Q, R, S, T, U, V and W
+sit around a round table in eight
+different seats placed with equal
+distance between any two consecutive
+seats. Both P and R are adjacent to Q.
+Both T and R are adjacent to S. Both U
+and Ware adjacent to V. S and Ware on
+opposite chairs. If while going in the
+clockwise direction around the table
+from P, one meets R before T, then how
+many persons shall Q cross while
+moving in the clockwise direction
+around the table before meeting W?
+(d)
+1
+The top of a table is rectangular and its
+dimensions are 6' x 10'. Two rectangular
+portions of the table top are painted in
+blue colour; both these portions have
+dimensions 2-5' x 8' and each of them
+has exactly two sides common with two
+edges of the table top. If the table is
+fixed to the ground and the remaining
+portion of the table top is painted in
+white, how many different patterns are
+possible when observed from above?
+TDMN-B-AST/66A
+Directions for the next 2 (two) items :
+Read the following passage and answer the
+items that follow. Your answers should be
+based solely on the passage.
+Passage
+How is deflation done? Most countries use a
+method called 'double deflation', where input
+and output prices are deflated separately.
+Consider a manufacturer importing oil for use
+in production. If oil prices fall, output prices do
+not and quantities remain the same, real value
+added should not change. But if the same
+deflator is used for inputs and outputs, as in
+India, it would look as if the manufacturer had
+become more productive.
+16. Which of the following statements is/are
+correct?
+1.
+2.
+Real value should not change in the
+instance of static output cost and
+unchanged quantities against
+falling oil prices.
+Deflators are to be used separately
+for inputs and outputs, and this is
+a practice universally adopted by
+all economies.
+Select the answer using the code given
+below.
+(a)
+(b)
+(c)
+(d)
+9
+1 only
+2 only
+Both 1 and 2
+Neither 1 nor 2
+[ P.T.O.

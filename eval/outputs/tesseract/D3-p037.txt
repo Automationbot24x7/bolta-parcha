@@ -1,0 +1,98 @@
+100.
+
+101.
+
+102.
+
+If g(x) =fog(x), then which of the -
+following statements is/are correct ?
+
+I. q(x) is continuous at x = 0.
+Il. q(x) is differentiable at x = 0.
+
+Select the answer using the code given
+below :
+
+(a) I only
+
+(b) II only
+
+(c). Both I and II
+(d) Neither I nor II
+
+103.
+
+For the next five (05) items that
+follow : ©
+
+A 4-digit number is selected at random
+formed by using the digits 0, 1, 2, 3
+and 4 (where repetition of digits is not
+allowed).
+
+What is the probability that the number
+selected is divisible by 2 ?
+
+col]
+
+(a)
+104.
+
+(b)
+
+Co] Ww
+
+(c)
+
+co |
+
+5,
+
+(d) 74
+
+What is the probability that the number
+selected is divisible by 3 ?
+
+9
+(a) 8
+
+37
+
+3
+(b) ra
+ic dep
+
+@ =
+
+What is the probability that the number
+selected is divisible by 4?
+
+(a)
+
+Nl
+
+ey
+
+©) =
+
+are
+
+What is the probability that the number
+selected is divisible by 6?
+
+a
+(a) 8
+
+wird
+
+(b)
+
+(c)
+
+ble
+
+(d)
+
+00 | Ww
+
+A \u2014 NPSS-A-HMT

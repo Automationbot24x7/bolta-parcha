@@ -1,0 +1,65 @@
+{
+ "windows": {
+  "name": "Windows OCR, whole page (what NVDA offers)"
+ },
+ "chrome": {
+  "name": "Chrome 159 text extraction, as a screen reader gets it"
+ },
+ "windows_cols": {
+  "name": "Windows OCR, our column cut"
+ },
+ "tesseract": {
+  "name": "Tesseract 5.3, whole page"
+ },
+ "olmocr": {
+  "name": "olmOCR 2 7B, whole page"
+ },
+ "patram_plain": {
+  "name": "Patram, whole page, one plain sentence"
+ },
+ "patram_columns": {
+  "name": "  + column by column"
+ },
+ "patram_select": {
+  "name": "  + told what to read, how, and what to leave out"
+ },
+ "patram_hindi": {
+  "name": "  + numbers of the Hindi page as a witness"
+ },
+ "patram_print": {
+  "name": "  + ink that nobody read"
+ },
+ "patram_twice": {
+  "name": "  + every page read a second time"
+ },
+ "patram_full": {
+  "name": "Bolta Parcha: + a closer look at every doubt, then a vote"
+ },
+ "patram-8bit_full": {
+  "name": "Bolta Parcha, Patram in 8 bits"
+ },
+ "patram-4bit_full": {
+  "name": "Bolta Parcha, Patram in 4 bits"
+ },
+ "live_plain": {
+  "name": "live: whole page, one plain sentence"
+ },
+ "live_columns": {
+  "name": "live:   + column by column"
+ },
+ "live_select": {
+  "name": "live:   + told what to read"
+ },
+ "live_hindi": {
+  "name": "live:   + Hindi page"
+ },
+ "live_print": {
+  "name": "live:   + ink that nobody read"
+ },
+ "live_twice": {
+  "name": "live:   + every page read a second time"
+ },
+ "live_full": {
+  "name": "live: Bolta Parcha"
+ }
+}

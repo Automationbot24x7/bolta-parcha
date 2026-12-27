@@ -1,0 +1,71 @@
+{
+"text": "23. If the area of a square is \\(2401x^4 + 196x^2 + 4\\), then what is its side length?\n\n(a) \\(49x^2 + 3x + 2\\)\n\n(b) \\(49x^2 - 3x + 2\\)\n\n(c) \\(49x^2 + 2\\)\n\n(d) \\(59x^2 + 2\\)\n\n24. If \\(x\\) varies as \\(yz\\), then \\(y\\) varies inversely as\n\n(a) \\(xz\\)\n\n(b) \\(\\frac{x}{z}\\)\n\n(c) \\(\\frac{z}{x}\\)\n\n(d) \\(\\frac{1}{(xz)}\\)\n\n25. If the points \\(P\\) and \\(Q\\) represent real numbers \\(0.7\\overline{3}\\) and \\(0.5\\overline{6}\\) on the number line, then what is the distance between \\(P\\) and \\(Q\\)?\n\n(a) \\(\\frac{1}{6}\\)\n\n(b) \\(\\frac{1}{5}\\)\n\n(c) \\(\\frac{16}{45}\\)\n\n(d) \\(\\frac{11}{90}\\)\n\n26. What is the point on the \\(xy\\)-plane satisfying \\(5x + 2y = 7xy\\) and \\(10x + 3y = 8xy\\)?\n\n(a) \\(\\left(-1, \\frac{1}{6}\\right)\\)\n\n(b) \\(\\left(\\frac{1}{6}, -1\\right)\\)\n\n(c) \\(\\left(1, \\frac{1}{6}\\right)\\)\n\n(d) \\(\\left(-\\frac{1}{6}, -1\\right)\\)\n\n27. The price of an article \\(X\\) increases by 20% every year and price of article \\(Y\\) increases by 10% every year. In the year 2010, the price of article \\(X\\) was ₹5000 and price of article \\(Y\\) was ₹2000. In which year the difference in their prices exceeded ₹5000 for the first time?\n\n(a) 2012\n\n(b) 2013\n\n(c) 2014\n\n(d) 2015\n\n28. The ratio of speeds of \\(X\\) and \\(Y\\) is \\(5:6\\). If \\(Y\\) allows \\(X\\) a start of 70 m in a 1.2 km race, then who will win the race and by what distance?\n\n(a) \\(X\\) wins the race by 30 m\n\n(b) \\(Y\\) wins the race by 90 m\n\n(c) \\(Y\\) wins the race by 130 m\n\n(d) The race finishes in a dead heat",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 643,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+140,
+" \\(",
+0.548
+],
+[
+143,
+"2",
+0.622
+],
+[
+195,
+"?\n\n",
+0.676
+],
+[
+219,
+")\n\n",
+0.615
+],
+[
+290,
+" \\(",
+0.832
+],
+[
+416,
+"(",
+0.736
+],
+[
+485,
+".",
+0.887
+],
+[
+487,
+"\\",
+0.849
+],
+[
+787,
+"(\\",
+0.589
+],
+[
+1100,
+" ₹",
+0.607
+],
+[
+1311,
+" \\(",
+0.808
+],
+[
+1315,
+":",
+0.604
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n23. If the area of a square is \\(2401x^4 + 196x^2 + 4\\), then what is its side length?\n\n(a) \\(49x^2 + 3x + 2\\)\n\n(b) \\(49x^2 - 3x + 2\\)\n\n(c) \\(49x^2 + 2\\)\n\n(d) \\(59x^2 + 2\\)\n\n24. If \\(x\\) varies as \\(yz\\), then \\(y\\) varies inversely as\n\n(a) \\(xz\\)\n\n(b) \\(\\frac{x}{z}\\)\n\n(c) \\(\\frac{z}{x}\\)\n\n(d) \\(\\frac{1}{(xz)}\\)\n\n25. If the points \\(P\\) and \\(Q\\) represent real numbers \\(0.7\\overline{3}\\) and \\(0.5\\overline{6}\\) on the number line, then what is the distance between \\(P\\) and \\(Q\\)?\n\n(a) \\(\\frac{1}{6}\\)\n\n(b) \\(\\frac{1}{5}\\)\n\n(c) \\(\\frac{16}{45}\\)\n\n(d) \\(\\frac{11}{90}\\)\n\n26. What is the point on the \\(xy\\)-plane satisfying \\(5x + 2y = 7xy\\) and \\(10x + 3y = 8xy\\)?\n\n(a) \\(\\left(-1, \\frac{1}{6}\\right)\\)\n\n(b) \\(\\left(\\frac{1}{6}, -1\\right)\\)\n\n(c) \\(\\left(1, \\frac{1}{6}\\right)\\)\n\n(d) \\(\\left(-\\frac{1}{6}, -1\\right)\\)\n\n27. The price of an article \\(X\\) increases by 20% every year and price of article \\(Y\\) increases by 10% every year. In the year 2010, the price of article \\(X\\) was ₹5000 and price of article \\(Y\\) was ₹2000. In which year the difference in their prices exceeded ₹5000 for the first time?\n\n(a) 2012\n\n(b) 2013\n\n(c) 2014\n\n(d) 2015\n\n28. The ratio of speeds of \\(X\\) and \\(Y\\) is \\(5:6\\). If \\(Y\\) allows \\(X\\) a start of 70 m in a 1.2 km race, then who will win the race and by what distance?\n\n(a) \\(X\\) wins the race by 30 m\n\n(b) \\(Y\\) wins the race by 90 m\n\n(c) \\(Y\\) wins the race by 130 m\n\n(d) The race finishes in a dead heat"
+}

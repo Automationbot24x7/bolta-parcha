@@ -1,0 +1,36 @@
+{
+"text": "16. Who among the following led a successful military campaign against the kingdom of Srivijaya, the powerful maritime State, which ruled the Malay Peninsula, Sumatra, Java and the neighbouring islands?\n\n(a) Amoghavarsha (Rashtrakuta)\n\n(b) Prataparudra (Kakatiya)\n\n(c) Rajendra I (Chola)\n\n(d) Vishnuvardhana (Hoysala)\n\n17. With reference to ancient India (600-322 BC), consider the following pairs:\n\n<table>\n  <tr>\n    <th>Territorial region</th>\n    <th>River flowing in the region</th>\n  </tr>\n  <tr>\n    <td>I. Asmaka</td>\n    <td>Godavari</td>\n  </tr>\n  <tr>\n    <td>II. Kamboja</td>\n    <td>Vipas</td>\n  </tr>\n  <tr>\n    <td>III. Avanti</td>\n    <td>Mahanadi</td>\n  </tr>\n  <tr>\n    <td>IV. Kosala</td>\n    <td>Sarayu</td>\n  </tr>\n</table>\n\nHow many of the pairs given above are correctly matched?\n\n(a) Only one\n\n(b) Only two\n\n(c) Only three\n\n(d) All the four\n\n18. The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in\n\n(a) Delhi\n\n(b) Gwalior\n\n(c) Ujjain\n\n(d) Lahore\n\n19. Ashokan inscriptions suggest that the 'Pradeshika', 'Rajuka' and 'Yukta' were important officers at the\n\n(a) village-level administration\n\n(b) district-level administration\n\n(c) provincial administration\n\n(d) level of the central administration\n\n20. Consider the following statements in respect of the Non-Cooperation Movement:\n\nI. The Congress declared the attainment of 'Swaraj' by all legitimate and peaceful means to be its objective.\n\nII. It was to be implemented in stages with civil disobedience and non-payment of taxes for the next stage only if 'Swaraj' did not come within a year and the Government resorted to repression.\n\nWhich of the statements given above is/are correct?\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II",
+"stop": "stop",
+"tokens_in": 1832,
+"tokens_out": 558,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+343,
+")\n\n",
+0.573
+],
+[
+469,
+"-",
+0.52
+],
+[
+507,
+":\n\n",
+0.884
+],
+[
+510,
+"<table",
+0.892
+],
+[
+1184,
+"ades",
+0.517
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n16. Who among the following led a successful military campaign against the kingdom of Srivijaya, the powerful maritime State, which ruled the Malay Peninsula, Sumatra, Java and the neighbouring islands?\n\n(a) Amoghavarsha (Rashtrakuta)\n\n(b) Prataparudra (Kakatiya)\n\n(c) Rajendra I (Chola)\n\n(d) Vishnuvardhana (Hoysala)\n\n17. With reference to ancient India (600-322 BC), consider the following pairs:\n\n<table>\n  <tr>\n    <th>Territorial region</th>\n    <th>River flowing in the region</th>\n  </tr>\n  <tr>\n    <td>I. Asmaka</td>\n    <td>Godavari</td>\n  </tr>\n  <tr>\n    <td>II. Kamboja</td>\n    <td>Vipas</td>\n  </tr>\n  <tr>\n    <td>III. Avanti</td>\n    <td>Mahanadi</td>\n  </tr>\n  <tr>\n    <td>IV. Kosala</td>\n    <td>Sarayu</td>\n  </tr>\n</table>\n\nHow many of the pairs given above are correctly matched?\n\n(a) Only one\n\n(b) Only two\n\n(c) Only three\n\n(d) All the four\n\n18. The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in\n\n(a) Delhi\n\n(b) Gwalior\n\n(c) Ujjain\n\n(d) Lahore\n\n19. Ashokan inscriptions suggest that the 'Pradeshika', 'Rajuka' and 'Yukta' were important officers at the\n\n(a) village-level administration\n\n(b) district-level administration\n\n(c) provincial administration\n\n(d) level of the central administration\n\n20. Consider the following statements in respect of the Non-Cooperation Movement:\n\nI. The Congress declared the attainment of 'Swaraj' by all legitimate and peaceful means to be its objective.\n\nII. It was to be implemented in stages with civil disobedience and non-payment of taxes for the next stage only if 'Swaraj' did not come within a year and the Government resorted to repression.\n\nWhich of the statements given above is/are correct?\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II"
+}

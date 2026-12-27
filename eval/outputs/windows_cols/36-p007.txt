@@ -1,0 +1,76 @@
+33. Consider the following statements
+regarding the ionic product of water :
+(where CH+ and COH- are the concen-
+tration of hydrogen and hydroxide ions
+of water, respectively and Kw is the
+ionic product of water)
+1. The value of Kw at 250C is
+1 X 10¯14
+2. CH+ = COH- in pure water
+3. Kw increases with temperature
+1/2
+4. CH+ = Kw for pure water
+Which of the statements given above
+are correct ?
+(a) 1 and 2 only
+(b) 1 and 3 only
+(c) 2 and 4 only
+(d) 1, 2, 3 and 4
+34. An aqueous solution contains mol/
+litre of KHS04 and mol/litre of
+K2S04. The pH of the solution will be
+(The pKa value for HSOJ is and
+log 2-0 = 0-30)
+(a) 2-3
+(b) 0-3
+(c) 2-0
+(d) 4-3
+35. Which one of the following does
+NOT act as Buffer in its aqueous
+solution ?
+(a) Borax
+(b) NH4HF2
+(c) CH3COONa
+(d) NH3 + NH4C1
+7
+36. Which one of the following is the
+correct form of Henderson's equation
+for calculating the pH of a weak acid
+solution containing its salt ?
+[acid]
+(a) pH = pl<a + log
+[conjugate base]
+[conjugate base]
+= pKa + log
+[acid]
+[acid]
+\u2014 pKa \u2014 log
+[conjugate base]
+[conjugate acid]
+= pKa log
+[base]
+37. Which one of the following equations
+is used to get molarity (M) of a
+standard solution ?
+Weight of solute in gm
+(a) IVf=
+x
+Molecular weight of solute
+1000
+Volume of solution (mL)
+Weight of solute in gm
+x
+Equivalentweight of solute
+1 ooo
+Volume of solution (mL)
+Volume of solute (mL)
+x
+Molecular weight of solute
+1000
+Weight of solution (gm)
+Volume of solute (mL)
+x
+Equivalent weight of solute
+1000
+Weight of solution (gm)
+A - BBSP-T-CMT

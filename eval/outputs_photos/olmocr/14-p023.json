@@ -1,0 +1,31 @@
+{
+"text": "82. Which one among the following statements with reference to Benguela current is NOT correct?\n(a) It influences the climate of the West coast of North Africa\n(b) It is a cold current\n(c) Its direction is from South to North\n(d) It flows in the Atlantic Ocean\n\n83. The lowest part of most bolsons is occupied by a landform called playa. Which category of landform formation does it represent?\n(a) Fluvial landforms\n(b) Arid landforms\n(c) Glacial landforms\n(d) Periglacial landforms\n\n84. Which one among the following diseases is caused due to deficiency of Vitamin D in humans?\n(a) Beriberi\n(b) Scurvy\n(c) Rickets\n(d) Pneumonia\n\n85. Which one among the following combinations most appropriately represent the components of balanced diet?\n(a) Carbohydrate, vitamins, proteins, fat, minerals, fibres and water\n(b) Carbohydrate, vitamins, proteins, fat and minerals\n(c) Carbohydrate, vitamins, proteins, minerals and water\n(d) Vitamins, proteins, fat, minerals, fibres and water\n\n86. In which part or organ of human body cartilage is NOT found?\n(a) Nose\n(b) Trachea\n(c) Bronchiole\n(d) Knee joint\n\n87. Which part of nephron of the human kidney is responsible for filtration of blood for excretion?\n(a) Collecting duct\n(b) Renal vein\n(c) Ureter\n(d) Bowman's capsule\n\n88. Organisms of which of the following phylum are called sponges?\n(a) Coelenterata\n(b) Platyhelminthes\n(c) Porifera\n(d) Echinodermata\n\n89. A point object is placed at the centre of curvature of a spherical concave mirror. Which one among the following would be the correct location of image formed?\n(a) At infinity\n(b) At the centre of curvature\n(c) At the focal point\n(d) Between the focal point and the centre of curvature",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 472,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+204,
+"?\n",
+0.488
+],
+[
+696,
+"iber",
+0.88
+],
+[
+1182,
+"chio",
+0.847
+],
+[
+1361,
+"'s",
+0.6
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n82. Which one among the following statements with reference to Benguela current is NOT correct?\n(a) It influences the climate of the West coast of North Africa\n(b) It is a cold current\n(c) Its direction is from South to North\n(d) It flows in the Atlantic Ocean\n\n83. The lowest part of most bolsons is occupied by a landform called playa. Which category of landform formation does it represent?\n(a) Fluvial landforms\n(b) Arid landforms\n(c) Glacial landforms\n(d) Periglacial landforms\n\n84. Which one among the following diseases is caused due to deficiency of Vitamin D in humans?\n(a) Beriberi\n(b) Scurvy\n(c) Rickets\n(d) Pneumonia\n\n85. Which one among the following combinations most appropriately represent the components of balanced diet?\n(a) Carbohydrate, vitamins, proteins, fat, minerals, fibres and water\n(b) Carbohydrate, vitamins, proteins, fat and minerals\n(c) Carbohydrate, vitamins, proteins, minerals and water\n(d) Vitamins, proteins, fat, minerals, fibres and water\n\n86. In which part or organ of human body cartilage is NOT found?\n(a) Nose\n(b) Trachea\n(c) Bronchiole\n(d) Knee joint\n\n87. Which part of nephron of the human kidney is responsible for filtration of blood for excretion?\n(a) Collecting duct\n(b) Renal vein\n(c) Ureter\n(d) Bowman's capsule\n\n88. Organisms of which of the following phylum are called sponges?\n(a) Coelenterata\n(b) Platyhelminthes\n(c) Porifera\n(d) Echinodermata\n\n89. A point object is placed at the centre of curvature of a spherical concave mirror. Which one among the following would be the correct location of image formed?\n(a) At infinity\n(b) At the centre of curvature\n(c) At the focal point\n(d) Between the focal point and the centre of curvature"
+}

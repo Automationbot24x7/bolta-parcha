@@ -1,0 +1,75 @@
+{
+ "page": "31-p019",
+ "questions": [
+  {
+   "n": 96,
+   "before": "",
+   "text": "Rearrange the following steps involved in construction of pareto diagram in the proper order.\n1. Determine how relative importance is to be judged.\n2. Decide on the data categorization system.\n3. Rank the categories from most important to least important.\n4. Plot a bar graph.\n5. Compute the cumulative frequency of the data categories in their chosen order.\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 3, 2, 4, 5",
+    "b": "2, 3, 1, 5, 4",
+    "c": "2, 1, 3, 5, 4",
+    "d": "1, 2, 3, 4, 5"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 97,
+   "before": "Directions :\nEach of the next Four (04) items consists of two statements, one labelled as the 'Statement (I)' and the other as 'Statement (II)'. You are to examine these two statements carefully and select the answers to these items using the codes given below :\nCodes :\n(a) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)\n(b) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)\n(c) Statement (I) is true but Statement (II) is false\n(d) Statement (I) is false but Statement (II) is true",
+   "text": "Statement (I) : Issue of shares is the most common method especially to raise long-term funds.\nStatement(II) : The equity shareholders are residual owners who have restricted claim on income as dividend.",
+   "options": {
+    "a": "",
+    "b": "",
+    "c": "",
+    "d": ""
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 98,
+   "before": "",
+   "text": "Statement (I) : The slip mode of deformation is the common mode in only one crystal at ambient and elevated temperature.\nStatement(II) : A slip plane and a slip direction that lies on it together constitute a slip system.",
+   "options": {
+    "a": "",
+    "b": "",
+    "c": "",
+    "d": ""
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 99,
+   "before": "",
+   "text": "Statement (I) : Major e-Governance projects bear fruit only when application of IT is preceded by process re-engineering.\nStatement(II) : Initiatives which save the citizens' time, money and effort are able to succeed even when back-end computerization is not done.",
+   "options": {
+    "a": "",
+    "b": "",
+    "c": "",
+    "d": ""
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 100,
+   "before": "",
+   "text": "Statement (I) : Moral pluralists maintain that there are moral truths, but they do not form a body of coherent and consistent truths in the way that one finds in science or mathematics.\nStatement(II) : Moral truth are real, but partial.",
+   "options": {
+    "a": "",
+    "b": "",
+    "c": "",
+    "d": ""
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "page": "33-p012",
+ "questions": [
+  {
+   "n": 58,
+   "before": "",
+   "text": "The wrapping-up of data and functions into a single unit is known as",
+   "options": {
+    "a": "encapsulation",
+    "b": "abstraction",
+    "c": "inheritance",
+    "d": "polymorphism"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 59,
+   "before": "",
+   "text": "Which one of the following file operations is used with random access files to first position read/write pointer to a specific place in file so that the data can be read from, or written to that position?",
+   "options": {
+    "a": "Read",
+    "b": "Write",
+    "c": "Seek",
+    "d": "Set attribute"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 60,
+   "before": "",
+   "text": "Which one of the following not only translates the code into machine language but also executes it?",
+   "options": {
+    "a": "Interpreter",
+    "b": "Linker",
+    "c": "Loader",
+    "d": "Compiler"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 61,
+   "before": "",
+   "text": "The leakage current $I_{CEO}$ from collector to emitter with the base lead open in common-emitter configuration is",
+   "options": {
+    "a": "$I_{CO}(1+\\beta_{DC})$",
+    "b": "$I_{CO}(1+\\alpha_{DC})$",
+    "c": "$I_{CO}(1-\\beta_{DC})$",
+    "d": "$I_{CO}(1-\\alpha_{DC})$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": "",
+   "after": "where, $I_{CO}$ is leakage current from collector to base with the emitter open\n$\\alpha_{DC}$ is DC current gain in common-base configuration\n$\\beta_{DC}$ is DC current gain in common-emitter configuration"
+  },
+  {
+   "n": 62,
+   "before": "",
+   "text": "Which one of the following represents the level of energy of the valence electrons of an atom bound under the effect of electromagnetic force between the electrons and nucleus?",
+   "options": {
+    "a": "VB",
+    "b": "CB",
+    "c": "$E_C$",
+    "d": "EB"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 63,
+   "before": "",
+   "text": "Ripple is the variation of output voltage about DC which is",
+   "options": {
+    "a": "quite small in a half-rectified wave",
+    "b": "same in a half-rectified wave",
+    "c": "quite large in a half-rectified wave",
+    "d": "same in a full-rectified wave"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+"text": "51. If (a, b) is the centre and c is the radius of the circle \\( x^2 + y^2 + 2x + 6y + 1 = 0 \\), then what is the value of \\( a^2 + b^2 + c^2 \\)?\n\n(a) 19\n\n(b) 18\n\n(c) 17\n\n(d) 11\n\n52. If (1, -1, 2) and (2, 1, -1) are the end points of a diameter of a sphere \\( x^2 + y^2 + z^2 + 2ux + 2vy + 2wz - 1 = 0 \\), then what is \\( u + v + w \\) equal to?\n\n(a) -2\n\n(b) -1\n\n(c) 1\n\n(d) 2\n\n53. The number of points represented by the equation \\( x = 5 \\) on the xy-plane is\n\n(a) Zero\n\n(b) One\n\n(c) Two\n\n(d) Infinitely many\n\n54. If \\( <l, m, n> \\) are the direction cosines of a normal to the plane \\( 2x - 3y + 6z + 4 = 0 \\), then what is the value of \\( 49(7l^2 + m^2 - n^2) \\)?\n\n(a) 0\n\n(b) 1\n\n(c) 3\n\n(d) 71\n\n55. A line through (1, -1, 2) with direction ratios \\( <3, 2, 2> \\) meets the plane \\( x + 2y + 3z = 18 \\). What is the point of intersection of line and plane?\n\n(a) (4, 4, 1)\n\n(b) (2, 4, 1)\n\n(c) (4, 1, 4)\n\n(d) (3, 4, 7)\n\n56. If \\( p \\) is the perpendicular distance from origin to the plane passing through (1, 0, 0), (0, 1, 0) and (0, 0, 1), then what is \\( 3p^2 \\) equal to?\n\n(a) 4\n\n(b) 3\n\n(c) 2\n\n(d) 1",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 537,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+116,
+" (",
+0.572
+],
+[
+174,
+" x",
+0.889
+],
+[
+253,
+")?\n\n",
+0.635
+],
+[
+557,
+" xy",
+0.727
+],
+[
+629,
+" <",
+0.763
+],
+[
+631,
+"l",
+0.588
+],
+[
+753,
+"(",
+0.617
+],
+[
+857,
+" \\(",
+0.72
+],
+[
+1034,
+" \\(",
+0.746
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n51. If (a, b) is the centre and c is the radius of the circle \\( x^2 + y^2 + 2x + 6y + 1 = 0 \\), then what is the value of \\( a^2 + b^2 + c^2 \\)?\n\n(a) 19\n\n(b) 18\n\n(c) 17\n\n(d) 11\n\n52. If (1, -1, 2) and (2, 1, -1) are the end points of a diameter of a sphere \\( x^2 + y^2 + z^2 + 2ux + 2vy + 2wz - 1 = 0 \\), then what is \\( u + v + w \\) equal to?\n\n(a) -2\n\n(b) -1\n\n(c) 1\n\n(d) 2\n\n53. The number of points represented by the equation \\( x = 5 \\) on the xy-plane is\n\n(a) Zero\n\n(b) One\n\n(c) Two\n\n(d) Infinitely many\n\n54. If \\( <l, m, n> \\) are the direction cosines of a normal to the plane \\( 2x - 3y + 6z + 4 = 0 \\), then what is the value of \\( 49(7l^2 + m^2 - n^2) \\)?\n\n(a) 0\n\n(b) 1\n\n(c) 3\n\n(d) 71\n\n55. A line through (1, -1, 2) with direction ratios \\( <3, 2, 2> \\) meets the plane \\( x + 2y + 3z = 18 \\). What is the point of intersection of line and plane?\n\n(a) (4, 4, 1)\n\n(b) (2, 4, 1)\n\n(c) (4, 1, 4)\n\n(d) (3, 4, 7)\n\n56. If \\( p \\) is the perpendicular distance from origin to the plane passing through (1, 0, 0), (0, 1, 0) and (0, 0, 1), then what is \\( 3p^2 \\) equal to?\n\n(a) 4\n\n(b) 3\n\n(c) 2\n\n(d) 1"
+}

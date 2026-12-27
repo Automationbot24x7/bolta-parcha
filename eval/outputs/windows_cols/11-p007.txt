@@ -1,0 +1,49 @@
+16. Under which one of the following
+conditions will the quadratic equation
+.x2 + mx + 2 = 0 always have real roots ?
+(a) 26 < m2 < 8
+(c) m2 8
+(d) m2
+17. What is the value of
+2019
+2019
+2
+(c) 2i
+2
+18. If a and are the roots of
+x2 +x+ 1 = 0, then what is
+E (a j +ßj) equal to ?
+19. In a school, 50% students play cricket
+and 40% play football. If 10% of
+students play both the games, then what
+per cent of students play neither cricket
+nor football ?
+(a)
+(b)
+(c)
+(d)
+25%
+7
+20. If A = {x : 0 < x 2} and B = fro, y is
+a prime number}, then what is ACIB
+equal to ?
+21. If x = 1 + i, then what is the value of
+x6+x4+x2+1?
+(a) 61 3
+(b)
+(c)
+-6i-3
+(d)
+6i + 3
+22. What is the value of
+1
+1
+1
+(a) 45-1
+(b) 0+1
+23. IfP(n, r) = 2520 and C(n, r) = 21, then
+what is the value ofC(n + r + 1) ?
+(b) 14
+(c) 28
+(d) 56
+A - BEM-D„HTM

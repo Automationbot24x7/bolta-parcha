@@ -1,0 +1,91 @@
+{
+"text": "78. What is the equation of tangent to the curve at P?\n\n(a) \\( y = mx + m \\)\n\n(b) \\( y = -mx + 2m \\)\n\n(c) \\( y = m^2 x + 2m \\)\n\n(d) \\( y = m^2 x + m \\)\n\nDirections for the following two (02) items:\n\nRead the following information and answer the two items that follow:\n\nLet \\( f(x) = x^2 \\), \\( g(x) = \\tan x \\) and \\( h(x) = \\ln x \\).\n\n79. For \\( x = \\frac{\\sqrt{\\pi}}{2} \\), what is the value of \\( [ho(gof)](x) \\)?\n\n(a) 0\n\n(b) 1\n\n(c) \\( \\frac{\\pi}{4} \\)\n\n(d) \\( \\frac{\\pi}{2} \\)\n\n80. What is \\( [fo(fof)](2) \\) equal to?\n\n(a) 2\n\n(b) 8\n\n(c) 16\n\n(d) 256\n\n81. What is \\( \\int \\frac{dx}{2x^2 - 2x + 1} \\) equal to?\n\n(a) \\( \\frac{\\tan^{-1}(2x-1)}{2} + c \\)\n\n(b) \\( 2 \\tan^{-1}(2x-1) + c \\)\n\n(c) \\( \\frac{\\tan^{-1}(2x+1)}{2} + c \\)\n\n(d) \\( \\tan^{-1}(2x-1) + c \\)\n\n82. What is \\( \\int \\frac{dx}{x(1+\\ln x)^n} \\) equal to (\\( n \\neq 1 \\))?\n\n(a) \\( \\frac{1}{(n-1)(1+\\ln x)^{n-1}} + c \\)\n\n(b) \\( \\frac{1-n}{(1+\\ln x)^{1-n}} + c \\)\n\n(c) \\( \\frac{n+1}{(1+\\ln x)^{n+1}} + c \\)\n\n(d) \\( -\\frac{1}{(n-1)(1+\\ln x)^{n-1}} + c \\)",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 512,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+161,
+" P",
+0.84
+],
+[
+163,
+"?\n\n",
+0.682
+],
+[
+169,
+" \\(",
+0.893
+],
+[
+185,
+")\n\n",
+0.805
+],
+[
+226,
+" x",
+0.785
+],
+[
+263,
+"Directions",
+0.897
+],
+[
+306,
+":\n\n",
+0.479
+],
+[
+396,
+" \\",
+0.815
+],
+[
+506,
+" \\(",
+0.505
+],
+[
+511,
+"ho",
+0.538
+],
+[
+608,
+"fo",
+0.873
+],
+[
+610,
+"(f",
+0.807
+],
+[
+749,
+"-",
+0.686
+],
+[
+903,
+"+\\",
+0.736
+],
+[
+925,
+" (\\",
+0.762
+],
+[
+1083,
+" -",
+0.531
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n78. What is the equation of tangent to the curve at P?\n\n(a) \\( y = mx + m \\)\n\n(b) \\( y = -mx + 2m \\)\n\n(c) \\( y = m^2 x + 2m \\)\n\n(d) \\( y = m^2 x + m \\)\n\nDirections for the following two (02) items:\n\nRead the following information and answer the two items that follow:\n\nLet \\( f(x) = x^2 \\), \\( g(x) = \\tan x \\) and \\( h(x) = \\ln x \\).\n\n79. For \\( x = \\frac{\\sqrt{\\pi}}{2} \\), what is the value of \\( [ho(gof)](x) \\)?\n\n(a) 0\n\n(b) 1\n\n(c) \\( \\frac{\\pi}{4} \\)\n\n(d) \\( \\frac{\\pi}{2} \\)\n\n80. What is \\( [fo(fof)](2) \\) equal to?\n\n(a) 2\n\n(b) 8\n\n(c) 16\n\n(d) 256\n\n81. What is \\( \\int \\frac{dx}{2x^2 - 2x + 1} \\) equal to?\n\n(a) \\( \\frac{\\tan^{-1}(2x-1)}{2} + c \\)\n\n(b) \\( 2 \\tan^{-1}(2x-1) + c \\)\n\n(c) \\( \\frac{\\tan^{-1}(2x+1)}{2} + c \\)\n\n(d) \\( \\tan^{-1}(2x-1) + c \\)\n\n82. What is \\( \\int \\frac{dx}{x(1+\\ln x)^n} \\) equal to (\\( n \\neq 1 \\))?\n\n(a) \\( \\frac{1}{(n-1)(1+\\ln x)^{n-1}} + c \\)\n\n(b) \\( \\frac{1-n}{(1+\\ln x)^{1-n}} + c \\)\n\n(c) \\( \\frac{n+1}{(1+\\ln x)^{n+1}} + c \\)\n\n(d) \\( -\\frac{1}{(n-1)(1+\\ln x)^{n-1}} + c \\)"
+}

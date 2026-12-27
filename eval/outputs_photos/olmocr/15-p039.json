@@ -1,0 +1,31 @@
+{
+"text": "134. Which of the following pairs are correctly matched?\n\n<table>\n  <tr>\n    <th>Traveller</th>\n    <th>Country from</th>\n  </tr>\n  <tr>\n    <td>1. Marco Polo</td>\n    <td>Italy</td>\n  </tr>\n  <tr>\n    <td>2. Ibn Battuta</td>\n    <td>Morocco</td>\n  </tr>\n  <tr>\n    <td>3. Nikitin</td>\n    <td>Russia</td>\n  </tr>\n  <tr>\n    <td>4. Seydi Ali Reis</td>\n    <td>Turkey</td>\n  </tr>\n</table>\n\nSelect the correct answer using the code given below:\n\n(a) 1, 2 and 3 only\n(b) 2 and 3 only\n(c) 1, 2, 3 and 4\n(d) 1 and 4 only\n\n135. Which of the following clans are included in the Agnikula Rajputs?\n\n1. Pratiharas\n2. Chaulukyas\n3. Paramaras\n4. Chahamanas\n\nSelect the correct answer from the code given below:\n\n(a) 1 and 3 only\n(b) 1, 3 and 4 only\n(c) 1, 2, 3 and 4\n(d) 2 and 4 only\n\n136. Who among the following was the author of Humayun Nama?\n\n(a) Roshanara Begum\n(b) Ruquaiya Sultan Begum\n(c) Gulbadan Begum\n(d) Gauhara Begum\n\n137. Which one of the following about the Parliament of India is NOT correct?\n\n(a) The Parliament consists of the President, the Lok Sabha and the Rajya Sabha\n(b) There are no nominated members in the Lok Sabha\n(c) The Rajya Sabha cannot be dissolved\n(d) Some members of the Rajya Sabha are nominated by the President\n\n138. Which one of the following statements with regard to the Comptroller and Auditor General (CAG) of India is NOT correct?\n\n(a) He is appointed by the President of India\n(b) He can be removed from office in the same way as the judge of the Supreme Court of India\n(c) The CAG is eligible for further office under the Government of India after he has ceased to hold his office\n(d) The salary of the CAG is charged upon the Consolidated Fund of India",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 574,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+168,
+"<table",
+0.717
+],
+[
+552,
+":\n\n",
+0.793
+],
+[
+737,
+"aras",
+0.611
+],
+[
+943,
+"?\n\n",
+0.842
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n134. Which of the following pairs are correctly matched?\n\n<table>\n  <tr>\n    <th>Traveller</th>\n    <th>Country from</th>\n  </tr>\n  <tr>\n    <td>1. Marco Polo</td>\n    <td>Italy</td>\n  </tr>\n  <tr>\n    <td>2. Ibn Battuta</td>\n    <td>Morocco</td>\n  </tr>\n  <tr>\n    <td>3. Nikitin</td>\n    <td>Russia</td>\n  </tr>\n  <tr>\n    <td>4. Seydi Ali Reis</td>\n    <td>Turkey</td>\n  </tr>\n</table>\n\nSelect the correct answer using the code given below:\n\n(a) 1, 2 and 3 only\n(b) 2 and 3 only\n(c) 1, 2, 3 and 4\n(d) 1 and 4 only\n\n135. Which of the following clans are included in the Agnikula Rajputs?\n\n1. Pratiharas\n2. Chaulukyas\n3. Paramaras\n4. Chahamanas\n\nSelect the correct answer from the code given below:\n\n(a) 1 and 3 only\n(b) 1, 3 and 4 only\n(c) 1, 2, 3 and 4\n(d) 2 and 4 only\n\n136. Who among the following was the author of Humayun Nama?\n\n(a) Roshanara Begum\n(b) Ruquaiya Sultan Begum\n(c) Gulbadan Begum\n(d) Gauhara Begum\n\n137. Which one of the following about the Parliament of India is NOT correct?\n\n(a) The Parliament consists of the President, the Lok Sabha and the Rajya Sabha\n(b) There are no nominated members in the Lok Sabha\n(c) The Rajya Sabha cannot be dissolved\n(d) Some members of the Rajya Sabha are nominated by the President\n\n138. Which one of the following statements with regard to the Comptroller and Auditor General (CAG) of India is NOT correct?\n\n(a) He is appointed by the President of India\n(b) He can be removed from office in the same way as the judge of the Supreme Court of India\n(c) The CAG is eligible for further office under the Government of India after he has ceased to hold his office\n(d) The salary of the CAG is charged upon the Consolidated Fund of India"
+}

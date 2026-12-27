@@ -1,0 +1,88 @@
+26.
+
+27.
+
+28.
+
+DP, q, r and s are in AP such that
+p+s=8 and gr=15. What is the
+difference between largest and smallest
+numbers ?
+
+(a) 6
+(b) 5
+(c) 4
+
+(d) 3
+
+Consider the following statements
+for a fixed natural number n :
+
+1. C(n, r) is greatest if n =2r
+
+2. C(n, r) is greatest if n = 2r\u20141 and
+f= or +
+
+Which of the statements given above
+is/are correct ?
+
+(a) 1 only
+(b) 2 only
+(c) Both 1 and 2
+
+(d) Neither 1 nor 2
+
+m parallel lines cut 7 parallel lines
+giving rise to 60 parallelograms. What
+is the value of (m+n)?
+
+(a) 6
+
+(b) 7
+
+(c) 8
+
+(d) 9
+
+29. Let x be the number of permutations of
+the word ‘PERMUTATIONS’ and y be
+the number of permutations of the
+word ‘COMBINATIONS’. Which one
+of the following is correct ?
+
+(a) x=y
+(b) y= 2x
+(0) x= 4y
+(d) y= 4x
+
+30. 5-digit numbers are formed using the
+digits 0, 1, 2, 4, 5 without repetition.
+What is the percentage of numbers
+which are greater than 50,000 ?
+
+(a) 20%
+(b) 25%
+
+1004,
+3
+
+(c)
+
+Consider the following for the next two .
+(02) items that follow :
+
+Let sinB be the GM of sina and cosa; tany
+be the AM of sina and cosa.
+
+31. What is cos2B equal to ?
+(a) (cosa \u2014 sina)?
+(b) (cosa + sina)*
+(c) (cosa \u2014 sina)?
+
+(cosa \u2014sin a)?
+2
+
+(d)
+
+A \u2014 ASGT-B-GNL
+

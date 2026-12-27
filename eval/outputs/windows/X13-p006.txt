@@ -1,0 +1,34 @@
+(b)
+(c)
+What do you mean by probabilistic inventory problems ? Discuss the
+continuous case of a probabilistic inventory model with instantaneous
+demand and no set-up cost.
+Let the probability density of demand of a certain item during a day be
+0-1,
+f(x) =
+x > 10
+o,
+The demand is assumed to occur with a uniform pattern during the
+whole day. Let the unit carrying cost of the item in inventory be
+per day and the unit shortage cost be per day. If be the
+purchasing cost per unit, determine the optimum order level of the
+inventory.
+(3-fi5ä)
+f(t) = xe¯Xt; > 0, t 0 I
+Describe the problem of estimation of the parameter for the exponential
+density f(t) = Xe X t; X > 0, t 2 0 based on type-I and type-II censored data.
+z = 12x1 + 20x2
+6X1 + 8X2 2 100
+7X1 + 12X2 120
+What is the use of artificial variables in an LPP ? Use the artificial
+variable technique to solve the following LPP :
+Minimize z = 12x1 + 20x
+2
+6X1 + 8X2 2 100
+subject to
+20
+15
+15
+M-ESC-D-STC
+7X1 + 12X2 120
+6

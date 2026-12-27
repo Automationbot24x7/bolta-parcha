@@ -1,0 +1,80 @@
+33. Consider the following statemans
+regarding the ionic product of water :
+(where and Cow are the concen-
+tration of hydrogen and hydroxide ions
+of water, respectively and Kw is the
+ionic product of water)
+1. The value of Kwat 250C is
+1 x 10-14
+2. = COH- in pure water
+3. Kw increases with temperature
+4. = Kw for pure water
+Which of the statements given above
+are correct ?
+(a) I and 2 only
+(b) I and 3 only
+(c) 2 and 4 only
+(d) 1, 2, 3 and 4
+34. An aqueous solution contains ()-3 mol/
+litre of KHS04 and mol/litre of
+K2S04. The pH of the solution will be
+(The pKa value for HSOa- is and
+36. Which one of the following is the
+correct form of Henderson's equation
+for calculating the pH of a weak acid
+solution containing its salt ?
+(a)
+(b)
+(d)
+[acid)
+pH = pKa + log
+[conjugate base]
+[conjugate basel
+pH = pKa + log
+[acid)
+[acid]
+pH = pKa \u2014 log
+[conjugate base]
+[conjugate acid]
+pH = pKa \u2014 log
+[base)
+37. Which one of the following equations
+is used to get molarity (M) of a
+standard solution ?
+log 20 = 0-30)
+(a) 2-3
+(b) 0-3
+(c) 2-0
+(d) 4.3
+35. Which one of the
+NOT act as Buffer
+solution ?
+(a) Borax
+(b) NH4HF2
+(c) CH3COONa
+(d) NH, + NH4C1
+(a)
+(c)
+following does
+in its aqueous
+7
+Weight of solute in gm
+Molecular weight of solute
+1000
+Volume of solution (mL)
+Weight of solute in gm
+x
+Equivalent weight of solute
+1000
+Volume of solution (mL)
+Volume of solute (mL)
+x
+Molecular weight ofsolute
+1 ooo
+Weight of solution (gm)
+Volume of solute (mL)
+x
+Equivalent weight of solute
+1000
+Weight ofsolution (gm)
+A - BBSP-T-CMT

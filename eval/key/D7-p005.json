@@ -1,0 +1,103 @@
+{
+ "page": "D7-p005",
+ "questions": [
+  {
+   "n": 25,
+   "before": "",
+   "text": "Pachyderm :",
+   "options": {
+    "a": "A thick-skinned mammal",
+    "b": "A strong-corded silk fabric",
+    "c": "A thick flour paste",
+    "d": "Patchy skin"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 26,
+   "before": "",
+   "text": "Ubiquitous :",
+   "options": {
+    "a": "Something with limited presence",
+    "b": "Something with skewed presence",
+    "c": "Something with wide presence",
+    "d": "Something with selective presence"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 27,
+   "before": "",
+   "text": "Desiccate :",
+   "options": {
+    "a": "To remove salt from diet",
+    "b": "To chop into little shards",
+    "c": "To dry out items of consumption",
+    "d": "To slice vegetables thinly"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 28,
+   "before": "",
+   "text": "Deleterious :",
+   "options": {
+    "a": "Effecting a deletion",
+    "b": "An untrue proposition",
+    "c": "Causing harm or damage",
+    "d": "The process of deletion"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 29,
+   "before": "",
+   "text": "Equivocate :",
+   "options": {
+    "a": "To give equal weightage to both arguments",
+    "b": "To advocate equally for both sides",
+    "c": "To change sides frequently",
+    "d": "To use vague language to conceal the truth"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 30,
+   "before": "",
+   "text": "Indolent :",
+   "options": {
+    "a": "Lazy",
+    "b": "Bountiful",
+    "c": "Indulgent",
+    "d": "Poverty-stricken"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 31,
+   "before": "Directions : In this section each item consists of six sentences that comprise a passage. The first and sixth sentences are given in the beginning as S1 and S6. The sequence of the four sentences in the middle, labelled as P, Q, R, and S, has been jumbled. You are required to find the proper sequence of the four jumbled sentences and mark your response on the Answer Sheet accordingly.",
+   "text": "S1 : The word science originates from the Latin verb Scientia meaning \"to know\".\nS6 : By the middle of the twentieth century, science had become a truly international enterprise, with many cultures and countries contributing to its rapid growth.\nP : Science, in a broad sense, is as old as the human species.\nQ : From the sixteenth century onwards, great strides were also made in science in Europe.\nR : The early civilisations of Egypt, India, China, Greece, Mesopotamia and many others made vital contributions to its progress.\nS : The Sanskrit word Vijñāna and the Arabic word Ilm convey a similar meaning, namely knowledge.",
+   "options": {
+    "a": "QPRS",
+    "b": "SPRQ",
+    "c": "SQRP",
+    "d": "SQPR"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

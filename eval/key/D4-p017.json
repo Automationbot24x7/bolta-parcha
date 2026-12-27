@@ -1,0 +1,47 @@
+{
+ "page": "D4-p017",
+ "questions": [
+  {
+   "n": 73,
+   "before": "",
+   "text": "A light ray is falling on a face of an equilateral glass prism as shown in the figure :\n[figure]\nWhich one of the following diagrams correctly shows the complete path of the ray through the glass prism?",
+   "options": {
+    "a": "[figure] The ray enters the left face at a right angle, is reflected at the right face down to the left to the base, and leaves the base slanting down to the right.",
+    "b": "[figure] The ray enters the left face at a right angle, is reflected at the right face steeply down to the left to the base, and leaves the base slanting down to the left, bent away towards the base.",
+    "c": "[figure] The ray enters the left face at a right angle, is reflected at the right face down to the left to the base, and leaves the base straight down at a right angle to the base.",
+    "d": "[figure] The ray enters the left face at a right angle, is reflected at the right face vertically down, crosses the base at a right angle and goes on straight down."
+   },
+   "figure": "An equilateral triangular prism labelled Glass, with the top angle marked $60^\\circ$. A light ray with an arrow comes from the upper left, crosses the left face at a right angle (small square, marked $90^\\circ$) and runs straight through the glass to the right face.",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 74,
+   "before": "",
+   "text": "A glass slab of refractive index 1.5 is cut in the shape of a parallelepiped ABCD as shown in the figure. Surface BC is polished to form a perfect reflector. Light is incident at surface AB from inside at an angle $\\pi/3$. Which one of the following is the correct angle ABC ($\\theta$) such that the reflected light retraces its path?\n[figure]",
+   "options": {
+    "a": "$\\pi/6$",
+    "b": "$\\pi/3$",
+    "c": "$\\pi/4$",
+    "d": "$5\\pi/12$"
+   },
+   "figure": "A slanted parallelogram with corners A (top left), B (top right), C (bottom right) and D (bottom left). The side BC is hatched on its outer side as a mirror, and the angle at B between AB and BC is marked $\\theta$.",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 75,
+   "before": "",
+   "text": "The force-time (F-t) graph of a 10 kg moving object is shown below :\n[figure]\nWhat is the final speed of the object?",
+   "options": {
+    "a": "0",
+    "b": "15 m/s",
+    "c": "30 m/s",
+    "d": "40 m/s"
+   },
+   "figure": "Graph of F(N) on the vertical axis (marks 5, 10, 15, 20) against t(s) on the horizontal axis (marks 0, 5, 10, 15, 20, 25, 30). The force rises in a straight line from 0 at t = 0 to 20 at t = 5, stays at 20 until t = 20, and falls in a straight line to 0 at t = 25. Dashed vertical lines stand at t = 5 and t = 20.",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

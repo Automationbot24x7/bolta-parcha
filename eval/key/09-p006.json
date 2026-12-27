@@ -1,0 +1,9 @@
+{"page": "09-p006",
+ "questions": [
+  {"n": 13, "before": "Consider the information given below and answer the two items (02) that follow :\nIn a class, 54 students are good in Hindi only, 63 students are good in Mathematics only and 41 students are good in English only. There are 18 students who are good in both Hindi and Mathematics. 10 students are good in all three subjects.", "text": "What is the number of students who are good in either Hindi or Mathematics but not in English ?", "options": {"a": "99", "b": "107", "c": "125", "d": "130"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 14, "before": "", "text": "What is the number of students who are good in Hindi and Mathematics but not in English ?", "options": {"a": "18", "b": "12", "c": "10", "d": "8"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 15, "before": "", "text": "If $\\alpha$ and $\\beta$ are different complex numbers with $|\\alpha| = 1$, then what is $\\left|\\frac{\\alpha - \\beta}{1 - \\alpha\\bar{\\beta}}\\right|$ equal to ?", "options": {"a": "$|\\beta|$", "b": "2", "c": "1", "d": "0"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 16, "before": "", "text": "The equation $|1 - x| + x^2 = 5$ has", "options": {"a": "a rational root and an irrational root", "b": "two rational roots", "c": "two irrational roots", "d": "no real roots"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 17, "before": "", "text": "The binary number expression of the decimal number 31 is", "options": {"a": "1111", "b": "10111", "c": "11011", "d": "11111"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 18, "before": "", "text": "What is $i^{1000} + i^{1001} + i^{1002} + i^{1003}$ equal to (where $i = \\sqrt{-1}$) ?", "options": {"a": "0", "b": "$i$", "c": "$-i$", "d": "1"}, "figure": "", "part": "whole", "unsure": ""}
+ ]}

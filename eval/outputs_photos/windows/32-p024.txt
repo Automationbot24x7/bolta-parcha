@@ -1,0 +1,80 @@
+119. In a double acting pump, the work
+saved by fitting air vessels is about
+(a) 19-2%
+(b) 29-2%
+(c) 39-2%
+(d) 502%
+120. A single acting reciprocating pump
+has a bore of 200 mm and a stroke of
+350 mm and runs at 45 rpm. The
+suction head is 8 m and the delivery
+head is 20 m. What is the theoretical
+discharge of water if slip is ?
+(Take acceleration due to gravity as
+9•81 m/s2)
+(a) 7-260 Ils
+(b) 6956 Ils
+(c) 3-456 1/s
+(d) 4-586 1/s
+121. Which one of the following statements
+is NOT correct regarding Rankine
+cycle ?
+(a) For the steam boiler, the ideal
+process would be a reversible
+constant pressure heating process
+of water to form steam
+(b) For the turbine, the ideal process
+would be a reversible adiabatic
+expansion of steam
+(c) For the condenser, it would be a
+reversible constant pressure heat
+rejection as the steam condenses
+till it becomes saturated liquid
+(d) For the pump, the ideal process
+would be the reversible adiabatic
+expansion of the liquid ending at
+the final pressure
+PKL-D-MCH - A
+122. Which one of the following statements
+is NOT correct ?
+(a) In surface condensers, the cooling
+water and exhaust steam do not
+come in direct contact with each
+(b) The vacuum efficiency is the ratio
+(c)
+(d)
+of ideal vacuum to actual vacuum
+The Hot well is a sump between
+the condenser and the boiler
+where the condensate coming
+from the condenser is collected
+Condenser is a closed vessel heat
+exchanger in which the steam
+coming from turbine is condensed
+using a supply of cooling water at
+atmospheric temperature
+123. Which one of the following statements
+is correct ?
+(a)
+(b)
+(c)
+(d)
+Ultimate analysis is the deter-
+mination of the percentages of
+fixed carbon, volatile matter,
+moisture and ash in fuel
+The percentage of each consti-
+tuent element in the fuel such
+as carbon, hydrogen, sulphur,
+oxygen, nitrogen, and ash, is
+determined by proximate analysis
+Calorific value of solid or liquid
+fuel is defined as the heat evolved
+by the complete combustion of
+unit mass of fuel
+Proximate analysis value of
+gaseous fuel is expressed as heat
+developed by the complete
+combustion of one cubic metre of
+gas at standard temperature and
+24

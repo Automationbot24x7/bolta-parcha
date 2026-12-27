@@ -1,0 +1,46 @@
+{
+"text": "65. Let O be the centre of a circle. Let the chords AB = 10 cm and CD = 24 cm be two parallel chords of the circle. The two chords are on opposite side of the centre and the distance between them is 17 cm. Let P be the midpoint of AB and Q be the midpoint of CD. Further, the points O and A, the points O and C, the points A and C are joined. Which of the statements given below is/are correct?\n\nI. Area of triangle OAP is equal to area of triangle OCQ.\n\nII. Area of triangle OAC is equal to 102 cm^2.\n\nSelect the answer using the code given below:\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II\n\n66. A metallic sheet of rectangular shape is 48 cm × 36 cm. From each corner a square of side x cm is cut off and an open box is made of the remaining sheet. If the box holds 5.12 litre of water, then what is the value of x?\n\n(a) 6 cm\n\n(b) 7.5 cm\n\n(c) 8 cm\n\n(d) 8.5 cm\n\n67. Two triangles ABC right-angled at A and DBC right-angled at D are drawn such that AC and DB intersect at P. If AP = x, PC = y and BP = z, then what is (AC + BD) equal to?\n\n(a) \\(\\frac{(xy + yz + zx)}{z}\\)\n\n(b) \\(\\frac{(xy + yz + zx + z^2)}{z}\\)\n\n(c) \\(\\frac{(xy + yz + zx + y^2)}{y}\\)\n\n(d) \\(\\frac{(xy + yz + zx + x^2)}{x}\\)\n\n68. In a triangle ABC, AB = 18 cm, BC = 22 cm and AC = 15 cm. The bisector of ∠BAC intersects BC at D. What is (BD × DC) equal to?\n\n(a) 121 cm^2\n\n(b) 120 cm^2\n\n(c) 117 cm^2\n\n(d) 96 cm^2\n\n69. The volume of a cube is 8 cm^3 and is equal to the volume of a cuboid of length x, breadth y and height z, where x, y and z are natural numbers (x > y > z). Let n be the number of such cuboids with different dimensions. What is the value of n?\n\n(a) 1\n\n(b) 2\n\n(c) 3\n\n(d) More than 3",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 611,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+503,
+"?\n\n",
+0.896
+],
+[
+608,
+"^",
+0.46
+],
+[
+776,
+" ×",
+0.637
+],
+[
+902,
+".",
+0.785
+],
+[
+1175,
+" \\",
+0.781
+],
+[
+1177,
+"(\\",
+0.823
+],
+[
+1183,
+"{(",
+0.679
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n65. Let O be the centre of a circle. Let the chords AB = 10 cm and CD = 24 cm be two parallel chords of the circle. The two chords are on opposite side of the centre and the distance between them is 17 cm. Let P be the midpoint of AB and Q be the midpoint of CD. Further, the points O and A, the points O and C, the points A and C are joined. Which of the statements given below is/are correct?\n\nI. Area of triangle OAP is equal to area of triangle OCQ.\n\nII. Area of triangle OAC is equal to 102 cm^2.\n\nSelect the answer using the code given below:\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II\n\n66. A metallic sheet of rectangular shape is 48 cm × 36 cm. From each corner a square of side x cm is cut off and an open box is made of the remaining sheet. If the box holds 5.12 litre of water, then what is the value of x?\n\n(a) 6 cm\n\n(b) 7.5 cm\n\n(c) 8 cm\n\n(d) 8.5 cm\n\n67. Two triangles ABC right-angled at A and DBC right-angled at D are drawn such that AC and DB intersect at P. If AP = x, PC = y and BP = z, then what is (AC + BD) equal to?\n\n(a) \\(\\frac{(xy + yz + zx)}{z}\\)\n\n(b) \\(\\frac{(xy + yz + zx + z^2)}{z}\\)\n\n(c) \\(\\frac{(xy + yz + zx + y^2)}{y}\\)\n\n(d) \\(\\frac{(xy + yz + zx + x^2)}{x}\\)\n\n68. In a triangle ABC, AB = 18 cm, BC = 22 cm and AC = 15 cm. The bisector of ∠BAC intersects BC at D. What is (BD × DC) equal to?\n\n(a) 121 cm^2\n\n(b) 120 cm^2\n\n(c) 117 cm^2\n\n(d) 96 cm^2\n\n69. The volume of a cube is 8 cm^3 and is equal to the volume of a cuboid of length x, breadth y and height z, where x, y and z are natural numbers (x > y > z). Let n be the number of such cuboids with different dimensions. What is the value of n?\n\n(a) 1\n\n(b) 2\n\n(c) 3\n\n(d) More than 3"
+}

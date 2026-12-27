@@ -1,0 +1,42 @@
+For the next two (02) items that
+follow :
+ar(x \u2014 I),
+Let x\u2014l,
+px2+qx+2, x > 3
+Given that f(x) is continuous for all x
+but not differentiable at x 1. Further
+f'(x) is continuous at x \u2014 3.
+95. What is the value of p ?
+3
+1
+(c)
+96. What is the value of q ?
+3
+1
+(c)
+For the next two (02) items that
+follow :
+Consider the differential equation
+(c)
+(d)
+35
+97. What is d y dx
+equal to ?
+98. What is the solution of the differential
+equation with y(0) O ?
+(b) y-inox-I)
+(c) 2y-1n(2x+1)
+For the next two (02) items that
+follow :
+I.A f(x) tan (x2) md
+g(x) for IXI <
+99. If p(x) f(x)g(x), then which of the
+following statements is/are correct ?
+I. continuous at x \u2014O.
+II. differentiable at x = O.
+Select the answer using the code given
+(a) 1 only
+(b) II only
+Both I and II
+Neither I nor II
+A NPSS-A HMT

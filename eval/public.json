@@ -1,0 +1,63 @@
+{
+ "parts": {
+  "old_scans_math": {
+   "name": "old scans of maths",
+   "tests": 458
+  },
+  "multi_column": {
+   "name": "several columns",
+   "tests": 884
+  },
+  "tables": {
+   "name": "tables",
+   "tests": 1020
+  }
+ },
+ "systems": [
+  {
+   "name": "olmOCR 2 7B, our run",
+   "passed": {
+    "old_scans_math": 361,
+    "multi_column": 745,
+    "tables": 831
+   },
+   "source": "we did, official script"
+  },
+  {
+   "name": "olmOCR 2 7B, published",
+   "percent": {
+    "old_scans_math": 82.3,
+    "multi_column": 83.7,
+    "tables": 84.9
+   },
+   "source": "the benchmark’s own page, 24 Dec 2026"
+  },
+  {
+   "name": "Infinity-Parser 7B, published",
+   "percent": {
+    "old_scans_math": 83.8,
+    "multi_column": 84.2,
+    "tables": 85.0
+   },
+   "source": "the benchmark’s own page, 24 Dec 2026"
+  },
+  {
+   "name": "PaddleOCR-VL, published",
+   "percent": {
+    "old_scans_math": 71.0,
+    "multi_column": 79.9,
+    "tables": 84.1
+   },
+   "source": "the benchmark’s own page, 24 Dec 2026"
+  },
+  {
+   "name": "Marker 1.10.1, published",
+   "percent": {
+    "old_scans_math": 66.8,
+    "multi_column": 80.0,
+    "tables": 72.9
+   },
+   "source": "the benchmark’s own page, 24 Dec 2026"
+  }
+ ]
+}

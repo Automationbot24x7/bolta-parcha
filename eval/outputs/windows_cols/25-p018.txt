@@ -1,0 +1,223 @@
+Directions : In the following items, two lists of
+words are provided. You are required to match the
+associations between List I and List II and mark
+your answer using the given code.
+101.
+102.
+Match List I with List II :
+A.
+B.
+c.
+D.
+List I
+(Game)
+Golf
+Cricket
+Polo
+Tennis
+Code :
+(a)
+(b)
+(c)
+(d)
+3
+3
+1
+1
+1.
+2.
+3.
+4.
+B
+2
+4
+4
+2
+List 11
+(Arena)
+Court
+Pitch
+Course
+Ground
+c
+4
+2
+2
+4
+1
+1
+3
+3
+Match List I with List II :
+A.
+B.
+C.
+D.
+List I
+(Animal)
+Dolphin
+Elephant
+Monkey
+Cheetah
+1.
+2.
+3.
+4.
+List 11
+(Sound)
+Trumpet
+Chatter
+Chirp
+Click
+Code :
+(a)
+(b)
+(c)
+(d)
+3
+4
+4
+3
+B
+2
+2
+1
+1
+c
+1
+1
+2
+2
+RAKU-F-ENG
+4
+3
+3
+4
+(18
+103.
+104.
+105.
+Match List I with List II :
+List 1
+(Animal)
+A. Fish
+B. Ducks
+C. Ants
+D. Crows
+Code :
+1.
+2.
+3.
+4.
+B
+1
+3
+1
+3
+List 11
+(Grouping)
+Colony of
+Flock of
+Paddling of
+School of
+(a)
+(b)
+(c)
+(d)
+2
+4
+4
+2
+c
+3
+1
+3
+1
+4
+2
+2
+4
+Match List I with List II :
+A.
+B.
+C.
+D.
+List 1
+(Grouping)
+Clump of
+Bunch of
+Stack of
+Bundle of
+1.
+2.
+3.
+4.
+List 11
+(Object)
+Clothes
+Firewood
+Flowers
+Grass
+Code :
+(a)
+(b)
+(c)
+(d)
+1
+1
+4
+4
+B
+3
+2
+2
+3
+c
+2
+3
+3
+2
+4
+4
+1
+1
+Match List I with List II :
+List 1
+(Sport)
+A. Swimming
+B. Kho Kho
+C. Kabaddi
+D. Fencing
+Code :
+1.
+2.
+3.
+4.
+List 11
+(Related word)
+Touché
+Butterfly
+Chaser
+Ankle hold
+(a)
+(b)
+(c)
+(d)
+2
+1
+1
+2
+B
+4
+4
+3
+3
+c
+3
+3
+4
+4
+1
+2
+2
+1

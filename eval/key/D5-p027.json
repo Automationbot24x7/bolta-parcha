@@ -1,0 +1,75 @@
+{
+ "page": "D5-p027",
+ "questions": [
+  {
+   "n": 65,
+   "before": "",
+   "text": "Let O be the centre of a circle. Let the chords AB = 10 cm and CD = 24 cm be two parallel chords of the circle. The two chords are on opposite side of the centre and the distance between them is 17 cm. Let P be the midpoint of AB and Q be the midpoint of CD. Further, the points O and A, the points O and C, the points A and C are joined. Which of the statements given below is/are correct ?\nI. Area of triangle OAP is equal to area of triangle OCQ.\nII. Area of triangle OAC is equal to 102 $cm^2$.\nSelect the answer using the code given below :",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 66,
+   "before": "",
+   "text": "A metallic sheet of rectangular shape is 48 cm $\\times$ 36 cm. From each corner a square of side $x$ cm is cut off and an open box is made of the remaining sheet. If the box holds 5.12 litre of water, then what is the value of $x$ ?",
+   "options": {
+    "a": "6 cm",
+    "b": "7.5 cm",
+    "c": "8 cm",
+    "d": "8.5 cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 67,
+   "before": "",
+   "text": "Two triangles ABC right-angled at A and DBC right-angled at D are drawn such that AC and DB intersect at P. If $AP = x$, $PC = y$ and $BP = z$, then what is $(AC + BD)$ equal to ?",
+   "options": {
+    "a": "$\\frac{(xy+yz+zx)}{z}$",
+    "b": "$\\frac{(xy+yz+zx+z^2)}{z}$",
+    "c": "$\\frac{(xy+yz+zx+y^2)}{y}$",
+    "d": "$\\frac{(xy+yz+zx+x^2)}{x}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 68,
+   "before": "",
+   "text": "In a triangle ABC, AB = 18 cm, BC = 22 cm and AC = 15 cm. The bisector of $\\angle BAC$ intersects BC at D. What is $(BD \\times DC)$ equal to ?",
+   "options": {
+    "a": "121 $cm^2$",
+    "b": "120 $cm^2$",
+    "c": "117 $cm^2$",
+    "d": "96 $cm^2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "",
+   "text": "The volume of a cube is 8 $cm^3$ and is equal to the volume of a cuboid of length $x$, breadth $y$ and height $z$, where $x$, $y$ and $z$ are natural numbers $(x > y > z)$. Let $n$ be the number of such cuboids with different dimensions. What is the value of $n$ ?",
+   "options": {
+    "a": "1",
+    "b": "2",
+    "c": "3",
+    "d": "More than 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

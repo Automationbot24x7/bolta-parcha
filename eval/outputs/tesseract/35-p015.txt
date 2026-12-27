@@ -1,0 +1,57 @@
+66. Consider the following statements : 68.
+
+R(s) G(s) G(s) G(s) G(s) Cls)
+l I 1
+-1 =] = |
+
+1. Flash type ADCs are considered
+the fastest
+
+2. In successive approximation type The closed-loop transfer function Ee)
+ADCs, conversion time depends R(s)
+upun the magnitude of the analog of the system SLIM) by the signal
+voltage flow graph as shown in figute is
+
+3. Counter-type ADCs work with (a) G, Gy G3 Gy
+fixed conversion time (1+ G, +G,)
+
+4. Dual slope ADCs are considered G, Gy G3 G4
+the slowest (6) (1+ G3 + G4)
+
+Which of the above statements are G, Go G; G,
+‘
+correc? ©) (1+ G, + Gy) + G; + G,)
+a) 2 and 3 onl
+@) y (a) G, Gy G3 Gy
+(b) 2 and 4 only (1+ G; Gy )(1+ G3 G4)
+(c) 1 and 4 only 69.
+HI,
+(d) 1 and 3 only A i |
+# G, >| G, .
+- +
+67.
+Rs) + K 1,1 oo 5
+2 1+4s ieee |S
+
+For the block diagram as shown in figure,
+
+tates Gee
+the overall transfer function Fs is
+
+For the feedback control system (a) G, G, H,
+shown, if the steady state error is 20% (1\u2014G, H, -G> H)
+for the unit step input signal, then the
+value of K must be
+
+(b) G, G,
+(a) 80 (1\u2014 G, H, + G, H,)
+(b) 40 () GG, Hy
+
+(1+ G,.H, + G, H,)
+
+(c) 20
+
+q G, Gy
+(d) 4 (d) (1+G, H, -\u2014 G, H,)
+
+15 A \u2014 SKP-D-ETE

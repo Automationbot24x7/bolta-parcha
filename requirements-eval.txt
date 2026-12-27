@@ -1,0 +1,5 @@
+# only for fetching the official papers again and for making the test set (eval/get_pages.py, eval/pick_testset.py, sample/make_sample.py)
+pymupdf
+# only for the runs on a graphics card (runs/): the model's own starter asks for this version
+vllm==0.30.0
+huggingface_hub

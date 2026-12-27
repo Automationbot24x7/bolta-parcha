@@ -1,0 +1,96 @@
+Q5.
+(a)
+(b)
+(c)
+(d)
+SECTION B
+In EDM process, why is the rate of material removal from the cathode
+comparatively less than that from anode ? State the basic requirements
+of an ideal dielectric fluid used in EDM process.
+Enlist the difficulties encountered in conventional NC machines. Also,
+discuss the advantages of Computer Numerical Control (CNC) over
+conventional Numerical Control (NC).
+The inter-arrival time of passengers at a railway ticket booking counter
+is exponentially distributed and is equal to 12 minutes. The ticket
+booking time for each passenger is 3 minutes and is exponentially
+distributed.
+(i)
+(ii)
+(iii)
+(iv)
+What is the probability that a passenger arriving at the ticket
+counter will have to wait ?
+The management will start a second ticket booking counter when
+each arrival would expect waiting for at least 3 minutes for ticket
+booking. By how much should the arrival rate of passengers
+increase to justify the second counter ?
+What is the average length of the queue ?
+MThat is the probability that the queue size will exceed 2 ?
+The annual demand and unit price of some inventory items are given
+below :
+Item
+No.
+1001
+1002
+1003
+1004
+1005
+1006
+1007
+1008
+Annual
+Demand
+500
+125
+75
+150
+50
+350
+250
+10
+Unit
+Price
+3-00
+1-00
+7-00
+1-00
+1-50
+1-60
+7-00
+5-00
+Item
+No.
+1009
+1010
+1011
+1012
+1013
+1015
+Annual
+Demand
+500
+300
+15
+5
+500
+1500
+50
+Unit
+Price
+1-20
+1-80
+30-00
+20-00
+5-00
+3-00
+0-80
+Based on ABC analysis, classify these items in
+Class-C, considering A \u2014 60 to 70%, B \u2014 71 to 90%,
+Class-A, Class-B and
+C- 91 to 100%.
+8
+8
+8
+8
+JKLO-U-MCHE
+5

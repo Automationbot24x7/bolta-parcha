@@ -1,0 +1,41 @@
+{
+"text": "119. Who among the following was the Head of the Expert Committee on Variable Capital Company in India which has submitted its report recently?\n(a) K. P. Krishnan\n(b) Ketan Dalal\n(c) J. Ranganayakulu\n(d) Bobby Parikh\n\n120. Which one of the following States ranked first on Sustainable Development Goal India Index, 2020–21 released by NITI Aayog?\n(a) Himachal Pradesh\n(b) Tamil Nadu\n(c) Kerala\n(d) Goa\n\n121. Which one of the following is the theme of the World Ocean Day, 2021?\n(a) Innovation for a Sustainable Ocean\n(b) The Ocean : Life and Livelihoods\n(c) Gender and Oceans\n(d) Clean Our Oceans\n\n122. In the latest Chandler Good Government Index (CGGI), which classifies 104 countries in terms of government capabilities and outcomes, India has been ranked\n(a) 49th\n(b) 59th\n(c) 69th\n(d) 79th\n\n123. Scientists at CSIR-NCL Pune, with support from the Water Technology Initiative of the Department of Science and Technology (DST), Government of India, have recently developed a novel hybrid technology to bring safe and healthy drinking water. What is the name of the hybrid technology?\n(a) SafeWater\n(b) SWASTIIK\n(c) Arsiron Nilogon\n(d) Fluoride Nilogon\n\n124. Which one of the following films has won the Best Film Award in Environment Conservation category at the 67th National Film Awards, 2021?\n(a) Jonaki Porua\n(b) Wild Karnataka\n(c) Water Burial\n(d) Ronuwa\u2014Who Never Surrender\n\n125. Which one of the following books was declared winner of the 2021 International Booker Prize?\n(a) At Night All Blood is Black\n(b) The Dangers of Smoking in Bed\n(c) When We Cease to Understand the World\n(d) The War of the Poor",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 481,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+252,
+"?\n",
+0.629
+],
+[
+254,
+"(a",
+0.804
+],
+[
+429,
+"–",
+0.807
+],
+[
+640,
+" :",
+0.793
+],
+[
+1220,
+"II",
+0.647
+],
+[
+1239,
+"og",
+0.891
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n119. Who among the following was the Head of the Expert Committee on Variable Capital Company in India which has submitted its report recently?\n(a) K. P. Krishnan\n(b) Ketan Dalal\n(c) J. Ranganayakulu\n(d) Bobby Parikh\n\n120. Which one of the following States ranked first on Sustainable Development Goal India Index, 2020–21 released by NITI Aayog?\n(a) Himachal Pradesh\n(b) Tamil Nadu\n(c) Kerala\n(d) Goa\n\n121. Which one of the following is the theme of the World Ocean Day, 2021?\n(a) Innovation for a Sustainable Ocean\n(b) The Ocean : Life and Livelihoods\n(c) Gender and Oceans\n(d) Clean Our Oceans\n\n122. In the latest Chandler Good Government Index (CGGI), which classifies 104 countries in terms of government capabilities and outcomes, India has been ranked\n(a) 49th\n(b) 59th\n(c) 69th\n(d) 79th\n\n123. Scientists at CSIR-NCL Pune, with support from the Water Technology Initiative of the Department of Science and Technology (DST), Government of India, have recently developed a novel hybrid technology to bring safe and healthy drinking water. What is the name of the hybrid technology?\n(a) SafeWater\n(b) SWASTIIK\n(c) Arsiron Nilogon\n(d) Fluoride Nilogon\n\n124. Which one of the following films has won the Best Film Award in Environment Conservation category at the 67th National Film Awards, 2021?\n(a) Jonaki Porua\n(b) Wild Karnataka\n(c) Water Burial\n(d) Ronuwa\u2014Who Never Surrender\n\n125. Which one of the following books was declared winner of the 2021 International Booker Prize?\n(a) At Night All Blood is Black\n(b) The Dangers of Smoking in Bed\n(c) When We Cease to Understand the World\n(d) The War of the Poor"
+}

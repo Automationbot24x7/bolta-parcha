@@ -1,0 +1,61 @@
+{
+ "page": "39-p007",
+ "questions": [
+  {
+   "n": 25,
+   "before": "",
+   "text": "Which of the following are the extraintestinal manifestations of Crohn's disease related to disease activity?\n1. Amyloidosis\n2. Pyoderma gangrenosum\n3. Primary sclerosing cholangitis\n4. Arthropathy\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 26,
+   "before": "",
+   "text": "Which one of the following is correct regarding Gastrointestinal Stromal Tumour (GIST)?",
+   "options": {
+    "a": "It arises from epithelial layer.",
+    "b": "The male to female ratio is 9 : 1.",
+    "c": "50% arise from stomach.",
+    "d": "Lymphatic spread is seen commonly."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 27,
+   "before": "",
+   "text": "Which of the following are used in the treatment of achalasia?\n1. Botulinum toxin\n2. Beta blockers\n3. Pneumatic dilation\n4. Heller's myotomy\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 28,
+   "before": "",
+   "text": "Which of the following are the intraoperative features of viable small bowel?\n1. Visible peristalsis\n2. Flabby intestinal musculature\n3. Shiny appearance of small bowel wall\n4. Visible pulsation in the mesenteric artery\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

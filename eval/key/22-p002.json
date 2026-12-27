@@ -1,0 +1,131 @@
+{
+ "page": "22-p002",
+ "questions": [
+  {
+   "n": 1,
+   "before": "",
+   "text": "Which one of the following gases is released mostly from landfills in urban areas?",
+   "options": {
+    "a": "Nitrogen",
+    "b": "Hydrogen",
+    "c": "Methane",
+    "d": "Oxygen"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "before": "",
+   "text": "Which one of the following is most sensitive to environmental change?",
+   "options": {
+    "a": "Amphibian",
+    "b": "Reptile",
+    "c": "Mammal",
+    "d": "Insect"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "before": "",
+   "text": "Which one of the following is the largest source of electricity in India?",
+   "options": {
+    "a": "Hydropower plants",
+    "b": "Nuclear power plants",
+    "c": "Thermal power plants",
+    "d": "Wind energy"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 4,
+   "before": "",
+   "text": "The HIV virus weakens the immunity of a person because it destroys",
+   "options": {
+    "a": "mast cells",
+    "b": "platelets",
+    "c": "erythrocytes",
+    "d": "lymphocytes"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 5,
+   "before": "",
+   "text": "Which one of the following air pollutants combines with the haemoglobin of human blood and reduces its oxygen-carrying capacity, leading to suffocation and may cause even death?",
+   "options": {
+    "a": "Chlorofluorocarbon",
+    "b": "Fly ash",
+    "c": "Carbon monoxide",
+    "d": "Sulphur dioxide"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 6,
+   "before": "",
+   "text": "An irregular mode of reproduction resulting in the development of an embryo without fertilization is called\n1. Parthenogenesis\n2. Apogamy\n3. Sporophytic budding\nSelect the correct answer using the code given below.",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 7,
+   "before": "",
+   "text": "Which one of the following is not an allotrope of carbon?",
+   "options": {
+    "a": "Coal",
+    "b": "Diamond",
+    "c": "Graphite",
+    "d": "Graphene"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 8,
+   "before": "",
+   "text": "In paper manufacturing, degumming of the raw material is done using",
+   "options": {
+    "a": "sulphuric acid",
+    "b": "bleaching powder",
+    "c": "caustic soda",
+    "d": "nitric acid"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 9,
+   "before": "",
+   "text": "Dolomite powder is applied in some agricultural lands. The purpose of applying it is to",
+   "options": {
+    "a": "increase the pH of the soil",
+    "b": "lower the pH of the soil",
+    "c": "increase the phosphorus content of the soil",
+    "d": "increase the nitrogen content of the soil"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

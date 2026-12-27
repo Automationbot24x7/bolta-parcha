@@ -1,0 +1,31 @@
+{
+"text": "PART – A\n\nSELECTING WORDS\n\nDirections for the following 10 (ten) items:\n\nEach of the following items in this section has a sentence with a blank space and four words or groups of words given after the sentence. Select whichever word or group of words you consider most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\n1. I _______ you to be at the party this evening.\n   (a) look forward to\n   (b) hope\n   (c) expect\n   (d) think\n\n2. When I met John yesterday, it was the first time I _______ him since Christmas.\n   (a) saw\n   (b) have seen\n   (c) had seen\n   (d) have been seeing\n\n3. He _______ to listen to my arguments and walked away.\n   (a) denied\n   (b) disliked\n   (c) prevented\n   (d) refused\n\n4. The flow of blood was so _______ that the patient died.\n   (a) intense\n   (b) adequate\n   (c) profuse\n   (d) extensive\n\n5. You have never _______ me about your experiences in America.\n   (a) said\n   (b) told\n   (c) explained\n   (d) spoken\n\n6. I always felt hungry _______ I heard the dinner bell.\n   (a) as much as\n   (b) as well as\n   (c) as soon as\n   (d) as close as\n\n7. Although they took every precaution, they could not _______ the accident.\n   (a) defer\n   (b) allow\n   (c) avoid\n   (d) block\n\n8. The ambitious nobleman _______ to marry the king’s daughter.\n   (a) transpired\n   (b) perspired\n   (c) aspired\n   (d) expired\n\n9. The dictator of that country was a monster of wickedness, insatiable in his _______ for blood and plunder.\n   (a) idea\n   (b) vision\n   (c) lust\n   (d) intention\n\n10. Please don’t give me any more, I have had _______.\n    (a) few\n    (b) too little\n    (c) little\n    (d) enough",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 527,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+114,
+" –",
+0.823
+],
+[
+180,
+":\n\n",
+0.871
+],
+[
+483,
+"_",
+0.392
+],
+[
+1412,
+"’s",
+0.686
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nPART – A\n\nSELECTING WORDS\n\nDirections for the following 10 (ten) items:\n\nEach of the following items in this section has a sentence with a blank space and four words or groups of words given after the sentence. Select whichever word or group of words you consider most appropriate for the blank space and indicate your response on the Answer Sheet accordingly.\n\n1. I _______ you to be at the party this evening.\n   (a) look forward to\n   (b) hope\n   (c) expect\n   (d) think\n\n2. When I met John yesterday, it was the first time I _______ him since Christmas.\n   (a) saw\n   (b) have seen\n   (c) had seen\n   (d) have been seeing\n\n3. He _______ to listen to my arguments and walked away.\n   (a) denied\n   (b) disliked\n   (c) prevented\n   (d) refused\n\n4. The flow of blood was so _______ that the patient died.\n   (a) intense\n   (b) adequate\n   (c) profuse\n   (d) extensive\n\n5. You have never _______ me about your experiences in America.\n   (a) said\n   (b) told\n   (c) explained\n   (d) spoken\n\n6. I always felt hungry _______ I heard the dinner bell.\n   (a) as much as\n   (b) as well as\n   (c) as soon as\n   (d) as close as\n\n7. Although they took every precaution, they could not _______ the accident.\n   (a) defer\n   (b) allow\n   (c) avoid\n   (d) block\n\n8. The ambitious nobleman _______ to marry the king’s daughter.\n   (a) transpired\n   (b) perspired\n   (c) aspired\n   (d) expired\n\n9. The dictator of that country was a monster of wickedness, insatiable in his _______ for blood and plunder.\n   (a) idea\n   (b) vision\n   (c) lust\n   (d) intention\n\n10. Please don’t give me any more, I have had _______.\n    (a) few\n    (b) too little\n    (c) little\n    (d) enough"
+}

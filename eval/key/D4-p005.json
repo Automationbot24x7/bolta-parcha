@@ -1,0 +1,145 @@
+{
+ "page": "D4-p005",
+ "questions": [
+  {
+   "n": 31,
+   "before": "Directions (Q. Nos. 31 to 35) : Each of the following items features one part of a sentence, followed by four alternatives. Complete the sentence by choosing the correct alternative and mark your response on the Answer Sheet accordingly.",
+   "text": "I will not pay for the goods",
+   "options": {
+    "a": "till he sends me the bill again",
+    "b": "until he sends me the bill again",
+    "c": "if he sends me the bill again",
+    "d": "unless he sends me the bill again"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 32,
+   "before": "",
+   "text": "I did not buy it",
+   "options": {
+    "a": "because I did not like the look of it",
+    "b": "as far as I did not like the look of it",
+    "c": "anyway I did not like the look of it",
+    "d": "if I did not like the look of it"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 33,
+   "before": "",
+   "text": "I sent her a bouquet of orchids",
+   "options": {
+    "a": "for which she was absolutely delighted",
+    "b": "with which she was absolutely delighted",
+    "c": "of which she was absolutely delighted",
+    "d": "on which she was absolutely delighted"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 34,
+   "before": "",
+   "text": "You must stay inside",
+   "options": {
+    "a": "where it starts raining",
+    "b": "when it starts raining",
+    "c": "because it starts raining",
+    "d": "till it starts raining"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 35,
+   "before": "",
+   "text": "We must wait",
+   "options": {
+    "a": "until you see the light turn green",
+    "b": "till you see the green light",
+    "c": "because you can see the green light",
+    "d": "unless you see the red signal"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 36,
+   "before": "Directions (Q. Nos. 36 to 40) : The following items have four sentences, one of which is correct. Select the correct sentence and mark your response on the Answer Sheet accordingly.",
+   "text": "",
+   "options": {
+    "a": "Although it was raining, we had the picnic.",
+    "b": "Although it was raining, still we had the picnic.",
+    "c": "Although it was raining, yet we had the picnic.",
+    "d": "Although it was raining, even then we had the picnic."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 37,
+   "before": "",
+   "text": "",
+   "options": {
+    "a": "When I would arrive, I will call you.",
+    "b": "When I shall arrive, I will call you.",
+    "c": "When I will arrive, I will call you.",
+    "d": "When I arrive, I will call you."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 38,
+   "before": "",
+   "text": "",
+   "options": {
+    "a": "Who among you has the answer?",
+    "b": "Whom among you has the answer?",
+    "c": "Whom amongst you has the answer?",
+    "d": "Who amid you has the answer?"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 39,
+   "before": "",
+   "text": "",
+   "options": {
+    "a": "No sooner than he reached the station the train left.",
+    "b": "No sooner had he reached the station than the train left.",
+    "c": "No sooner he had reached the station than the train left.",
+    "d": "No sooner had he reached the station then the train left."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 40,
+   "before": "",
+   "text": "",
+   "options": {
+    "a": "Hardly had I arrived at the airport than the plane departed.",
+    "b": "Scarcely had I arrived at the airport when the plane departed.",
+    "c": "Hardly I had arrived at the airport when the plane departed.",
+    "d": "Scarcely had I arrived at the airport then the plane departed."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

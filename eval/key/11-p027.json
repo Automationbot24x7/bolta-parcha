@@ -1,0 +1,8 @@
+{"page": "11-p027",
+ "questions": [
+  {"n": 78, "before": "", "text": "What is the equation of tangent to the curve at $P$ ?", "options": {"a": "$y = mx + m$", "b": "$y = -mx + 2m$", "c": "$y = m^2x + 2m$", "d": "$y = m^2x + m$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 79, "before": "Directions for the following two (02) items :\nRead the following information and answer the two items that follow :\nLet $f(x) = x^2$, $g(x) = \\tan x$ and $h(x) = \\ln x$.", "text": "For $x = \\frac{\\sqrt{\\pi}}{2}$, what is the value of $[ho(gof)](x)$ ?", "options": {"a": "0", "b": "1", "c": "$\\frac{\\pi}{4}$", "d": "$\\frac{\\pi}{2}$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 80, "before": "", "text": "What is $[fo(fof)](2)$ equal to ?", "options": {"a": "2", "b": "8", "c": "16", "d": "256"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 81, "before": "", "text": "What is $\\int \\frac{dx}{2x^2 - 2x + 1}$ equal to ?", "options": {"a": "$\\frac{\\tan^{-1}(2x - 1)}{2} + c$", "b": "$2\\tan^{-1}(2x - 1) + c$", "c": "$\\frac{\\tan^{-1}(2x + 1)}{2} + c$", "d": "$\\tan^{-1}(2x - 1) + c$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 82, "before": "", "text": "What is $\\int \\frac{dx}{x(1 + \\ln x)^n}$ equal to $(n \\ne 1)$ ?", "options": {"a": "$\\frac{1}{(n - 1)(1 + \\ln x)^{n-1}} + c$", "b": "$\\frac{1 - n}{(1 + \\ln x)^{1-n}} + c$", "c": "$\\frac{n + 1}{(1 + \\ln x)^{n+1}} + c$", "d": "$-\\frac{1}{(n - 1)(1 + \\ln x)^{n-1}} + c$"}, "figure": "", "part": "whole", "unsure": ""}
+ ]}

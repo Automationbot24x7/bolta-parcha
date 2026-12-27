@@ -1,0 +1,18 @@
+{
+ "model": "allenai/olmOCR-2-7B-1025",
+ "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+ "dtype": "float16",
+ "load_seconds": 301.3,
+ "pages": 96,
+ "batch_wall_seconds": 567.4,
+ "pages_per_minute": 10.15,
+ "one_page_seconds": [
+  17.88,
+  20.9,
+  26.43,
+  27.03,
+  23.81,
+  19.5
+ ],
+ "not_ended": 0
+}

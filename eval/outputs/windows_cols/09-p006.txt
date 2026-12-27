@@ -1,0 +1,76 @@
+Consider the information given below and
+answer the two items (02) that follow :
+In a class, 54 students are good in Hindi only,
+63 students are good in Mathematics only and
+41 students are good in English only. There
+are 18 students who are good in both Hindi
+and Mathematics. 10 students are good in all
+three subjects.
+What is the number of students who are good
+in either Hindi or Mathematics but not in
+English ?
+13.
+14.
+15.
+(b)
+(c)
+(d)
+99
+107
+125
+130
+What is the number of students who are good
+in Hindi and Mathematics but not in English ?
+(a)
+(b)
+(c)
+(d)
+18
+12
+10
+8
+If 01 and ß are different complex numbers with
+I u I = 1, then what is
+equal to ?
+(a)
+(b)
+(c)
+(d)
+2
+1
+SRCY-S-ADN
+(6-
+16.
+17.
+18.
+The equation | 1 \u2014xl + x2 = 5 has
+(a)
+(b)
+(c)
+(d)
+a rational root and an irrational root
+two rational roots
+two irrational roots
+no real roots
+The binary number expression of the decimal
+number 31 is
+(a)
+(b)
+(c)
+(d)
+10111
+11011
+1000
++ i1001
+What is i
+(where i = UZI ) ?
+.1002
+• 1003
+equal to
+(a)
+(b)
+(c)
+(d)
+i
+\u2014i
+1

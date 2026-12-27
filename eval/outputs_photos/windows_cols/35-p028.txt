@@ -1,0 +1,81 @@
+135. Statement (I) : In linear commutatior
+the magnitude of th
+current in the coils unde
+each pole in a
+generator on a given lom
+remains constant.
+Statement(ll) :
+The magnitude of tlu
+emfs induced in the coils
+under each pole of
+DC generator on load
+remains constant.
+136. Statement (I) : A very efficient method
+of speed control of an
+induction motor is to
+vary both V and f in
+such a way that \u2014 ratio
+remains constant.
+Statement(ll) :
+Keeping
+constant
+7
+allows the magnetic flux
+to remain constant and a
+reduced V reduces the
+inrush of starting current.
+137. Statement (I) : Windings of most power
+transformers are im-
+mersed in a tank of oil.
+: Convection currents in
+Statement(ll)
+the insulating oil help
+cany the heat away from
+thc windings and thc
+core.
+138. Statement (I) : A large gate pulse is
+required to turn on a
+GTO thyristor.
+*Illis thyristor does not
+Statement(ll) :
+need a commutation cir-
+cuit.
+SKP-D-ETE - A
+139. Statement (I)
+: The decimal-to-BCD
+encoder digital logic
+circuit chip IC 74147,
+is a priority encoder.
+Statement(ll) •
+In this circuit, priority is
+given to the lowest-order
+input.
+140. Statement (I) : Analog to digital conver-
+Sion is essentially a
+sampling process.
+Statement(ll) : A hold element is digital
+to analog converter.
+141. Statement (I) : High-level programming
+languages preferred by
+the scientific community
+as they are user friendly.
+Statement (II)
+: High level programming
+languages provide ways
+of detailing instruction
+for problem-solving that
+are translated into low-
+level language via com-
+pilers and interpreters
+before being exectged by
+the computer.
+142. Statement (I) : The conductivity of an
+intrinsic semi-conductor
+increases exponentially
+with temperature.
+Statement(ll) • As the temperature rises,
+more and more covalent
+bonds are broken result-
+ing in more electron hole
+pairs.
+28

@@ -1,0 +1,51 @@
+66. Consider the following statements :
+I. Flash type ADCs are considered
+the fastest
+2. In successive approximation type
+ADCs, conversion time depends
+upon thc magnitude of the analog
+voltage
+3. Counter-type ADCs work with
+fixed conversion time
+4. Dual slope ADCs are considered
+the slowest
+Which of the above statements are
+correct ?
+(a) 2 and 3 only
+(b) 2 and 4 only
+(c) I and 4 only
+(d) I and 3 only
+67.
+\u2014L
+1+4s
+For the feedback control system
+shown, if the steady state error is 20%
+for the unit step input signal, then the
+value of K must be
+(a) 80
+(b) 40
+(c) 20
+69.
+15
+The closed-loop transfer function
+of the system represented by the signal
+flow graph as shown In figure Is
+GIG2G}G4
+(a)
+GIG? q c;
+(b)
+GIG2G3G4
+(c)
+G!G2G3G4
+(d)
+For the block diagram as shown in figure,
+the overall transfer function \u2014 is
+(a)
+(1 -Gill) -G2H2)
+(b)
+(I-GIHI+G2H2)
+(c)
+(1 +GlHl+G2H2)
+(d)
+(1+GiHj-G2H2)
+A - SKP-D-ETE

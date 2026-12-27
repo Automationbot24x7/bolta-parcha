@@ -1,0 +1,75 @@
+{
+ "page": "25-p005",
+ "questions": [
+  {
+   "n": 26,
+   "before": "",
+   "text": "[P] than interpreting it [Q] combating poverty continues [R] understanding poverty is more important [S] to elude humanity because",
+   "options": {
+    "a": "QSRP",
+    "b": "PRSQ",
+    "c": "SRQP",
+    "d": "RSPQ"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 27,
+   "before": "",
+   "text": "[P] the National Education Policy-2020 envisages [Q] and pedagogy in schools and colleges [R] following the liberal approach [S] a restructuring of existing curriculum",
+   "options": {
+    "a": "SRQP",
+    "b": "PQRS",
+    "c": "RPSQ",
+    "d": "RQSP"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 28,
+   "before": "",
+   "text": "[P] the Amazon Basin in the central north [Q] America's physiography is [R] in the west and [S] dominated by the Andes Mountains",
+   "options": {
+    "a": "RSPQ",
+    "b": "SPRQ",
+    "c": "QSRP",
+    "d": "PQRS"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 29,
+   "before": "",
+   "text": "[P] encompassing a great many [Q] has been eclectic [R] historically and culturally Indian society [S] differences and contradictions",
+   "options": {
+    "a": "RQPS",
+    "b": "RSQP",
+    "c": "PQRS",
+    "d": "PQSR"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 30,
+   "before": "",
+   "text": "[P] systems of India and is considered [Q] the Siddha system is [R] to be a form of age-old experiential wisdom [S] one of the ancient comprehensive medical",
+   "options": {
+    "a": "RPSQ",
+    "b": "QSPR",
+    "c": "PSQR",
+    "d": "PRSQ"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

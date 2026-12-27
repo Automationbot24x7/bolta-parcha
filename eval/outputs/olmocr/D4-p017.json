@@ -1,0 +1,6 @@
+{
+ "text": "73. A light ray is falling on a face of an equilateral glass prism as shown in the figure:\n\nWhich one of the following diagrams correctly shows the complete path of the ray through the glass prism?\n\n(a)\n\n(b)\n\n(c)\n\n(d)\n\n74. A glass slab of refractive index 1.5 is cut in the shape of a parallelepiped ABCD as shown in the figure. Surface BC is polished to form a perfect reflector. Light is incident at surface AB from inside at an angle \\( \\pi/3 \\). Which one of the following is the correct angle \\( ABC (\\theta) \\) such that the reflected light retraces its path?\n\n(a) \\( \\pi/6 \\)\n\n(b) \\( \\pi/3 \\)\n\n(c) \\( \\pi/4 \\)\n\n(d) \\( 5\\pi/12 \\)\n\n75. The force-time (F-t) graph of a 10 kg moving object is shown below:\n\n![Force-time graph showing a 20 N force applied for 15 seconds, then removed, with axes labeled F(N) and t(s)](page_1012_1012_484_384.png)\n\nWhat is the final speed of the object?\n\n(a) 0\n\n(b) 15 m/s\n\n(c) 30 m/s\n\n(d) 40 m/s",
+ "stop": "stop",
+ "tokens_in": 1740,
+ "tokens_out": 320
+}

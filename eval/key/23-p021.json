@@ -1,0 +1,75 @@
+{
+ "page": "23-p021",
+ "questions": [
+  {
+   "n": 51,
+   "before": "",
+   "text": "Match List–I with List–II and select the correct answer using the code given below the Lists :\nList–I | List–II\n(Compound/Molecule) | (Shape of Molecule)\nA. $CH_3F$ | 1. Trigonal planar\nB. HCHO | 2. Tetrahedral\nC. HCN | 3. Trigonal pyramidal\nD. $NH_3$ | 4. Linear\nCode :",
+   "options": {
+    "a": "2 4 1 3",
+    "b": "2 1 4 3",
+    "c": "3 4 1 2",
+    "d": "3 1 4 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 52,
+   "before": "",
+   "text": "Very small insoluble particles in a liquid may be separated from it by using",
+   "options": {
+    "a": "crystallization",
+    "b": "fractional distillation",
+    "c": "centrifugation",
+    "d": "decantation"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 53,
+   "before": "",
+   "text": "Which one of the following elements cannot be detected by “Lassaigne's test”?",
+   "options": {
+    "a": "I",
+    "b": "Cl",
+    "c": "S",
+    "d": "F"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 54,
+   "before": "",
+   "text": "In which of the following, functional group isomerism is not possible?",
+   "options": {
+    "a": "Alcohols",
+    "b": "Aldehydes",
+    "c": "Alkyl halides",
+    "d": "Cyanides"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 55,
+   "before": "",
+   "text": "Which one of the following statements is not correct?",
+   "options": {
+    "a": "Fischer projection represents the molecule in an eclipsed conformation.",
+    "b": "Newman projection can be represented in eclipsed, staggered and skew conformations.",
+    "c": "Fischer projection of the molecule is its most stable conformation.",
+    "d": "In Sawhorse projections, the lines are inclined at an angle of $120^\\circ$ to each other."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

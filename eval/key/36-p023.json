@@ -1,0 +1,33 @@
+{
+ "page": "36-p023",
+ "questions": [
+  {
+   "n": 102,
+   "before": "",
+   "text": "The major product formed in the following reaction is\n[figure]",
+   "options": {
+    "a": "[figure] two fused six-membered rings with H (hashed bond) and H (wedge bond) on the two ring-fusion carbons, and NC and $COOC_2H_5$ on the ring carbon next to the lower ring-fusion carbon",
+    "b": "[figure] five-membered ring fused to a six-membered ring, with Me (wedge bond) on the five-membered ring, H (hashed bond) and H (wedge bond) on the two ring-fusion carbons, and NC and $COOC_2H_5$ on the six-membered ring carbon next to the lower ring-fusion carbon",
+    "c": "[figure] seven-membered ring fused to a five-membered ring, with NC and $COOC_2H_5$ on the five-membered ring carbon next to the ring fusion",
+    "d": "[figure] two five-membered rings joined by a single bond, with NC and $COOC_2H_5$ on the carbon of the right ring next to the joining bond"
+   },
+   "figure": "Skeletal structure of an open chain with a double bond at its left end, a second double bond in the middle, and a carbon bearing CN and $COOC_2H_5$ at its right end, that is $CH_2=CH-(CH_2)_2-CH=CH-(CH_2)_3-CH(CN)-COOC_2H_5$. Below it is a reaction arrow with benzoyl peroxide written above the line and $\\Delta$ below it.",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 103,
+   "before": "",
+   "text": "Consider the catalytic hydrogenation of compounds P, Q and R as indicated in the table. The number of carbocyclic rings and $\\pi$-bonds present in compounds P, Q and R have been indicated. Complete the table by identifying the missing positions described by notations W, X, Y and Z\nCompound | Molecular formula before hydrogenation | Molecular formula after hydrogenation | Number of carbocyclic rings present | Number of $\\pi$-bonds present\nP | $C_{40}H_{56}$ | W | 2 | 11\nQ | X | $C_{10}H_{18}$ | 2 | 1\nR | $C_{15}H_{24}$ | $C_{15}H_{30}$ | Y | Z",
+   "options": {
+    "a": "$W = C_{40}H_{82}$, $X = C_{10}H_{22}$, $Y = 3$ and $Z = 1$",
+    "b": "$W = C_{40}H_{80}$, $X = C_{10}H_{20}$, $Y = 2$ and $Z = 2$",
+    "c": "$W = C_{40}H_{76}$, $X = C_{10}H_{22}$, $Y = 0$ and $Z = 4$",
+    "d": "$W = C_{40}H_{78}$, $X = C_{10}H_{16}$, $Y = 1$ and $Z = 3$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

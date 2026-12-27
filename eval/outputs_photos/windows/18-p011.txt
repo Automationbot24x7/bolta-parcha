@@ -1,0 +1,69 @@
+41.
+36.
+37.
+What is
+equal to, where a b c ?
+-3
+Whatis 17-
+2.fi
+(c)
+100x99x98x...x3x2x1
+is an
+Given that
+integer. What is the largest value of n for which
+this is true ?
+(a) 20
+(b) 21
+(c) 24
+(d) None of the above
+42. What is the maximum value of the sum of the
+numbers 36, 33, 30, 27, 24, ?
+(a)
+(c)
+240
+237
+234
+231
+38. A man starting from a place P went x metre
+(x > 120 m) East before turning South. He went
+40 m straight before turning to West. He went
+60 m to reach a place Q. From Q he went 200 m
+North and reached a place R. If PR = 200 m,
+then what is x equal to ?
+(a) 150m
+(b) 180m
+(c) 200m
+(d) 240m
+89. Ifx2 + Y2 + zz 3, where x, y and z are integers,
+then how many values can (xy + yz + zx) have ?
+48.
+There are two natural numbers m and n
+(m > n). When m is divided by 12, it leaves a
+remainder 4. When n is divided by 12, it leaves
+a remainder 6. Which of the following
+statements Ware correct ?
+I. The remainder when (m + n) is divided by
+12 is 10.
+II. 'Ihe remainder when (m \u2014 n) is divided by
+12 is 10.
+Select the correct answer using the code given
+below :
+(a) One
+(b) Two
+(d) Four
+40. If x. y, z are real numbers such that
+x + y + zz IO and 18,
+is the value of x' + ya + za \u2014 3xyz ?
+(a) 400
+(b) 440
+(e) 460
+(d) 500
+CEBN-T-EMT
+then what
+(a)
+(b)
+(c)
+I only
+II only
+Both 1 and 11
+Neither I nor II

@@ -1,0 +1,16 @@
+{
+ "page": "X08-p013",
+ "questions": [
+  {
+   "n": 0,
+   "letter": "b",
+   "before": "",
+   "text": "A component can be manufactured either on a centre lathe or on a turret lathe. The cost and time information to process a component is given below :\nParticulars | Centre lathe | Turret lathe\n• Set-up time | 30 minutes | 120 minutes\n• Processing time | 10 minutes | 5 minutes\n• Tooling-up cost (₹) | 200 | 500\n• Labour cost/hr | ₹ 2 | ₹ 2\n• Depreciation and other costs per hour | ₹ 10 | ₹ 20\nThe tooling-up cost is to be recovered within a year and there are no repeat orders. The requirements are to be met in two lots.\n(i) Calculate the quantity at which both alternatives result in equal cost. (BEP)\n(ii) Give the decision rule regarding the choice of lathes.\n(iii) If the quantity required is 800 nos/year, which of the machines do you propose ?",
+   "marks": "20",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

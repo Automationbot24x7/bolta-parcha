@@ -1,0 +1,40 @@
+Consider the following for the next two (02)
+items that follow :
+The circle x2+y2\u2014 O is partitioned by
+line in two segrnents. Let Al, A2 be
+the areas of major and minor segnents
+97. What is the value of Al ?
+(a)
+(c)
+98. What is the value of
+Consider the following for the next two (02)
+items that follow :
+99. What is nx) equal to ?
+37
+(c)
+8x 8 4
+8x
+100. What is qual to ?
+(a) in(8G)
+(b) Inge)
+(c) In 2
+(d) In 2-1
+101. A bag contains 5 black and 4 white
+balls. A man selects two balls at
+random. What is the probability that
+both of these are of the same colour ?
+1
+6
+5
+108
+4
+9
+5
+18
+102. If a random variable (x) follows
+binomial distribution with mean 5
+and variance 4, and 523P(X\u2014 3) X•$,
+then what is the value of ?
+(c) 23
+(d) 25
+A - RRAN-B-MTH

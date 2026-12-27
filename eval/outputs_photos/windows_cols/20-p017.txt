@@ -1,0 +1,92 @@
+47.
+48.
+49.
+50.
+What is the ratio of the greatest value of
+sin2 x + 2 (where O S x S \u2014 ) to its least value ?
+(a)
+(c)
+2
+3
+2
+1
+If A + B + C = 't (A, B, C > O) and the angle C
+is obtuse, then which of the following Ware
+correct ?
+I. sin A. sin B < I
+II. tan A . tan B > I
+Select the answer using the code given below :
+(a) I only
+(b) II only
+(c) Both I and II
+(d) Neither I nor II
+If (cos 350 + cos 550) = p, then what is
+sin 350 . cos 350 equal to ?
+(a)
+2
+2
+(1 + p2)
+(c)
+2
+(d)
+2
+If p = sec O + tan O and q = cosec 0
+then what is (p \u2014 q \u2014 pq) equal to ?
+-1
+(a)
+1
+(c)
+BFVS-T-TME
+\u2014 cot O,
+(17
+51.
+52.
+53.
+54.
+-A)
+In a cyclic quadrilateral ABCD,
+Z A = + 3>0, z B + 9)0,
+Z C = (4y - 3)0, Z D = (5x
+\u2014 10)0. What is
+Z A + Z B equal to ?
+(a)
+(c)
+(d)
+2000
+1700
+The area of a rhombus is 720 cm2 and the
+sum of its diagonals is 98 cm. What is the
+perimeter of the rhombus ?
+(a)
+(b)
+(c)
+(d)
+160 cm
+164 cm
+168 cm
+172 cm
+A chord of a circle makes an angle of 900 at
+the centre of the circle. If the area of the
+major segment is k times the area of the
+minor segment, then what is the value of k ?
+22
+(Take It = \u2014 )
+(a)
+(b)
+(c)
+7
+8
+9
+10
+11
+ABC is a triangle in which (AB + BC) exceeds
+CA by IO cm, (BC + CA) exceeds AB by
+8 cm and (CA + AB) exceeds BC by 72 cm.
+What is the area of the triangle ?
+(a)
+(b)
+(c)
+196 cm2
+180 cm2
+172 cm2
+160 cm2

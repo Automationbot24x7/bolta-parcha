@@ -1,0 +1,75 @@
+{
+ "page": "30-p011",
+ "questions": [
+  {
+   "n": 50,
+   "before": "",
+   "text": "In which one of the following types of industrial activities does the problem of loading and scheduling become more difficult ?",
+   "options": {
+    "a": "Single product continuous",
+    "b": "Multi-product continuous",
+    "c": "Batch production",
+    "d": "Continuous process production"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 51,
+   "before": "",
+   "text": "Ethical issues that can affect an Engineer's professional and personal life are termed as",
+   "options": {
+    "a": "Macro-ethics",
+    "b": "Micro-ethics",
+    "c": "Morals",
+    "d": "Rights"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 52,
+   "before": "",
+   "text": "The LEED and GRIHA :\n1. Are green building rating systems\n2. Issue energy compliance certificate\n3. Refer to Global standards\n4. Are Indian standards under finalization\nSelect the correct answer using the codes given below :",
+   "options": {
+    "a": "1 and 2",
+    "b": "2 and 3",
+    "c": "3 and 4",
+    "d": "1 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 53,
+   "before": "",
+   "text": "Consider the following statements regarding activated sludge process :\n1. Industries prefer activated sludge process as it requires less space, does not produce obnoxious odours and requires less time for waste water treatment compared to trickling filter\n2. It requires skilled supervision\n3. Biological treatment is enhanced because shock loadings are eliminated\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 54,
+   "before": "",
+   "text": "Consider the following statements regarding ozone :\n1. It is continuously being produced and destroyed\n2. It helps to sustain life on earth\n3. It is formed in the atmosphere through photochemical reaction\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

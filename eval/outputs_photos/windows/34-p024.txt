@@ -1,0 +1,57 @@
+127.
+128.
+What is the mode for the following
+distribution?
+Gross profit as
+percentage of sales
+7-14
+14-21
+21-28
+28-35
+35-42
+42\u201449
+19•55
+(b) 2140
+2325
+25•10
+(d)
+Number of
+companies
+19
+25
+51
+129. An engine is to be designed to have a
+minimum reliability of and
+minimum availability of 0•98 over a
+period of 2 x 103 hr. The MITR is nearly
+168 hr
+174 hr
+(c)
+183 hr
+(d) 188 hr
+Consider the following data for quality
+acceptance process :
+N - 10000
+n 89
+p O • 01 Oncoming lots of quality)
+p a O • 9397
+The AOQ will be
+(a) 093%
+(d) 0-66%
+130.
+131.
+Which one of the following relations with
+usual notations will hold pod in a
+dynamic vibration absorber system
+under tuned conditions?
+(a) klk2 mtm2
+(b) ktm,a = mtk2
+(c) ktmt k2ma
+In ultrasonic waves, the frequencies for
+non-destructive testing of materials are
+in the of
+(a) 05 MHz to IO MHz
+(b) IO MHz to 20MHz
+(c) 20 MHz to 30 MHz
+(d) 30 to 40 MHz
+VBY-S-MCH

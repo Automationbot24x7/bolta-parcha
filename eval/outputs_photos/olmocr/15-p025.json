@@ -1,0 +1,26 @@
+{
+"text": "93. If by an unknown accident the acid secreting cells of the stomach wall of an individual are damaged, digestion of which one of the following biomolecule will be affected to a greater extent?\n\n(a) Protein only\n(b) Lipid\n(c) Carbohydrate only\n(d) Protein and Carbohydrate\n\n94. In which one of the following places, Headquarters of a Railway Zone is located?\n\n(a) Kanpur\n(b) Lucknow\n(c) Hajipur\n(d) New Jalpaiguri\n\n95. Which of the following statements about Indian Academy of Highway Engineers is/are correct?\n\n1. It is a registered society.\n2. It is a collaborative body of both Central Government and State Governments.\n\nSelect the correct answer using the code given below:\n\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n96. Which one of the following is NOT a tributary of Indus River?\n\n(a) Beas\n(b) Ravi\n(c) Chenab\n(d) Tawi\n\n97. Which one among the following is the largest tiger reserve of India in terms of area of the core/critical tiger habitat?\n\n(a) Manas\n(b) Pakke\n(c) Nagarjunasagar Srisailam\n(d) Periyar\n\n98. Which one of the following is NOT a coastal depositional feature?\n\n(a) Tombolo\n(b) Sand bar\n(c) Stack\n(d) Spit",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 346,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+303,
+"?\n\n",
+0.818
+],
+[
+787,
+":\n\n",
+0.83
+],
+[
+1111,
+"jun",
+0.674
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n93. If by an unknown accident the acid secreting cells of the stomach wall of an individual are damaged, digestion of which one of the following biomolecule will be affected to a greater extent?\n\n(a) Protein only\n(b) Lipid\n(c) Carbohydrate only\n(d) Protein and Carbohydrate\n\n94. In which one of the following places, Headquarters of a Railway Zone is located?\n\n(a) Kanpur\n(b) Lucknow\n(c) Hajipur\n(d) New Jalpaiguri\n\n95. Which of the following statements about Indian Academy of Highway Engineers is/are correct?\n\n1. It is a registered society.\n2. It is a collaborative body of both Central Government and State Governments.\n\nSelect the correct answer using the code given below:\n\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n96. Which one of the following is NOT a tributary of Indus River?\n\n(a) Beas\n(b) Ravi\n(c) Chenab\n(d) Tawi\n\n97. Which one among the following is the largest tiger reserve of India in terms of area of the core/critical tiger habitat?\n\n(a) Manas\n(b) Pakke\n(c) Nagarjunasagar Srisailam\n(d) Periyar\n\n98. Which one of the following is NOT a coastal depositional feature?\n\n(a) Tombolo\n(b) Sand bar\n(c) Stack\n(d) Spit"
+}

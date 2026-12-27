@@ -1,0 +1,91 @@
+33.
+34.
+Let X and Y have joint probability mass
+function
+-2
+x!(y\u2014x)!'
+x = q 1, 2, ..., y and
+With reference to the above,
+the following statements
+35.
+36.
+8
+Let X and Y be jointly distributed with
+joint probability mass function
+x
+1
+2Y+2(Y+1) 2Y+2
+x; y-Ola...
+consider
+I. Y follows Poisson distribution with
+parameter 1 / 2.
+11.
+Which of the statements given
+is/are correct?
+above
+With reference to the above, consider
+the following statements :
+I. The marginal distribution of Y is
+geometric distribution.
+11. Var (Y) 1
+Which of the statements given above
+is/are correct?
+(a)
+(b)
+(c)
+(d)
+The
+I only
+II only
+Both 1 and 11
+Neither I nor II
+probability mass function
+of
+a
+random variable X is given by
+Define a random variable
+\u20141, if Xis odd
++1, if Xis even
+With reference to the above,
+the following statements :
+11. EU) = -1/3
+111. W) = 8/9
+(a)
+(b)
+(c)
+(d)
+Let
+as
+I only
+II only
+Both 1 and 11
+Neither I nor II
+X and Y be jointly distributed
+BN(I q 36 16 1/2). Consider the
+following statements .
+consider
+1.
+11.
+111.
+cov (X+Y, Y -x) = -20
+Which of the statements given above are
+correct?
+Which of the statements given above are
+correct?
+(a)
+(b)
+(c)
+(d)
+I and II only
+II and III only
+I and III only
+1, 11 and 111
+(a)
+(b)
+(c)
+(d)
+I and II only
+II and III only
+I and III only
+1, 11 and 111
+SGSE-E-STS/62B

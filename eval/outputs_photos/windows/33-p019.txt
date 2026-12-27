@@ -1,0 +1,54 @@
+99. For a unity feedback control system, the
+forward path transfer function is given
+10
+The position and velocity error
+constants for this system will be
+respectively
+(a) 2 and
+(b) 2 and O
+(c)
+20 and
+(d)
+20 and O
+100. A "stem is described by the differential
+equation
+3d2c(t) dc(t)
++ + c(t) = r(t) +
+dt
+The transfer function of the system is
+1 \u2014 3e¯2s
+ASNP-T-ELEN/S9A
+101.
+102.
+103.
+19
+The steady-state errors for type 1, type 2
+and type 3 systems with parabolic input
+are respectively
+(a) infinite, constant value and zero
+(b) constant value, infinite and zero
+(c) infinite, zero and constant value
+(d) constant value, zero and infinite
+The Laplace transform of the function
+is
+n!
+(a)
+n!
+(b)
+(C)
+(s + a)n-l
+n!
+(s \u2014a)'t+l
+If any root of the characteristic equation
+has a positive real part or if there is
+a repeated root on the joaxis, the
+system is
+(a)
+(b)
+(c)
+(d)
+conditionally stable
+limitedly stable
+stable
+unstable
+I P.T.O.

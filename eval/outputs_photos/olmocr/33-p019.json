@@ -1,0 +1,46 @@
+{
+"text": "99. For a unity feedback control system, the forward path transfer function is given by\n\n\\[\nG(s) = \\frac{10}{(0.5s + 1)(s + 5)}\n\\]\n\nThe position and velocity error constants for this system will be respectively\n\n(a) 2 and \\( \\infty \\)\n\n(b) 2 and 0\n\n(c) 20 and \\( \\infty \\)\n\n(d) 20 and 0\n\n100. A system is described by the differential equation\n\n\\[\n3 \\frac{d^2 c(t)}{dt^2} + 5 \\frac{dc(t)}{dt} + c(t) = r(t) + 3r(t - 2)\n\\]\n\nThe transfer function of the system is\n\n(a) \\(\\frac{1 + 3e^{-2s}}{3s^2 - 5s - 1}\\)\n\n(b) \\(\\frac{1 - 3e^{-2s}}{3s^2 - 5s - 1}\\)\n\n(c) \\(\\frac{1 + 3e^{-2s}}{3s^2 + 5s + 1}\\)\n\n(d) \\(\\frac{1 - 3e^{-2s}}{3s^2 + 5s + 1}\\)\n\n101. The steady-state errors for type 1, type 2 and type 3 systems with parabolic input are respectively\n\n(a) infinite, constant value and zero\n\n(b) constant value, infinite and zero\n\n(c) infinite, zero and constant value\n\n(d) constant value, zero and infinite\n\n102. The Laplace transform of the function\n\n\\[\nf(t) = t^n e^{-at}\n\\]\n\nis\n\n(a) \\(\\frac{n!}{(s + a)^{n+1}}\\)\n\n(b) \\(\\frac{n!}{(s - a)^{n-1}}\\)\n\n(c) \\(\\frac{n!}{(s + a)^{n-1}}\\)\n\n(d) \\(\\frac{n!}{(s - a)^{n+1}}\\)\n\n103. If any root of the characteristic equation has a positive real part or if there is a repeated root on the \\(j\\omega\\)-axis, the system is\n\n(a) conditionally stable\n\n(b) limitedly stable\n\n(c) stable\n\n(d) unstable",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 544,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+331,
+" \\(",
+0.579
+],
+[
+343,
+")\n\n",
+0.714
+],
+[
+458,
+"3",
+0.8
+],
+[
+523,
+" -",
+0.682
+],
+[
+576,
+" \\",
+0.507
+],
+[
+578,
+"(\\",
+0.398
+],
+[
+1334,
+"j",
+0.741
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n99. For a unity feedback control system, the forward path transfer function is given by\n\n\\[\nG(s) = \\frac{10}{(0.5s + 1)(s + 5)}\n\\]\n\nThe position and velocity error constants for this system will be respectively\n\n(a) 2 and \\( \\infty \\)\n\n(b) 2 and 0\n\n(c) 20 and \\( \\infty \\)\n\n(d) 20 and 0\n\n100. A system is described by the differential equation\n\n\\[\n3 \\frac{d^2 c(t)}{dt^2} + 5 \\frac{dc(t)}{dt} + c(t) = r(t) + 3r(t - 2)\n\\]\n\nThe transfer function of the system is\n\n(a) \\(\\frac{1 + 3e^{-2s}}{3s^2 - 5s - 1}\\)\n\n(b) \\(\\frac{1 - 3e^{-2s}}{3s^2 - 5s - 1}\\)\n\n(c) \\(\\frac{1 + 3e^{-2s}}{3s^2 + 5s + 1}\\)\n\n(d) \\(\\frac{1 - 3e^{-2s}}{3s^2 + 5s + 1}\\)\n\n101. The steady-state errors for type 1, type 2 and type 3 systems with parabolic input are respectively\n\n(a) infinite, constant value and zero\n\n(b) constant value, infinite and zero\n\n(c) infinite, zero and constant value\n\n(d) constant value, zero and infinite\n\n102. The Laplace transform of the function\n\n\\[\nf(t) = t^n e^{-at}\n\\]\n\nis\n\n(a) \\(\\frac{n!}{(s + a)^{n+1}}\\)\n\n(b) \\(\\frac{n!}{(s - a)^{n-1}}\\)\n\n(c) \\(\\frac{n!}{(s + a)^{n-1}}\\)\n\n(d) \\(\\frac{n!}{(s - a)^{n+1}}\\)\n\n103. If any root of the characteristic equation has a positive real part or if there is a repeated root on the \\(j\\omega\\)-axis, the system is\n\n(a) conditionally stable\n\n(b) limitedly stable\n\n(c) stable\n\n(d) unstable"
+}

@@ -1,0 +1,103 @@
+{
+ "page": "37-p017",
+ "questions": [
+  {
+   "n": 96,
+   "before": "",
+   "text": "Which one of the following represents the correct ascending stratigraphic order ?",
+   "options": {
+    "a": "Kunzam La Formation – Muth Formation – Po Formation",
+    "b": "Po Formation – Kunzam La Formation – Muth Formation",
+    "c": "Muth Formation – Po Formation – Kunzam La Formation",
+    "d": "Po Formation – Muth Formation – Kunzam La Formation"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 97,
+   "before": "",
+   "text": "Veins filling regularly spaced, short, transverse fractures roughly parallel to each other are called :",
+   "options": {
+    "a": "Stockwork deposits",
+    "b": "Shear Zone deposits",
+    "c": "Saddle Reefs",
+    "d": "Ladder Veins"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 98,
+   "before": "",
+   "text": "Which one of the following ores can be found in Komatiitic flows of Archaean greenstone belts ?",
+   "options": {
+    "a": "Sn–W ore",
+    "b": "Nb–Ta ore",
+    "c": "Cu–Mo ore",
+    "d": "Ni–Cu ore"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 99,
+   "before": "",
+   "text": "Match the List-I with List-II and select the correct answer using the code given below the lists :\nList-I | List-II\n(Rock) | (Ore)\nA. Lamproite | 1. Ilmenite-Hematite\nB. Anorthosite | 2. Chalcopyrite-Molybdenite\nC. Granodiorite | 3. Rare Earth Element (REE)\nD. Carbonatite | 4. Diamond\nCode :",
+   "options": {
+    "a": "4 2 1 3",
+    "b": "3 1 2 4",
+    "c": "4 1 2 3",
+    "d": "3 2 1 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 100,
+   "before": "",
+   "text": "Consider the following statements regarding PGE mineralization in chromititic layers :\n1. The chromititic layers do contain minor sulphide minerals including $RuS_2$.\n2. The assemblage Pt-Pd-Au occasionally occurs as discrete inclusion in chromite.\n3. Presence of pyrrhotite with chromitite allows liberation of sulphur.\nWhich of the statement(s) given above is/are correct ?",
+   "options": {
+    "a": "1 and 2",
+    "b": "1 and 3",
+    "c": "1 only",
+    "d": "2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 101,
+   "before": "",
+   "text": "The variety of Banded Iron Formation (BIF) present in Archaean greenstone belts with greywacke-volcanic association is known as :",
+   "options": {
+    "a": "Superior type",
+    "b": "Algoma type",
+    "c": "Clinton type",
+    "d": "Bog iron type"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 102,
+   "before": "",
+   "text": "Which one of the following statements regarding Supergene enrichment process is not correct ?",
+   "options": {
+    "a": "Pyrite breaks down to produce insoluble Fe-hydroxide and sulphuric acid in oxidation zone.",
+    "b": "The soluble metals in the upper part of a sulphide orebody are generally leached down to the water table.",
+    "c": "Supergene environment takes place below the water table.",
+    "d": "The nature of hypogene mineralization has no bearing on supergene enrichment mineralization."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

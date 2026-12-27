@@ -1,0 +1,61 @@
+{
+ "page": "03-p029",
+ "questions": [
+  {
+   "n": 63,
+   "before": "",
+   "text": "With reference to the Genetically Modified mustard (GM mustard) developed in India, consider the following statements :\n1. GM mustard has the genes of a soil bacterium that give the plant the property of pest-resistance to a wide variety of pests.\n2. GM mustard has the genes that allow the plant cross-pollination and hybridization.\n3. GM mustard has been developed jointly by the IARI and Punjab Agricultural University.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 64,
+   "before": "",
+   "text": "Consider the following pairs :\nTerms sometimes seen in news | Context/Topic\n1. Belle II experiment | \u2014 Artificial Intelligence\n2. Blockchain technology | \u2014 Digital/Cryptocurrency\n3. CRISPR – Cas9 | \u2014 Particle Physics\nWhich of the pairs given above is/are correctly matched ?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 65,
+   "before": "",
+   "text": "Which of the following statements best describes \"carbon fertilization\" ?",
+   "options": {
+    "a": "Increased plant growth due to increased concentration of carbon dioxide in the atmosphere",
+    "b": "Increased temperature of Earth due to increased concentration of carbon dioxide in the atmosphere",
+    "c": "Increased acidity of oceans as a result of increased concentration of carbon dioxide in the atmosphere",
+    "d": "Adaptation of all living beings on Earth to the climate change brought about by the increased concentration of carbon dioxide in the atmosphere"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 66,
+   "before": "",
+   "text": "When the alarm of your smartphone rings in the morning, you wake up and tap it to stop the alarm which causes your geyser to be switched on automatically. The smart mirror in your bathroom shows the day's weather and also indicates the level of water in your overhead tank. After you take some groceries from your refrigerator for making breakfast, it recognises the shortage of stock in it and places an order for the supply of fresh grocery items. When you step out of your house and lock the door, all lights, fans, geysers and AC machines get switched off automatically. On your way to office, your car warns you about traffic congestion ahead and suggests an alternative route, and if you are late for a meeting, it sends a message to your office accordingly.\nIn the context of emerging communication technologies, which one of the following terms best applies to the above scenario ?",
+   "options": {
+    "a": "Border Gateway Protocol",
+    "b": "Internet of Things",
+    "c": "Internet Protocol",
+    "d": "Virtual Private Network"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

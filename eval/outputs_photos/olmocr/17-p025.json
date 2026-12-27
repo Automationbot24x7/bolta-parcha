@@ -1,0 +1,61 @@
+{
+"text": "86. In a right triangle \\(ABC\\), \\(BD\\) is perpendicular on hypotenuse \\(AC\\). If \\(AC = 9\\) cm and \\(AD = 4\\) cm, then what is \\(AB + BC\\) approximately equal to?\n(a) 12 cm\n(b) 12.2 cm\n(c) 12.4 cm\n(d) 12.6 cm\n\n87. In a triangle \\(ABC\\), \\(AD\\) is the bisector of \\(\\angle BAC\\). If \\(AB = 12\\) cm, \\(BD = 10\\) cm and \\(DC = 5\\) cm, then what is the perimeter of the triangle?\n(a) 30 cm\n(b) 31 cm\n(c) 33 cm\n(d) 35 cm\n\n88. What is the radius of the circle inscribed in a triangle whose sides are 4 cm, 7.5 cm and 8.5 cm?\n(a) 1.5 cm\n(b) 2 cm\n(c) 2.5 cm\n(d) 3 cm\n\n89. In a shower, 5 cm of rain falls. What is the volume of water that falls on 2 hectare area of land?\n(a) 100 cubic metre\n(b) 1000 cubic metre\n(c) 4000 cubic metre\n(d) 10000 cubic metre\n\n90. A bicycle wheel of radius 35 cm makes \\(n\\) revolutions in moving 11 km. What is the value of \\(n\\)? (Take \\(\\pi = \\frac{22}{7}\\))\n(a) 500\n(b) 1000\n(c) 2500\n(d) 5000\n\nDirection: Consider the following data for the two (02) items that follow:\n\nThe table below gives the age-wise population percentage of a city:\n\n<table>\n  <tr>\n    <th>Age group</th>\n    <th>Percentage</th>\n  </tr>\n  <tr>\n    <td>Below 30 years</td>\n    <td>14.00</td>\n  </tr>\n  <tr>\n    <td>30-34.99</td>\n    <td>29.75</td>\n  </tr>\n  <tr>\n    <td>35-39.99</td>\n    <td>26.25</td>\n  </tr>\n  <tr>\n    <td>40-44.99</td>\n    <td>0</td>\n  </tr>\n  <tr>\n    <td>45-49.99</td>\n    <td>18.50</td>\n  </tr>\n  <tr>\n    <td>50 years and above</td>\n    <td>11.50</td>\n  </tr>\n</table>\n\nThe number of persons below the age of 40 years is 10.5 lakhs.\n\n91. What is the total population of the city (in lakhs)?\n(a) 21\n(b) 18\n(c) 15\n(d) 12\n\n92. If the ratio of taxpayers to other persons in the same age group below 30 years is 1:2, then what is the number of taxpayers (in lakhs) in that age group?\n(a) 0.4\n(b) 0.7\n(c) 0.85\n(d) 1.05",
+"stop": "stop",
+"tokens_in": 1832,
+"tokens_out": 813,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+133,
+" \\(",
+0.565
+],
+[
+136,
+"ABC",
+0.543
+],
+[
+200,
+"\\)",
+0.891
+],
+[
+274,
+"(a",
+0.75
+],
+[
+290,
+".",
+0.497
+],
+[
+960,
+"\\",
+0.816
+],
+[
+1039,
+":",
+0.728
+],
+[
+1103,
+":\n\n",
+0.786
+],
+[
+1324,
+"-",
+0.713
+],
+[
+1327,
+".",
+0.506
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n86. In a right triangle \\(ABC\\), \\(BD\\) is perpendicular on hypotenuse \\(AC\\). If \\(AC = 9\\) cm and \\(AD = 4\\) cm, then what is \\(AB + BC\\) approximately equal to?\n(a) 12 cm\n(b) 12.2 cm\n(c) 12.4 cm\n(d) 12.6 cm\n\n87. In a triangle \\(ABC\\), \\(AD\\) is the bisector of \\(\\angle BAC\\). If \\(AB = 12\\) cm, \\(BD = 10\\) cm and \\(DC = 5\\) cm, then what is the perimeter of the triangle?\n(a) 30 cm\n(b) 31 cm\n(c) 33 cm\n(d) 35 cm\n\n88. What is the radius of the circle inscribed in a triangle whose sides are 4 cm, 7.5 cm and 8.5 cm?\n(a) 1.5 cm\n(b) 2 cm\n(c) 2.5 cm\n(d) 3 cm\n\n89. In a shower, 5 cm of rain falls. What is the volume of water that falls on 2 hectare area of land?\n(a) 100 cubic metre\n(b) 1000 cubic metre\n(c) 4000 cubic metre\n(d) 10000 cubic metre\n\n90. A bicycle wheel of radius 35 cm makes \\(n\\) revolutions in moving 11 km. What is the value of \\(n\\)? (Take \\(\\pi = \\frac{22}{7}\\))\n(a) 500\n(b) 1000\n(c) 2500\n(d) 5000\n\nDirection: Consider the following data for the two (02) items that follow:\n\nThe table below gives the age-wise population percentage of a city:\n\n<table>\n  <tr>\n    <th>Age group</th>\n    <th>Percentage</th>\n  </tr>\n  <tr>\n    <td>Below 30 years</td>\n    <td>14.00</td>\n  </tr>\n  <tr>\n    <td>30-34.99</td>\n    <td>29.75</td>\n  </tr>\n  <tr>\n    <td>35-39.99</td>\n    <td>26.25</td>\n  </tr>\n  <tr>\n    <td>40-44.99</td>\n    <td>0</td>\n  </tr>\n  <tr>\n    <td>45-49.99</td>\n    <td>18.50</td>\n  </tr>\n  <tr>\n    <td>50 years and above</td>\n    <td>11.50</td>\n  </tr>\n</table>\n\nThe number of persons below the age of 40 years is 10.5 lakhs.\n\n91. What is the total population of the city (in lakhs)?\n(a) 21\n(b) 18\n(c) 15\n(d) 12\n\n92. If the ratio of taxpayers to other persons in the same age group below 30 years is 1:2, then what is the number of taxpayers (in lakhs) in that age group?\n(a) 0.4\n(b) 0.7\n(c) 0.85\n(d) 1.05"
+}

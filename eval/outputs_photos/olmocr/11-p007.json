@@ -1,0 +1,121 @@
+{
+"text": "16. Under which one of the following conditions will the quadratic equation \\( x^2 + mx + 2 = 0 \\) always have real roots?\n\n(a) \\( 2\\sqrt{3} \\leq m^2 < 8 \\)\n\n(b) \\( \\sqrt{3} \\leq m^2 < 4 \\)\n\n(c) \\( m^2 \\geq 8 \\)\n\n(d) \\( m^2 \\leq \\sqrt{3} \\)\n\n17. What is the value of\n\\[\n\\left[ \\frac{i + \\sqrt{3}}{2} \\right]^{2019} + \\left[ \\frac{i - \\sqrt{3}}{2} \\right]^{2019} ?\n\\]\n\n(a) 1\n\n(b) -1\n\n(c) \\( 2i \\)\n\n(d) \\( -2i \\)\n\n18. If \\( \\alpha \\) and \\( \\beta \\) are the roots of \\( x^2 + x + 1 = 0 \\), then what is \\( \\sum_{j=0}^{3} (\\alpha^j + \\beta^j) \\) equal to?\n\n(a) 8\n\n(b) 6\n\n(c) 4\n\n(d) 2\n\n19. In a school, 50% students play cricket and 40% play football. If 10% of students play both the games, then what per cent of students play neither cricket nor football?\n\n(a) 10%\n\n(b) 15%\n\n(c) 20%\n\n(d) 25%\n\n20. If \\( A = \\{ x : 0 \\leq x \\leq 2 \\} \\) and \\( B = \\{ y ; y \\) is a prime number\\}, then what is \\( A \\cap B \\) equal to?\n\n(a) \\( \\varnothing \\)\n\n(b) \\( \\{1\\} \\)\n\n(c) \\( \\{2\\} \\)\n\n(d) \\( \\{1, 2\\} \\)\n\n21. If \\( x = 1 + i \\), then what is the value of \\( x^6 + x^4 + x^2 + 1 \\)?\n\n(a) \\( 6i - 3 \\)\n\n(b) \\( -6i + 3 \\)\n\n(c) \\( -6i - 3 \\)\n\n(d) \\( 6i + 3 \\)\n\n22. What is the value of\n\\[\n2 + \\frac{1}{2 + \\frac{1}{2 + \\frac{1}{2 + \\ldots \\infty}}} ?\n\\]\n\n(a) \\( \\sqrt{2} - 1 \\)\n\n(b) \\( \\sqrt{2} + 1 \\)\n\n(c) 3\n\n(d) 4\n\n23. If \\( P(n, r) = 2520 \\) and \\( C(n, r) = 21 \\), then what is the value of \\( C(n + 1, r + 1) \\)?\n\n(a) 7\n\n(b) 14\n\n(c) 28\n\n(d) 56",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 704,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+188,
+" x",
+0.844
+],
+[
+231,
+"?\n\n",
+0.773
+],
+[
+265,
+")\n\n",
+0.543
+],
+[
+394,
+" +",
+0.76
+],
+[
+470,
+"}",
+0.701
+],
+[
+471,
+" ?\n",
+0.515
+],
+[
+475,
+"]\n\n",
+0.626
+],
+[
+496,
+" \\(",
+0.57
+],
+[
+610,
+" \\(",
+0.529
+],
+[
+624,
+"^{",
+0.57
+],
+[
+917,
+" x",
+0.817
+],
+[
+959,
+" ;",
+0.888
+],
+[
+965,
+")",
+0.834
+],
+[
+984,
+"\\",
+0.849
+],
+[
+1035,
+"var",
+0.72
+],
+[
+1053,
+" \\(",
+0.65
+],
+[
+1059,
+"1",
+0.637
+],
+[
+1326,
+" \\",
+0.649
+],
+[
+1328,
+"ld",
+0.802
+],
+[
+1340,
+"}}}",
+0.653
+],
+[
+1343,
+" ?\n",
+0.866
+],
+[
+1543,
+"<|im_end|>",
+0.641
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n16. Under which one of the following conditions will the quadratic equation \\( x^2 + mx + 2 = 0 \\) always have real roots?\n\n(a) \\( 2\\sqrt{3} \\leq m^2 < 8 \\)\n\n(b) \\( \\sqrt{3} \\leq m^2 < 4 \\)\n\n(c) \\( m^2 \\geq 8 \\)\n\n(d) \\( m^2 \\leq \\sqrt{3} \\)\n\n17. What is the value of\n\\[\n\\left[ \\frac{i + \\sqrt{3}}{2} \\right]^{2019} + \\left[ \\frac{i - \\sqrt{3}}{2} \\right]^{2019} ?\n\\]\n\n(a) 1\n\n(b) -1\n\n(c) \\( 2i \\)\n\n(d) \\( -2i \\)\n\n18. If \\( \\alpha \\) and \\( \\beta \\) are the roots of \\( x^2 + x + 1 = 0 \\), then what is \\( \\sum_{j=0}^{3} (\\alpha^j + \\beta^j) \\) equal to?\n\n(a) 8\n\n(b) 6\n\n(c) 4\n\n(d) 2\n\n19. In a school, 50% students play cricket and 40% play football. If 10% of students play both the games, then what per cent of students play neither cricket nor football?\n\n(a) 10%\n\n(b) 15%\n\n(c) 20%\n\n(d) 25%\n\n20. If \\( A = \\{ x : 0 \\leq x \\leq 2 \\} \\) and \\( B = \\{ y ; y \\) is a prime number\\}, then what is \\( A \\cap B \\) equal to?\n\n(a) \\( \\varnothing \\)\n\n(b) \\( \\{1\\} \\)\n\n(c) \\( \\{2\\} \\)\n\n(d) \\( \\{1, 2\\} \\)\n\n21. If \\( x = 1 + i \\), then what is the value of \\( x^6 + x^4 + x^2 + 1 \\)?\n\n(a) \\( 6i - 3 \\)\n\n(b) \\( -6i + 3 \\)\n\n(c) \\( -6i - 3 \\)\n\n(d) \\( 6i + 3 \\)\n\n22. What is the value of\n\\[\n2 + \\frac{1}{2 + \\frac{1}{2 + \\frac{1}{2 + \\ldots \\infty}}} ?\n\\]\n\n(a) \\( \\sqrt{2} - 1 \\)\n\n(b) \\( \\sqrt{2} + 1 \\)\n\n(c) 3\n\n(d) 4\n\n23. If \\( P(n, r) = 2520 \\) and \\( C(n, r) = 21 \\), then what is the value of \\( C(n + 1, r + 1) \\)?\n\n(a) 7\n\n(b) 14\n\n(c) 28\n\n(d) 56"
+}

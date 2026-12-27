@@ -1,0 +1,60 @@
+{
+ "what": "20 pages of the test set together, then 5 pages one after the other; loading the model is not counted, cutting the pages is",
+ "runs": [
+  {
+   "name": "Bolta Parcha",
+   "plan": "plain",
+   "machine": "2 x Tesla T4",
+   "weights_gb": 15.52,
+   "at_once": 8,
+   "pages": 20,
+   "seconds": 425.1,
+   "looks": 20,
+   "tokens_out": 11396,
+   "one_page_seconds": 42.3
+  },
+  {
+   "name": "Bolta Parcha",
+   "plan": "full",
+   "machine": "2 x Tesla T4",
+   "weights_gb": 15.52,
+   "at_once": 8,
+   "pages": 20,
+   "seconds": 1872.9,
+   "looks": 142,
+   "tokens_out": 35431,
+   "one_page_seconds": 114.5
+  },
+  {
+   "name": "Bolta Parcha",
+   "plan": "plain",
+   "machine": "2 x Tesla T4",
+   "weights_gb": 15.52,
+   "at_once": 8,
+   "pages": 20,
+   "seconds": 425.1,
+   "looks": 20,
+   "tokens_out": 11396,
+   "one_page_seconds": 42.3
+  },
+  {
+   "name": "Bolta Parcha",
+   "plan": "full",
+   "machine": "2 x Tesla T4",
+   "weights_gb": 15.52,
+   "at_once": 8,
+   "pages": 20,
+   "seconds": 1872.9,
+   "looks": 142,
+   "tokens_out": 35431,
+   "one_page_seconds": 114.5
+  }
+ ],
+ "prices": {
+  "2 x Tesla T4": {
+   "usd_per_hour": 2.153,
+   "source": "half of an AWS g4dn.12xlarge (four T4) in Mumbai, on demand",
+   "date": "2026-12-24"
+  }
+ }
+}

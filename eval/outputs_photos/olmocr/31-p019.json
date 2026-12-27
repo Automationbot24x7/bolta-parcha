@@ -1,0 +1,66 @@
+{
+"text": "96. Rearrange the following steps involved in construction of pareto diagram in the proper order.\n  1. Determine how relative importance is to be judged.\n  2. Decide on the data categorization system.\n  3. Rank the categories from most important to least important.\n  4. Plot a bar graph.\n  5. Compute the cumulative frequency of the data categories in their chosen order.\nSelect the correct answer using the code given below:\n(a) 1, 3, 2, 4, 5\n(b) 2, 3, 1, 5, 4\n(c) 2, 1, 3, 5, 4\n(d) 1, 2, 3, 4, 5\n\nDirections:\nEach of the next Four (04) items consists of two statements, one labelled as the 'Statement (I)' and the other as 'Statement (II)'. You are to examine these two statements carefully and select the answers to these items using the codes given below:\n\nCodes:\n(a) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)\n(b) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)\n(c) Statement (I) is true but Statement (II) is false\n(d) Statement (I) is false but Statement (II) is true\n\n97. Statement (I): Issue of shares is the most common method especially to raise long-term funds.\nStatement(II): The equity shareholders are residual owners who have restricted claim on income as dividend.\n\n98. Statement (I): The slip mode of deformation is the common mode in only one crystal at ambient and elevated temperature.\nStatement(II): A slip plane and a slip direction that lies on it together constitute a slip system.\n\n99. Statement (I): Major e-Governance projects bear fruit only when application of IT is preceded by process re-engineering.\nStatement(II): Initiatives which save the citizens' time, money and effort are able to succeed even when back-end computerization is not done.\n\n100. Statement (I): Moral pluralists maintain that there are moral truths, but they do not form a body of coherent and consistent truths in the way that one finds in science or mathematics.\nStatement(II): Moral truth are real, but partial.",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 543,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+206,
+".\n",
+0.773
+],
+[
+481,
+".\n",
+0.686
+],
+[
+535,
+":\n",
+0.705
+],
+[
+537,
+"(a",
+0.658
+],
+[
+541,
+"1",
+0.774
+],
+[
+702,
+" '",
+0.863
+],
+[
+1091,
+" NOT",
+0.882
+],
+[
+1262,
+"):",
+0.676
+],
+[
+1342,
+".\n",
+0.827
+],
+[
+1344,
+"Statement",
+0.755
+],
+[
+1853,
+"'",
+0.699
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n96. Rearrange the following steps involved in construction of pareto diagram in the proper order.\n  1. Determine how relative importance is to be judged.\n  2. Decide on the data categorization system.\n  3. Rank the categories from most important to least important.\n  4. Plot a bar graph.\n  5. Compute the cumulative frequency of the data categories in their chosen order.\nSelect the correct answer using the code given below:\n(a) 1, 3, 2, 4, 5\n(b) 2, 3, 1, 5, 4\n(c) 2, 1, 3, 5, 4\n(d) 1, 2, 3, 4, 5\n\nDirections:\nEach of the next Four (04) items consists of two statements, one labelled as the 'Statement (I)' and the other as 'Statement (II)'. You are to examine these two statements carefully and select the answers to these items using the codes given below:\n\nCodes:\n(a) Both Statement (I) and Statement (II) are individually true and Statement (II) is the correct explanation of Statement (I)\n(b) Both Statement (I) and Statement (II) are individually true but Statement (II) is NOT the correct explanation of Statement (I)\n(c) Statement (I) is true but Statement (II) is false\n(d) Statement (I) is false but Statement (II) is true\n\n97. Statement (I): Issue of shares is the most common method especially to raise long-term funds.\nStatement(II): The equity shareholders are residual owners who have restricted claim on income as dividend.\n\n98. Statement (I): The slip mode of deformation is the common mode in only one crystal at ambient and elevated temperature.\nStatement(II): A slip plane and a slip direction that lies on it together constitute a slip system.\n\n99. Statement (I): Major e-Governance projects bear fruit only when application of IT is preceded by process re-engineering.\nStatement(II): Initiatives which save the citizens' time, money and effort are able to succeed even when back-end computerization is not done.\n\n100. Statement (I): Moral pluralists maintain that there are moral truths, but they do not form a body of coherent and consistent truths in the way that one finds in science or mathematics.\nStatement(II): Moral truth are real, but partial."
+}

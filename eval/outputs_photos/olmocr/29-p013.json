@@ -1,0 +1,31 @@
+{
+"text": "29. If the Cash Reserve Ratio is lowered by the RBI, supply of money in the economy will:\n(a) remain unchanged.\n(b) decrease.\n(c) increase.\n(d) have ambiguous impact.\n\n30. Which one of the following is the main cause of the acid rains?\n(a) The Sun causes heating of upper layer of atmosphere.\n(b) The burning of fossil fuels releases oxides of carbon, nitrogen and sulphur in the atmosphere.\n(c) The electrical charges are produced due to friction amongst clouds.\n(d) The atmosphere of the Earth contains acids.\n\n31. Biogas is considered to be an excellent fuel which burns without smoke. The main constituent of biogas is:\n(a) methane\n(b) hydrogen\n(c) carbon dioxide\n(d) hydrogen sulphide\n\n32. The depletion in atmospheric ozone layer in last century was due to:\n(a) chlorofluorocarbon\n(b) carbon monoxide\n(c) methane\n(d) pesticides\n\n33. Which one of the following holds true for a freely falling object?\n(a) It moves with a uniform velocity.\n(b) It moves with a uniform speed.\n(c) It moves with a non-uniform acceleration.\n(d) It moves with a uniform acceleration.\n\n34. A sound wave of frequency of 2 kHz has a wavelength of 35 cm in a given medium. How long will it take to travel a distance of 2.1 km through the medium?\n(a) 30 s\n(b) 2.1 s\n(c) 3.0 s\n(d) 4.1 s\n\n35. Which one of the following conservation laws is a consequence of the Newton's third law of motion?\n(a) Conservation of energy\n(b) Conservation of momentum\n(c) Conservation of charge\n(d) Conservation of mass\n\n36. Which one of the following is a permeable rock that allows water to pass through it?\n(a) Granite\n(b) Limestone\n(c) Quartzite\n(d) Sill\n\n37. Which one of the following is the deepest, inland and protected port on the east coast of India?\n(a) Chennai\n(b) Paradip\n(c) Tuticorin\n(d) Visakhapatnam\n\n38. The greatest diversity of animal and plant species is found in:\n(a) Temperate forests\n(b) Deserts and Savannas\n(c) Arctic and Alpine systems\n(d) Tropical moist forests",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 533,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+198,
+":\n",
+0.612
+],
+[
+200,
+"(a",
+0.7
+],
+[
+1309,
+".",
+0.542
+],
+[
+1454,
+"'s",
+0.829
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n29. If the Cash Reserve Ratio is lowered by the RBI, supply of money in the economy will:\n(a) remain unchanged.\n(b) decrease.\n(c) increase.\n(d) have ambiguous impact.\n\n30. Which one of the following is the main cause of the acid rains?\n(a) The Sun causes heating of upper layer of atmosphere.\n(b) The burning of fossil fuels releases oxides of carbon, nitrogen and sulphur in the atmosphere.\n(c) The electrical charges are produced due to friction amongst clouds.\n(d) The atmosphere of the Earth contains acids.\n\n31. Biogas is considered to be an excellent fuel which burns without smoke. The main constituent of biogas is:\n(a) methane\n(b) hydrogen\n(c) carbon dioxide\n(d) hydrogen sulphide\n\n32. The depletion in atmospheric ozone layer in last century was due to:\n(a) chlorofluorocarbon\n(b) carbon monoxide\n(c) methane\n(d) pesticides\n\n33. Which one of the following holds true for a freely falling object?\n(a) It moves with a uniform velocity.\n(b) It moves with a uniform speed.\n(c) It moves with a non-uniform acceleration.\n(d) It moves with a uniform acceleration.\n\n34. A sound wave of frequency of 2 kHz has a wavelength of 35 cm in a given medium. How long will it take to travel a distance of 2.1 km through the medium?\n(a) 30 s\n(b) 2.1 s\n(c) 3.0 s\n(d) 4.1 s\n\n35. Which one of the following conservation laws is a consequence of the Newton's third law of motion?\n(a) Conservation of energy\n(b) Conservation of momentum\n(c) Conservation of charge\n(d) Conservation of mass\n\n36. Which one of the following is a permeable rock that allows water to pass through it?\n(a) Granite\n(b) Limestone\n(c) Quartzite\n(d) Sill\n\n37. Which one of the following is the deepest, inland and protected port on the east coast of India?\n(a) Chennai\n(b) Paradip\n(c) Tuticorin\n(d) Visakhapatnam\n\n38. The greatest diversity of animal and plant species is found in:\n(a) Temperate forests\n(b) Deserts and Savannas\n(c) Arctic and Alpine systems\n(d) Tropical moist forests"
+}

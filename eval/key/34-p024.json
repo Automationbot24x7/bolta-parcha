@@ -1,0 +1,75 @@
+{
+ "page": "34-p024",
+ "questions": [
+  {
+   "n": 127,
+   "before": "",
+   "text": "What is the mode for the following distribution?\nGross profit as percentage of sales | Number of companies\n0–7 | 19\n7–14 | 25\n14–21 | 36\n21–28 | 72\n28–35 | 51\n35–42 | 43\n42–49 | 28",
+   "options": {
+    "a": "19.55",
+    "b": "21.40",
+    "c": "23.25",
+    "d": "25.10"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 128,
+   "before": "",
+   "text": "Consider the following data for quality acceptance process :\n$N = 10000$\n$n = 89$\n$c = 2$\n$p = 0.01$ (incoming lots of quality)\n$P_a = 0.9397$\nThe AOQ will be",
+   "options": {
+    "a": "0.93%",
+    "b": "0.84%",
+    "c": "0.75%",
+    "d": "0.66%"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 129,
+   "before": "",
+   "text": "An engine is to be designed to have a minimum reliability of 0.8 and minimum availability of 0.98 over a period of $2 \\times 10^3$ hr. The MTTR is nearly",
+   "options": {
+    "a": "168 hr",
+    "b": "174 hr",
+    "c": "183 hr",
+    "d": "188 hr"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 130,
+   "before": "",
+   "text": "Which one of the following relations with usual notations will hold good in a dynamic vibration absorber system under tuned conditions?",
+   "options": {
+    "a": "$k_1k_2 = m_1m_2$",
+    "b": "$k_1m_2 = m_1k_2$",
+    "c": "$k_1m_1 = k_2m_2$",
+    "d": "$k_1 + k_2 = m_1 + m_2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 131,
+   "before": "",
+   "text": "In ultrasonic waves, the frequencies for non-destructive testing of materials are in the range of",
+   "options": {
+    "a": "0.5 MHz to 10 MHz",
+    "b": "10 MHz to 20 MHz",
+    "c": "20 MHz to 30 MHz",
+    "d": "30 MHz to 40 MHz"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

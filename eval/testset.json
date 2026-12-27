@@ -1,0 +1,1104 @@
+{
+ "seed": 20261224,
+ "pages_per_paper": 2,
+ "skipped": [
+  {
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-ii-chemistry-4-1.pdf",
+   "why": "not a scan: the PDF already holds real text"
+  },
+  {
+   "url": "https://www.upsc.gov.in/uploads/2026/07/medical-sciences-paper-ii.pdf",
+   "why": "not a scan: the PDF already holds real text"
+  },
+  {
+   "url": "https://www.upsc.gov.in/uploads/2026/07/medical-sciences-paper-i.pdf",
+   "why": "not a scan: the PDF already holds real text"
+  },
+  {
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-i-8.pdf",
+   "why": "not a scan: the PDF already holds real text"
+  }
+ ],
+ "papers": [
+  {
+   "id": "01",
+   "group": "Civil Services prelims, general studies",
+   "exam": "Civil Services (Preliminary) Examination, 2024",
+   "year": "2024",
+   "title": "General Studies Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf",
+   "sha256": "a7dd07c3e8cf3a05b5a739c1adc60df95270dba27dcb7f4190e4deb0d9aec505",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 25,
+     "hi": 24
+    },
+    {
+     "en": 37,
+     "hi": 36
+    }
+   ],
+   "reserve": [
+    41,
+    13,
+    33
+   ]
+  },
+  {
+   "id": "02",
+   "group": "Civil Services prelims, general studies",
+   "exam": "CIVIL SERVICES (PRELIMINARY) EXAM. 2017",
+   "year": "2017",
+   "title": "General Studies Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-i-16.pdf",
+   "sha256": "fa319c291c1a07ef011b75da47f4a1bd941ca082348f2d1a74c058fc0f226383",
+   "pages": 40,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 5,
+     "hi": 4
+    },
+    {
+     "en": 33,
+     "hi": 32
+    }
+   ],
+   "reserve": [
+    7,
+    11,
+    13
+   ]
+  },
+  {
+   "id": "03",
+   "group": "Civil Services prelims, general studies",
+   "exam": "Civil Services (Preliminary) Examination, 2018",
+   "year": "2018",
+   "title": "General Studies Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CSP-18-GS-I-C.pdf",
+   "sha256": "12e00bec99fb1af6ae821be931413d296931f615d391aa62fbfbc7cf0abfdb30",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 11,
+     "hi": 10
+    },
+    {
+     "en": 29,
+     "hi": 28
+    }
+   ],
+   "reserve": [
+    9,
+    27,
+    7
+   ]
+  },
+  {
+   "id": "04",
+   "group": "Civil Services prelims, general studies",
+   "exam": "Civil Services (Preliminary) Examination, 2025",
+   "year": "2025",
+   "title": "General Studies Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf",
+   "sha256": "740c5046d191db8e3a10beb053ea369c581d1ca97d0629b80b42c8982b29a98b",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....h",
+   "drawn": [
+    {
+     "en": 9,
+     "hi": 8
+    },
+    {
+     "en": 23,
+     "hi": 22
+    }
+   ],
+   "reserve": [
+    21,
+    19,
+    25
+   ]
+  },
+  {
+   "id": "05",
+   "group": "Civil Services prelims, aptitude (CSAT)",
+   "exam": "CIVIL SERVICES (PRELIMINARY) EXAM. 2017",
+   "year": "2017",
+   "title": "General Studies Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-16.pdf",
+   "sha256": "f0554f93539f5b697d17d2f2561b481a16376872b26cb25c5f04c99e59700749",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehehe..e",
+   "drawn": [
+    {
+     "en": 27,
+     "hi": 26
+    },
+    {
+     "en": 41,
+     "hi": 40
+    }
+   ],
+   "reserve": [
+    3,
+    15,
+    17
+   ]
+  },
+  {
+   "id": "06",
+   "group": "Civil Services prelims, aptitude (CSAT)",
+   "exam": "Civil Services (Preliminary) Examination, 2024",
+   "year": "2024",
+   "title": "General Studies Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-4-1.pdf",
+   "sha256": "35964642f9b81b8e840f1bb828c4990564bb3e67925a80e9402def69205f2fba",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 15,
+     "hi": 14
+    },
+    {
+     "en": 25,
+     "hi": 24
+    }
+   ],
+   "reserve": [
+    13,
+    41,
+    19
+   ]
+  },
+  {
+   "id": "07",
+   "group": "Civil Services prelims, aptitude (CSAT)",
+   "exam": "Civil Services (Preliminary) Examination, 2016",
+   "year": "2016",
+   "title": "General Studies Paper II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-19.pdf",
+   "sha256": "ff128d16338395a45ac0337e42ebce7511866fad243a1c7973ef74592da2af4a",
+   "pages": 40,
+   "has_text": false,
+   "scripts": "eeheheheheheheheheheheheheheheheheheh..h",
+   "drawn": [
+    {
+     "en": 2,
+     "hi": 3
+    },
+    {
+     "en": 22,
+     "hi": 21
+    }
+   ],
+   "reserve": [
+    34,
+    24,
+    30
+   ]
+  },
+  {
+   "id": "08",
+   "group": "Civil Services prelims, aptitude (CSAT)",
+   "exam": "Civil Services (Preliminary) Examination, 2019",
+   "year": "2019",
+   "title": "General Studies Paper-II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-13.pdf",
+   "sha256": "9a7e2a77a8eaf4a4ea380af166b0adf9e5b866f6eb422e10fdbd9494533bc5ec",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehhhehem.eehe.mhehehehehehehehehe.mhem.....h",
+   "drawn": [
+    {
+     "en": 29,
+     "hi": 28
+    },
+    {
+     "en": 41,
+     "hi": 40
+    }
+   ],
+   "reserve": [
+    31,
+    21,
+    23
+   ]
+  },
+  {
+   "id": "09",
+   "group": "NDA, mathematics",
+   "exam": "National Defence Academy and Naval Academy Examination (I), 2018",
+   "year": "2018",
+   "title": "Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mathematics-15.pdf",
+   "sha256": "72bbf17052ade4a2d7cf2d512e8985ddd36b7ac932c07d7436712a9144a62ba1",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "eeheheheheheheheheheheheheheheheheheheheheh....h",
+   "drawn": [
+    {
+     "en": 4,
+     "hi": 3
+    },
+    {
+     "en": 6,
+     "hi": 5
+    }
+   ],
+   "reserve": [
+    20,
+    30,
+    22
+   ]
+  },
+  {
+   "id": "10",
+   "group": "NDA, mathematics",
+   "exam": "National Defence Academy and Naval Academy Examination (I), 2023",
+   "year": "2023",
+   "title": "Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mathematics-6-1.pdf",
+   "sha256": "cd29ff97058dc5631195968da669d47ba4689f60ae632f0fb8f48bdc004eb970",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehe......e",
+   "drawn": [
+    {
+     "en": 3,
+     "hi": 2
+    },
+    {
+     "en": 11,
+     "hi": 10
+    }
+   ],
+   "reserve": [
+    15,
+    39,
+    37
+   ]
+  },
+  {
+   "id": "11",
+   "group": "NDA, mathematics",
+   "exam": "National Defence Academy and Naval Academy Examination (II), 2019",
+   "year": "2019",
+   "title": "Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mathematics-12.pdf",
+   "sha256": "f18f697c39b911e26cb30a9511e72519665c64a7db5df15111ba1f79a521fce6",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehe......m",
+   "drawn": [
+    {
+     "en": 7,
+     "hi": 6
+    },
+    {
+     "en": 27,
+     "hi": 26
+    }
+   ],
+   "reserve": [
+    29,
+    33,
+    35
+   ]
+  },
+  {
+   "id": "12",
+   "group": "NDA, mathematics",
+   "exam": "National Defence Academy and Naval Academy Examination (I), 2024",
+   "year": "2024",
+   "title": "Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mathematics-4-1.pdf",
+   "sha256": "41dc025b4d73c7db7632c408c8d54ac3b05c6923ceb3fe68cb4471959c5d40df",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 21,
+     "hi": 20
+    },
+    {
+     "en": 37,
+     "hi": 36
+    }
+   ],
+   "reserve": [
+    9,
+    15,
+    27
+   ]
+  },
+  {
+   "id": "13",
+   "group": "NDA, general ability",
+   "exam": "National Defence Academy & Naval Academy Examination (II), 2017",
+   "year": "2017",
+   "title": "General Ability Test",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-16.pdf",
+   "sha256": "de2d60d746bed16fc43ea7983c14117a35f245f12bfe947de70f33176e5d579d",
+   "pages": 44,
+   "has_text": false,
+   "scripts": "meeemheeheheheheheheheheheheheheheheheh....h",
+   "drawn": [
+    {
+     "en": 4,
+     "hi": null
+    },
+    {
+     "en": 16,
+     "hi": 15
+    }
+   ],
+   "reserve": [
+    8,
+    28,
+    34
+   ]
+  },
+  {
+   "id": "14",
+   "group": "NDA, general ability",
+   "exam": "National Defence Academy and Naval Academy Examination (II), 2024",
+   "year": "2024",
+   "title": "General Ability Test",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-3-1.pdf",
+   "sha256": "f29ca30df4cc2a58ab10f0784041075444edf1e3631fbde47e96a05482c7e819",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "heheeheeehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 23,
+     "hi": 22
+    },
+    {
+     "en": 43,
+     "hi": 42
+    }
+   ],
+   "reserve": [
+    8,
+    29,
+    37
+   ]
+  },
+  {
+   "id": "15",
+   "group": "NDA, general ability",
+   "exam": "National Defence Academy and Naval Academy Examination (I), 2018",
+   "year": "2018",
+   "title": "General Ability Test",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-15.pdf",
+   "sha256": "658d6dbc2f4c7d11e09c2f68cced9fba06a4d65a8bbc6a691313561113053198",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "heeeeeeeehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 25,
+     "hi": 24
+    },
+    {
+     "en": 39,
+     "hi": 38
+    }
+   ],
+   "reserve": [
+    7,
+    9,
+    4
+   ]
+  },
+  {
+   "id": "16",
+   "group": "NDA, general ability",
+   "exam": "National Defence Academy & Naval Academy Examination (I), 2017",
+   "year": "2017",
+   "title": "General Ability Test",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-test-17.pdf",
+   "sha256": "8c9211dd08012c628d8c8d9da4754907b4a4e298bbd06df477f55adcdfe8783e",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "heeeeeeehhehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null
+    },
+    {
+     "en": 37,
+     "hi": 36
+    }
+   ],
+   "reserve": [
+    19,
+    27,
+    29
+   ]
+  },
+  {
+   "id": "17",
+   "group": "CDS, elementary mathematics",
+   "exam": "Combined Defence Services Examination (I), 2022",
+   "year": "2022",
+   "title": "Elementary Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/elementary-mathematics-8.pdf",
+   "sha256": "0f25013bb75e28d735eb69c43f9cc384d7087f14c3c57591e615fe970c040902",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehe....h",
+   "drawn": [
+    {
+     "en": 13,
+     "hi": 12
+    },
+    {
+     "en": 25,
+     "hi": 24
+    }
+   ],
+   "reserve": [
+    3,
+    15,
+    19
+   ]
+  },
+  {
+   "id": "18",
+   "group": "CDS, elementary mathematics",
+   "exam": "Combined Defence Services Examination (I), 2025",
+   "year": "2025",
+   "title": "Elementary Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/elementary-mathematics-2-1.pdf",
+   "sha256": "f6d829f6421ccc8ac0b822cb240f9a5657c7449576283fc74bd98905d5c32983",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 11,
+     "hi": 10
+    },
+    {
+     "en": 17,
+     "hi": 16
+    }
+   ],
+   "reserve": [
+    27,
+    25,
+    7
+   ]
+  },
+  {
+   "id": "19",
+   "group": "CDS, elementary mathematics",
+   "exam": "Combined Defence Services Examination (I), 2020",
+   "year": "2020",
+   "title": "Elementary Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/10/CDS_I_2020_EL_MATHS.pdf",
+   "sha256": "e3f2370ebcfe6d866a631acd0e31e032ef04a6773154d2d98de38e295adcf29f",
+   "pages": 40,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 9,
+     "hi": 8
+    },
+    {
+     "en": 19,
+     "hi": 18
+    }
+   ],
+   "reserve": [
+    13,
+    25,
+    11
+   ]
+  },
+  {
+   "id": "20",
+   "group": "CDS, elementary mathematics",
+   "exam": "Combined Defence Services Examination (II), 2026",
+   "year": "2026",
+   "title": "Elementary Mathematics",
+   "url": "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-ELEMENTARY-MATHEMATICS-140926.pdf",
+   "sha256": "76ba727df62cc9ede113f44b9d032fe97059273f1102011a82b4d121e10fd557",
+   "pages": 40,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 17,
+     "hi": 16
+    },
+    {
+     "en": 25,
+     "hi": 24
+    }
+   ],
+   "reserve": [
+    13,
+    29,
+    31
+   ]
+  },
+  {
+   "id": "21",
+   "group": "CDS, general knowledge",
+   "exam": "Combined Defence Services Examination (I), 2024",
+   "year": "2024",
+   "title": "General Knowledge",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-6-1.pdf",
+   "sha256": "a9a339aef01c1c00b911a86e2321b94d9416516895131f1bedfaa8e6ef041c43",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehehe..m",
+   "drawn": [
+    {
+     "en": 33,
+     "hi": 32
+    },
+    {
+     "en": 39,
+     "hi": 38
+    }
+   ],
+   "reserve": [
+    5,
+    23,
+    37
+   ]
+  },
+  {
+   "id": "22",
+   "group": "CDS, general knowledge",
+   "exam": "Combined Defence Services Examination (II), 2016",
+   "year": "2016",
+   "title": "General Knowledge",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-28.pdf",
+   "sha256": "5ab3c1dc46b73563047cd128e9d846acb32c4854a936a92e906ab94b94df3371",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "eeheheheheheheheheheheheheheheheheheheheheheh..h",
+   "drawn": [
+    {
+     "en": 2,
+     "hi": 3
+    },
+    {
+     "en": 28,
+     "hi": 27
+    }
+   ],
+   "reserve": [
+    12,
+    38,
+    8
+   ]
+  },
+  {
+   "id": "23",
+   "group": "CDS, general knowledge",
+   "exam": "Combined Defence Services Examination (I), 2019",
+   "year": "2019",
+   "title": "General Knowledge",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-knowledge-21.pdf",
+   "sha256": "b2d7cdef95cb664255aa8dc9a0dba82a065c367d87b85781ddba21c1eaaa902a",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 21,
+     "hi": 20
+    },
+    {
+     "en": 37,
+     "hi": 36
+    }
+   ],
+   "reserve": [
+    19,
+    13,
+    7
+   ]
+  },
+  {
+   "id": "24",
+   "group": "CDS, English",
+   "exam": "Combined Defence Services Examination (I), 2018",
+   "year": "2018",
+   "title": "English",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/english-18.pdf",
+   "sha256": "2e3ea2f2a5654352c9e86d7ea247235b22d63e8d4b2e4f7f60000f0d921fdcc4",
+   "pages": 24,
+   "has_text": true,
+   "scripts": "eeeeeeheeeeeeeeeehhe....",
+   "drawn": [
+    {
+     "en": 13,
+     "hi": null
+    },
+    {
+     "en": 14,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    11,
+    2,
+    15
+   ]
+  },
+  {
+   "id": "25",
+   "group": "CDS, English",
+   "exam": "Combined Defence Services Examination (II), 2024",
+   "year": "2024",
+   "title": "English",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/english-3-1.pdf",
+   "sha256": "b9f9b121c52d10627efb36c06d27c253dd5632f02bb4d0fb135f95707f155470",
+   "pages": 24,
+   "has_text": false,
+   "scripts": "meeheeeeeeeeeheeeeee....",
+   "drawn": [
+    {
+     "en": 5,
+     "hi": null
+    },
+    {
+     "en": 18,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    11,
+    2,
+    8
+   ]
+  },
+  {
+   "id": "26",
+   "group": "CAPF, general ability and intelligence",
+   "exam": "Central Armed Police Forces (ACs) Examination, 2021",
+   "year": "2021",
+   "title": "General Ability and Intelligence",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-3-1.pdf",
+   "sha256": "3751053c5b4ef4473fa45533f7c9b0e6e99975c89fa4f8ac459c15b71cc7e9ab",
+   "pages": 48,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 13,
+     "hi": 12
+    },
+    {
+     "en": 43,
+     "hi": 42
+    }
+   ],
+   "reserve": [
+    37,
+    3,
+    23
+   ]
+  },
+  {
+   "id": "27",
+   "group": "CAPF, general ability and intelligence",
+   "exam": "Central Armed Police Forces (ACs) Examination, 2025",
+   "year": "2025",
+   "title": "General Ability and Intelligence",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-8.pdf",
+   "sha256": "069550711d9dfc7a866daf03b37aa12589d6e21d0b79d8b9900dc0774b055b8e",
+   "pages": 56,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 27,
+     "hi": 26
+    },
+    {
+     "en": 43,
+     "hi": 42
+    }
+   ],
+   "reserve": [
+    33,
+    7,
+    45
+   ]
+  },
+  {
+   "id": "28",
+   "group": "CAPF, general ability and intelligence",
+   "exam": "Central Armed Police Forces (ACs) Examination, 2024",
+   "year": "2024",
+   "title": "GENERAL ABILITY AND INTELLIGENCE",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-1-1.pdf",
+   "sha256": "9c24c799a5398685b6e7e9d5c9107200be6cb58ffdb6c1f47ec2f124ce97f919",
+   "pages": 56,
+   "has_text": false,
+   "scripts": "hhehhhehehehehehehehehehehehehehehehehehehehhhehehe....m",
+   "drawn": [
+    {
+     "en": 17,
+     "hi": 16
+    },
+    {
+     "en": 29,
+     "hi": 28
+    }
+   ],
+   "reserve": [
+    9,
+    3,
+    31
+   ]
+  },
+  {
+   "id": "29",
+   "group": "CAPF, general ability and intelligence",
+   "exam": "Central Armed Police Forces (ACs) Examination, 2023",
+   "year": "2023",
+   "title": "GENERAL ABILITY AND INTELLIGENCE",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-ability-and-intelligence-2-1.pdf",
+   "sha256": "d65de9d7119e17be38458dc729ba4f09e7125ee042400c0159dfca6abfffb666",
+   "pages": 44,
+   "has_text": false,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 13,
+     "hi": 12
+    },
+    {
+     "en": 15,
+     "hi": 14
+    }
+   ],
+   "reserve": [
+    37,
+    23,
+    5
+   ]
+  },
+  {
+   "id": "30",
+   "group": "Engineering Services prelims, general studies",
+   "exam": "Engineering Services (Preliminary) Examination, 2017",
+   "year": "2017",
+   "title": "General Studies and Engineering Apptitude",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-and-engineering-apptitude.pdf",
+   "sha256": "2dca5bb9cb6e01ae0be1f95baec68363b2965f8b86b854027057a787bd82be0a",
+   "pages": 24,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 11,
+     "hi": null
+    },
+    {
+     "en": 13,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    6,
+    17,
+    5
+   ]
+  },
+  {
+   "id": "31",
+   "group": "Engineering Services prelims, general studies",
+   "exam": "Engineering Services (Preliminary) Examination, 2021",
+   "year": "2021",
+   "title": "General Studies and Engineering Aptitude",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-and-engineering-aptitude-2-1.pdf",
+   "sha256": "125303d6bd6f3431bde16e0403fffedb90d9987c546036455ee259986ebda491",
+   "pages": 24,
+   "has_text": false,
+   "scripts": "heeeeeeeeheeeeeeeee.....",
+   "drawn": [
+    {
+     "en": 4,
+     "hi": null
+    },
+    {
+     "en": 19,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    6,
+    15,
+    11
+   ]
+  },
+  {
+   "id": "32",
+   "group": "Engineering Services prelims, engineering",
+   "exam": "Engineering Services (Preliminary) Examination, 2022",
+   "year": "2022",
+   "title": "Mechanical Engineering",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-1-1.pdf",
+   "sha256": "a39b12ece916f0264e53408ae8e7d8e179d9d7ca6d60315b35309ee7ef97138a",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeeeeeeeeeeee...",
+   "drawn": [
+    {
+     "en": 12,
+     "hi": null
+    },
+    {
+     "en": 24,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    7,
+    2,
+    21
+   ]
+  },
+  {
+   "id": "33",
+   "group": "Engineering Services prelims, engineering",
+   "exam": "Engineering Services (Preliminary) Examination, 2025",
+   "year": "2025",
+   "title": "Paper - II Electrical Engineering",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-ii-electrical-engineering-1-1.pdf",
+   "sha256": "0c1eac6f9463f92d6561e9261f4b27c7aec195bb38c7cf6c77e21e101833d245",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "meeeeeeeeeeeeeeeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 12,
+     "hi": null
+    },
+    {
+     "en": 19,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    25,
+    24,
+    27
+   ]
+  },
+  {
+   "id": "34",
+   "group": "Engineering Services prelims, engineering",
+   "exam": "Engineering Services (Preliminary – Stage I) Examination, 2019",
+   "year": "2019",
+   "title": "Mechanical Engineering Paper",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-paper.pdf",
+   "sha256": "01a02e093fcd98821731bc05a75c566d84b1f65449a0a8c5a25dbafcbb9ff140",
+   "pages": 28,
+   "has_text": true,
+   "scripts": "meeeeeeeeeeeeeeeeeeeeeeeeee.",
+   "drawn": [
+    {
+     "en": 6,
+     "hi": null
+    },
+    {
+     "en": 24,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    17,
+    21,
+    18
+   ]
+  },
+  {
+   "id": "35",
+   "group": "Engineering Services prelims, engineering",
+   "exam": "Engineering Services (Preliminary) Examination, 2018",
+   "year": "2018",
+   "title": "Electrical Engineering Paper",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/electrical-engineering-paper-1.pdf",
+   "sha256": "52762556cb6394aae17327563675048294ee676cef43475825a864f9bb616a79",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeeeeeeeeeeee...",
+   "drawn": [
+    {
+     "en": 15,
+     "hi": null
+    },
+    {
+     "en": 28,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    2,
+    24,
+    11
+   ]
+  },
+  {
+   "id": "36",
+   "group": "Geo-Scientist prelims",
+   "exam": "Combined Geo-Scientist (Preliminary) Examination, 2026",
+   "year": "2026",
+   "title": "Paper - II Chemistry",
+   "url": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_Chem_II_09022026.pdf",
+   "sha256": "156af785ce186112d16e54657ebcb3373d5065851f8acbaea118bd5a318a9fe6",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeeeeeeeeeeee...",
+   "drawn": [
+    {
+     "en": 7,
+     "hi": null
+    },
+    {
+     "en": 23,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    16,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "37",
+   "group": "Geo-Scientist prelims",
+   "exam": "Combined Geo-Scientist (Preliminary) Examination, 2025",
+   "year": "2025",
+   "title": "Paper - II Geology / Hydrogeology",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-ii-geology-hydrogeology-1-1.pdf",
+   "sha256": "c98daeb35c22ba9252e771a3e2e025f45d740a1ad4267f7dfdf5599d111a9b81",
+   "pages": 24,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 14,
+     "hi": null
+    },
+    {
+     "en": 17,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    19,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "38",
+   "group": "Geo-Scientist prelims",
+   "exam": "Combined Geo-Scientist (Preliminary) Examination, 2026",
+   "year": "2026",
+   "title": "Paper - I General Studies",
+   "url": "https://www.upsc.gov.in/uploads/2026/05/QP_CGSPE26_GenStud_I_09022026.pdf",
+   "sha256": "92f16bc4d296b53358a65427047d11c96dfc73e7b18826a1c55b07bc8cf93799",
+   "pages": 28,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeeeeeeee...",
+   "drawn": [
+    {
+     "en": 6,
+     "hi": null
+    },
+    {
+     "en": 24,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    23,
+    19,
+    2
+   ]
+  },
+  {
+   "id": "39",
+   "group": "Medical Services",
+   "exam": "Combined Medical Services Examination, 2022",
+   "year": "2022",
+   "title": "Surgery, Gynaecology and Obstetrics, Preventive and Social Medicine",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/surgery-gynaecology-and-obstetrics-preventive-and-social-medicine-1-1.pdf",
+   "sha256": "87098b820482868fa71abcab1696fc5a9e561998cedd0b897005b3bc3c80adf1",
+   "pages": 32,
+   "has_text": false,
+   "scripts": "heeeeeeeeeeeeeeeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 3,
+     "hi": null
+    },
+    {
+     "en": 7,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    4,
+    22,
+    8
+   ]
+  },
+  {
+   "id": "40",
+   "group": "Medical Services",
+   "exam": "Combined Medical Services Examination, 2021",
+   "year": "2021",
+   "title": "Surgery, Gynaecology and Obstetrics, Preventive and Social Medicine",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/surgery-gynaecology-and-obstetrics-preventive-and-social-medicine-2-1.pdf",
+   "sha256": "fe48978a1a79b2c2a8eb37feaa776f628699c255ca11e237ab82f07ea01a8d3a",
+   "pages": 31,
+   "has_text": false,
+   "scripts": "eeeeeeeeeeeeeeeeeeeeeeeeee.....",
+   "drawn": [
+    {
+     "en": 13,
+     "hi": null
+    },
+    {
+     "en": 17,
+     "hi": null
+    }
+   ],
+   "reserve": [
+    15,
+    26,
+    23
+   ]
+  }
+ ]
+}

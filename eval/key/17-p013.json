@@ -1,0 +1,89 @@
+{
+ "page": "17-p013",
+ "questions": [
+  {
+   "n": 45,
+   "before": "",
+   "text": "How many quadratic equations have the sum of their roots equal to the product of their roots?",
+   "options": {
+    "a": "Zero",
+    "b": "One",
+    "c": "Two",
+    "d": "Infinitely many"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 46,
+   "before": "",
+   "text": "If\n$x = \\frac{1-\\cos\\theta+\\sin\\theta}{1+\\sin\\theta}$\nthen what is $\\frac{\\sin\\theta+\\cos\\theta-1}{\\cos\\theta}$ equal to?",
+   "options": {
+    "a": "$\\frac{1}{x}$",
+    "b": "$x$",
+    "c": "$1+x$",
+    "d": "$x-1$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 47,
+   "before": "",
+   "text": "If $\\cos(x+y) = 0$ and $\\sin(x-y) = \\frac{1}{2}$, where $x, y \\in \\left[0, \\frac{\\pi}{2}\\right]$, then what is the value of $\\cot(2x-y)$?",
+   "options": {
+    "a": "0",
+    "b": "$\\frac{1}{2}$",
+    "c": "1",
+    "d": "2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 48,
+   "before": "",
+   "text": "What is the minimum value of $\\sin^4\\theta+\\cos^4\\theta-2\\sin^2\\theta\\cos^2\\theta$?",
+   "options": {
+    "a": "0",
+    "b": "1",
+    "c": "2",
+    "d": "Minimum value does not exist"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 49,
+   "before": "",
+   "text": "If $\\cos\\theta+\\sec\\theta-2 = 0$, where $0 \\leq \\theta < \\frac{\\pi}{2}$, then what is the value of $\\cos^4\\theta+\\sec^4\\theta-2$?",
+   "options": {
+    "a": "-2",
+    "b": "-1",
+    "c": "0",
+    "d": "2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 50,
+   "before": "",
+   "text": "If $y = \\cos^2 x+\\sec^2 x$, where $0 \\leq x < \\frac{\\pi}{2}$, then which one of the following is correct?",
+   "options": {
+    "a": "$0 < y < 0.5$",
+    "b": "$0.5 \\leq y < 1$",
+    "c": "$1 \\leq y < 2$",
+    "d": "$y \\geq 2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

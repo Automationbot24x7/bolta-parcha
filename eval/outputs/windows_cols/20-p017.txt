@@ -1,0 +1,119 @@
+47.
+48.
+49.
+50.
+What is the ratio of the greatest value of
+sin x + 2 (where 0 x S \u2014 ) to its least value ?
+(a)
+(b)
+(c)
+(d)
+2
+3
+2
+2
+1
+2
+If A + B + C = (A, B, C > 0) and the angle C
+is obtuse, then which of the following is/are
+correct ?
+sin A . sin B < 1
+1.
+II. tan A . tan B > 1
+Select the answer using the code given below :
+(a)
+(b)
+(c)
+(d)
+I only
+II only
+Both 1 and 11
+Neither I nor II
+If (cos 350 + cos 550) = p,
+sin 350 . cos 350 equal to ?
+(1 \u2014 p2)
+(a)
+2
+(p2 \u2014 1)
+(b)
+2
+(1 + p2)
+(c)
+2
+(d)
+2
+If p = sec 0 + tan 0 and q
+then
+what
+is
+= cosec 0
+then what is (p \u2014 q \u2014 pq) equal to ?
+(a)
+(b)
+(c)
+(d)
+-1
+1
+2
+BFVS-T-TME
+\u2014 cot 0,
+(17
+51.
+52.
+53.
+54.
+In a cyclic quadrilateral ABCD,
+Z A = (4x + 3)0, ZB = (3y + 9)0,
+C = (4y - 3)0, Z D = (5x - 10)0.
+Z A + Z B equal to ?
+What is
+(a)
+(b)
+(c)
+(d)
+2000
+1900
+1800
+1700
+The area of a rhombus is 720 cm2 and the
+sum of its diagonals is 98 cm. What is the
+perimeter of the rhombus ?
+(a)
+(b)
+(c)
+(d)
+160 cm
+164 cm
+168 cm
+172 cm
+A chord of a circle makes an angle of 900 at
+the centre of the circle. If the area of the
+major segment is k times the area of the
+minor segment, then what is the value of k ?
+22
+(Take Tt = \u2014 )
+(a)
+(b)
+(c)
+(d)
+7
+8
+9
+10
+11
+ABC is a triangle in which (AB + BC) exceeds
+CA by 10 cm, (BC + CA) exceeds AB by
+8 cm and (CA + AB) exceeds BC by 72 cm.
+What is the area of the triangle ?
+(a)
+(b)
+(c)
+(d)
+2
+196 cm
+2
+180 cm
+2
+172 cm
+2
+160 cm

@@ -1,0 +1,44 @@
+(b)
+(e)
+30 fraz
+10
+200
+2
+120 fræ
+500
+2
+20
+(BEP)
+(ii) I
+(iii) 800 t, ?
+A component can be manufactured either on a centre lathe or on a turret
+lathe. The cost and time information to process a component is given
+below :
+Particulars
+Set-up time
+Processing time
+Tooling-up cost & )
+Labour cost/hr
+Depreciation and other costs per hour
+Centre lathe
+30 minutes
+IO minutes
+200
+2
+Turret lathe
+120 minutes
+5 minutes
+500
+20
+The tooling-up cost is to be recovered within a year and there are no
+repeat orders. The requirements are to be met in two lots.
+(i)
+(ii)
+(iii)
+URC-U-MCHE
+Calculate the quantity at which both alternatives result in equal
+cost. (BEP)
+Give the decision rule regarding the choice of lathes.
+If the quantity required is 800 nos/year, which of the machines do
+you propose ?
+20

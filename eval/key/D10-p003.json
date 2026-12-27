@@ -1,0 +1,61 @@
+{
+ "page": "D10-p003",
+ "questions": [
+  {
+   "n": 5,
+   "before": "",
+   "text": "Consider the following statements regarding modulation :\n1. In low-level modulation, linear amplifiers are required in order to avoid any waveform distortion.\n2. High-efficiency class B amplifiers are used in high-level modulation.\n3. In high level, modulation takes place in the last RF amplifier stage of the transmitter.\nWhich of the above statements are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 6,
+   "before": "",
+   "text": "Consider the following statements regarding detectors :\n1. Synchronous detectors suffer with diagonal clipping errors.\n2. Operating principle of envelope detector is to rectify the incoming signal and pass it through an LPF.\n3. Envelope detector is used for DSB-SC.\nWhich of the above statements is/are not correct?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "1 and 3",
+    "d": "2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 7,
+   "before": "",
+   "text": "Consider the following statements regarding sideband suppression methods :\n1. Frequency discrimination method can be used to generate SSB at higher frequency.\n2. Up conversion is needed in phase discrimination method.\n3. In phase discrimination method, unwanted sideband is cancelled out by shifting AF and RF signals to balance modulator by $90^\\circ$.\nWhich of the above statements are not correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 8,
+   "before": "",
+   "text": "Consider the following statements regarding various pulse analog modulation techniques :\n1. Noise interference is minimum in PAM as compared to PWM and PPM.\n2. The instantaneous power of the transmitter remains constant in PWM.\n3. In PAM, the bandwidth of the transmission channel depends on width of the pulse.\nWhich of the above statements are not correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "1 and 3 only",
+    "c": "2 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

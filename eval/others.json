@@ -1,0 +1,354 @@
+{
+ "seed": 20261225,
+ "papers_on_the_official_pages": 2122,
+ "not_on_the_practice_site": 1788,
+ "of_these_not_about_a_language": 1248,
+ "skipped": [
+  {
+   "url": "https://www.upsc.gov.in/uploads/2026/07/chemical-engineering-paper-ii-8-1.pdf",
+   "why": "the PDF already holds text"
+  }
+ ],
+ "papers": [
+  {
+   "id": "X01",
+   "group": "Other exams",
+   "exam": "Indian Forest Service (Main) Exam. 2016",
+   "year": "2016",
+   "title": "Agriculture Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/agriculture-paper-ii-17-1.pdf",
+   "sha256": "0903fd437ced77bd66e55c19f7c31e002aec1a068e4b055d1bdb58a8a874c067",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X02",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2016",
+   "year": "2016",
+   "title": "Sociology Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-9-1.pdf",
+   "sha256": "635a9a7b0ed6f1f37ee86e28174ebcc64a7522bb286ca739ab1f02a1d98dd52b",
+   "pages": 6,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X03",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2019",
+   "year": "2019",
+   "title": "Psychology Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/psychology-paper-i-6-1.pdf",
+   "sha256": "59fec76d0a34f01ebe9733f393b8fb6ba3551220eb0c1d96ead761121e53dd27",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 3,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X04",
+   "group": "Other exams",
+   "exam": "Indian Economic Service and Indian Statistical Service Examination, 2018",
+   "year": "2018",
+   "title": "General Economics Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-economics-paper-ii-8.pdf",
+   "sha256": "b4631cf2d8501282ceac6c61f7a0bc653815b89de001d53673fc75be1aab669a",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 3,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X05",
+   "group": "Other exams",
+   "exam": "Indian Forest Service (Main) Examination, 2025",
+   "year": "2025",
+   "title": "Geology Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/09/QP-IFSM-25-GEOLOGY-PAPER-II-241125.pdf",
+   "sha256": "d49b1803ee3e7bb252c7efe6c053bce1aff578a525443131c8fda4742a4977fb",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X06",
+   "group": "Other exams",
+   "exam": "Indian Economic Service – Indian Statistical Service Examination, 2024",
+   "year": "2024",
+   "title": "Statistics Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/statistics-paper-i-5-1.pdf",
+   "sha256": "9f369c7b1d68f4f059c7fc130e1a15d74daf9cfa1628be8a0fe3bb5c034f158a",
+   "pages": 20,
+   "drawn": [
+    {
+     "en": 8,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X07",
+   "group": "Other exams",
+   "exam": "Indian Forest Service (Main) Examination, 2024",
+   "year": "2024",
+   "title": "Mechanical Engineering Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-paper-ii-4-1.pdf",
+   "sha256": "e1e39db774348b44ff91c9a9a5a18831efaa775bdc0317d583444db28cce491c",
+   "pages": 12,
+   "drawn": [
+    {
+     "en": 11,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X08",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2020",
+   "year": "2020",
+   "title": "Mechanical Engineering Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-paper-i-17-1.pdf",
+   "sha256": "5eb60a26a8bd1040a4acc619875c7efccc9579141c9312302f1a42926c188bc2",
+   "pages": 16,
+   "drawn": [
+    {
+     "en": 13,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X09",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2017",
+   "year": "2017",
+   "title": "Anthropology Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-8-1.pdf",
+   "sha256": "d5d7b3109b8cc40e46162b0db3c4f86b93f6bcbda8f0c5b39f6ab0a56a37f7a6",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X10",
+   "group": "Other exams",
+   "exam": "Indian Forest Service (Main) Examination, 2026",
+   "year": "2026",
+   "title": "Statistics Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/11/QP-IFSM-26-STATISTICS-PAPER-II-301126.pdf",
+   "sha256": "0e6242679bfa27a05083af771faadb188a0289f57b00d2cbac4cbd9665ffc401",
+   "pages": 8,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X11",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2019",
+   "year": "2019",
+   "title": "General Studies Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-ii-12-1.pdf",
+   "sha256": "52ac9de8889a7343152aacf5ba969f4bfcb999ac0570842a0efd2f81b922d802",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 3,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X12",
+   "group": "Other exams",
+   "exam": "Indian Forest Service (Main) Examination, 2019",
+   "year": "2019",
+   "title": "Forestry Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/forestry-paper-i-6-1.pdf",
+   "sha256": "442ad304aea25893458b5dc7f535d9be0296d9d4fb21ab32b2c5e4698b18e08a",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 4,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X13",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2016",
+   "year": "2016",
+   "title": "Statistics Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/statistics-paper-ii-29-1.pdf",
+   "sha256": "7ec1caa807103f9cb97ec7b7b56021b92ea55dcbd23b49808cdebd1e142d5d7a",
+   "pages": 12,
+   "drawn": [
+    {
+     "en": 6,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X14",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2025",
+   "year": "2025",
+   "title": "General Studies Paper - III",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iii-9.pdf",
+   "sha256": "9a99a53daa610a3c9fd3801bf2ca93ba5434fbed164acffd5327e3c0918eed84",
+   "pages": 6,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X15",
+   "group": "Other exams",
+   "exam": "Indian Economic Service – Indian Statistical Service Examination, 2021",
+   "year": "2021",
+   "title": "General Economics Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/general-economics-paper-ii-5-1.pdf",
+   "sha256": "d9a190174e949e38237da9f6cfb9a4123c1453b8f54d7ae926829a2b6dc954cf",
+   "pages": 4,
+   "drawn": [
+    {
+     "en": 4,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X16",
+   "group": "Other exams",
+   "exam": "Combined Geo-Scientist (Main) Examination, 2023",
+   "year": "2023",
+   "title": "Geology Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/geology-paper-ii-9-1.pdf",
+   "sha256": "3bab29d1c75bf8fb54a0a33a398a237be798cce1cb08d68829c1e111bcbebc13",
+   "pages": 8,
+   "drawn": [
+    {
+     "en": 2,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X17",
+   "group": "Other exams",
+   "exam": "Civil Services (Main) Examination, 2022",
+   "year": "2022",
+   "title": "Geology Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/geology-paper-ii-11-1.pdf",
+   "sha256": "c9722a210dff77579829dd77dbf590a734beb8bc25217e41b23abe5c27e9dcee",
+   "pages": 8,
+   "drawn": [
+    {
+     "en": 4,
+     "hi": null,
+     "both": true
+    }
+   ]
+  },
+  {
+   "id": "X18",
+   "group": "Other exams",
+   "exam": "Indian Forest Service (Main) Examination, 2020",
+   "year": "2020",
+   "title": "Mechanical Engineering Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-paper-i-16-1.pdf",
+   "sha256": "18f673c4e81306c282675bcecbbc012c73b704478b820743425d81455e0c7cd7",
+   "pages": 8,
+   "drawn": [
+    {
+     "en": 5,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X19",
+   "group": "Other exams",
+   "exam": "Indian Economic Service – Indian Statistical Service Examination, 2023",
+   "year": "2023",
+   "title": "Statistics Paper - II",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/statistics-paper-ii-9-1.pdf",
+   "sha256": "b138a39779a82c39c8e0845b5cb0009d7b16343748cedf2c957ec01fbe7a96ca",
+   "pages": 24,
+   "drawn": [
+    {
+     "en": 11,
+     "hi": null,
+     "both": false
+    }
+   ]
+  },
+  {
+   "id": "X20",
+   "group": "Other exams",
+   "exam": "Combined SO (Grade B) LDC Examination, 2023",
+   "year": "2023",
+   "title": "Paper - I",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-i-2-1.pdf",
+   "sha256": "ec31b53793821273d0bbd2ecf338f426713fcc63f5796a8578f8fdcd12dff864",
+   "pages": 48,
+   "drawn": [
+    {
+     "en": 43,
+     "hi": 42,
+     "both": false
+    }
+   ]
+  }
+ ]
+}

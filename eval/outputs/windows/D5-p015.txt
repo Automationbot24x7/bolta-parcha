@@ -1,0 +1,51 @@
+34. A locomotive engine can go 40 km/hr.
+Its speed gets reduced by a quantity
+that varies directly as the square root
+of the number of wagons attached. It
+is known that its speed becomes
+16 km/hr if 36 wagons are attached.
+What is the smallest number of wagons
+with which the engine is unable to
+move ?
+(a) 100
+(b) 81
+(c) 64
+(d) 49
+35. Two numbers P and Q are such that
+P : Q = x : y. If 1 is added to both the
+numbers, the ratio becomes 7 : 10. If 3
+is added to both the numbers, the ratio
+becomes 3 : 4. What is (x + y) : (x \u2014y)
+equal to ?
+(d) Cannot be determined due to
+insufficient data
+36. ABC is a triangle right-angled at C.
+A semicircle is drawn on AB as
+diameter. Let P be any point on AC
+produced such that AP = AB = 10 cm.
+Further, B and P are joined. If
+BC 8 cm, then what is BP equal to ?
+37.
+38.
+15
+(a) 443 cm
+(b) 9 cm
+(c) 10 cm
+(d) 543 cm
+All possible groups of 3 distinct
+numbers from among A, B, C, D and E
+are formed. If the aggregate of sums of
+numbers of each group is 120, then
+what is the arithmetic mean of A, B, C,
+D and E?
+(c) 10
+(d) 20
+The arithmetic mean of 100 observa-
+tions is 50. If 10 is added to each
+observation then what will be the new
+arithmetic mean ?
+(a) 50
+(b) 55
+(c) 60
+(d) 65
+A - KPRS-T-MTE

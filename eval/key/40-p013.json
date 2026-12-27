@@ -1,0 +1,89 @@
+{
+ "page": "40-p013",
+ "questions": [
+  {
+   "n": 56,
+   "before": "",
+   "text": "The vaginal pH in childbearing age normally ranges between",
+   "options": {
+    "a": "2.5 – 3.5",
+    "b": "1 – 2",
+    "c": "4 – 5.5",
+    "d": "7 – 8"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 57,
+   "before": "",
+   "text": "The Gartner's duct cyst is usually located in",
+   "options": {
+    "a": "Anterolateral wall of vagina",
+    "b": "Posterolateral wall of vagina",
+    "c": "Posterior wall of vagina",
+    "d": "Labia minora"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 58,
+   "before": "",
+   "text": "Endometrial sampling for diagnosis of ovulation is done on which day of menstrual cycle ?",
+   "options": {
+    "a": "8th – 10th day",
+    "b": "12th day",
+    "c": "14th day",
+    "d": "21st to 23rd day"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 59,
+   "before": "",
+   "text": "Primary Dysmenorrhoea can be treated by which of the following ?\n1. Antiprostaglandin\n2. Cyclic combined estrogen and progesterone preparations\n3. Pre-sacral neurectomy\n4. Uterine curettage\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 3",
+    "b": "1, 2 and 4",
+    "c": "1, 3 and 4",
+    "d": "2, 3 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 60,
+   "before": "",
+   "text": "Which one of the following is correct regarding obesity and infertility ?",
+   "options": {
+    "a": "It is associated with hypogonadotropic hypogonadism",
+    "b": "It is associated with hypergonadotropic hypergonadism",
+    "c": "There is no change in HPO axis",
+    "d": "It is always associated with endometrial atrophy"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 61,
+   "before": "",
+   "text": "Which one of the following is an abnormal parameter in accordance with WHO Serum Analysis Criteria (Normal reference value) ?",
+   "options": {
+    "a": "Volume $\\geq 2$ ml",
+    "b": "Viscosity $> 4$",
+    "c": "Progressive forward motility of sperms $> 50$%",
+    "d": "Normal morphology of sperms $> 14$%"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

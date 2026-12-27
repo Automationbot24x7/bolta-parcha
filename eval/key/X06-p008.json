@@ -1,0 +1,69 @@
+{
+ "page": "X06-p008",
+ "questions": [
+  {
+   "n": 33,
+   "letter": "",
+   "before": "",
+   "text": "Let $X$ and $Y$ have joint probability mass function\n$P(X = x, Y = y) = \\frac{e^{-2}}{x!(y-x)!}$; $x = 0, 1, 2, \\ldots, y$ and $y = 1, 2, 3, \\ldots$\nWith reference to the above, consider the following statements :\nI. $Y$ follows Poisson distribution with parameter 1/2.\nII. $E(X) = 1$\nWhich of the statements given above is/are correct?",
+   "marks": "",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 34,
+   "letter": "",
+   "before": "",
+   "text": "The probability mass function of a random variable $X$ is given by\n$P(X = n) = 2^{-n}; n = 1, 2, 3, \\ldots$\nDefine a random variable\n$Y = \\begin{cases} -1, & \\text{if } X \\text{ is odd} \\\\ +1, & \\text{if } X \\text{ is even} \\end{cases}$\nWith reference to the above, consider the following statements :\nI. $P(Y = 1) = 2/3$\nII. $E(Y) = -1/3$\nIII. $V(Y) = 8/9$\nWhich of the statements given above are correct?",
+   "marks": "",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 35,
+   "letter": "",
+   "before": "",
+   "text": "Let $X$ and $Y$ be jointly distributed with joint probability mass function\n$P(x, y) = \\frac{1}{2^{y+2}(y+1)} \\left(\\frac{2y+1}{2y+2}\\right)^x; x, y = 0, 1, 2, \\ldots$\nWith reference to the above, consider the following statements :\nI. The marginal distribution of $Y$ is geometric distribution.\nII. $\\text{Var}(Y) = 1$\nWhich of the statements given above is/are correct?",
+   "marks": "",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 36,
+   "letter": "",
+   "before": "",
+   "text": "Let $X$ and $Y$ be jointly distributed as $\\text{BN}(1, 0, 36, 16, 1/2)$. Consider the following statements :\nI. $E(Y | X = 7) = 2$\nII. $\\text{Cov}(X + Y, Y - X) = -20$\nIII. $V(X | Y = 1) = 27$\nWhich of the statements given above are correct?",
+   "marks": "",
+   "options": {
+    "a": "I and II only",
+    "b": "II and III only",
+    "c": "I and III only",
+    "d": "I, II and III"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

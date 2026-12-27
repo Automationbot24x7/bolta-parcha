@@ -1,0 +1,55 @@
+JOO. If q(x) then which of the
+following statements is/are correct ?
+I. q(x) is continuous at x \u2014O.
+II. q(x) is differentiable at x "O.
+Select the answer using the code given
+(a) I only
+(b) 11 only
+(c) Both I and II
+(d) Neither I nor II
+For the next five (05) items that
+frllow :
+A 4-digit number is selected at random
+formed by using the digits O, 1, 2, 3
+and 4 (where repetition of digits is not
+allowed).
+101. What is the probability that the number
+selected is divisible by 2 ?
+5
+8
+8
+8
+5
+24
+102. What is the probability that the number
+selected is divisible by 3 ?
+9
+28
+37
+3
+8
+3
+16
+8
+25
+103. What is the probability that the number
+selected is divisible by 4 ?
+1
+(a)
+7
+16
+9
+16
+5
+16
+104. What is the probability that the number
+selected is divisible by 6 ?
+7
+48
+2
+(b)
+1
+4
+3
+(d)
+A - NPSS-A-HMT

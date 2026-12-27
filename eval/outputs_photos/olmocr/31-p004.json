@@ -1,0 +1,51 @@
+{
+"text": "9. From the following, which facilities are provided for units in the export processing zone?\n\n1. Developed plots/ready-buildings to suit project requirements.\n\n2. Second hand capital goods allowed to be exported.\n\n3. Foreign equity participation up to 100% permissible.\n\n4. Assured power supply, preferential power connection.\n\nSelect the correct answer using the code given below:\n\n(a) 1, 2 and 4 only\n\n(b) 1, 2 and 3 only\n\n(c) 1, 3 and 4 only\n\n(d) 2, 3 and 4 only\n\n10. Which one of the following is NOT the purpose of the organization breakdown structure?\n\n(a) To provide a framework to summarize organization unit work performance\n\n(b) Do not tie the organizationl unit to cost control accounts\n\n(c) Identify organization units responsible for work packages\n\n(d) How the firm has organized to discharge work responsibility\n\n11. Phillip Kotler argues that the 4 Ps which represent the seller's thinking more than buyer's thinking can be translated into the 4 Cs. Match the following:\n\n<table>\n  <tr>\n    <th>4 Ps of Marketing Planning</th>\n    <th>4 Cs of Marketing Planning</th>\n  </tr>\n  <tr>\n    <td>A. Product</td>\n    <td>1. Customer communication</td>\n  </tr>\n  <tr>\n    <td>B. Price</td>\n    <td>2. Customer value</td>\n  </tr>\n  <tr>\n    <td>C. Place</td>\n    <td>3. Customer costs</td>\n  </tr>\n  <tr>\n    <td>D. Promotion</td>\n    <td>4. Customer convenience</td>\n  </tr>\n</table>\n\nSelect the correct matching using the code given below:\n\n<table>\n  <tr>\n    <th></th>\n    <th>A</th>\n    <th>B</th>\n    <th>C</th>\n    <th>D</th>\n  </tr>\n  <tr>\n    <td>(a)</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>(b)</td>\n    <td>2</td>\n    <td>3</td>\n    <td>1</td>\n    <td>4</td>\n  </tr>\n  <tr>\n    <td>(c)</td>\n    <td>1</td>\n    <td>4</td>\n    <td>3</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>(d)</td>\n    <td>1</td>\n    <td>4</td>\n    <td>2</td>\n    <td>3</td>\n  </tr>\n</table>\n\n12. The Boston Consulting Group matrix classifies business in four categories as \"STAR\", \"QUESTION MARK\", \"CASH COWS\". Which one of the following is the fourth one?\n\n(a) CATS\n\n(b) HORSES\n\n(c) DOGS\n\n(d) HENS",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 716,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+202,
+"?\n\n",
+0.897
+],
+[
+268,
+".\n\n",
+0.725
+],
+[
+777,
+"l",
+0.682
+],
+[
+1004,
+"'s",
+0.63
+],
+[
+1098,
+"<table",
+0.813
+],
+[
+1120,
+">",
+0.771
+],
+[
+1560,
+"<table",
+0.738
+],
+[
+1582,
+"></",
+0.838
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n9. From the following, which facilities are provided for units in the export processing zone?\n\n1. Developed plots/ready-buildings to suit project requirements.\n\n2. Second hand capital goods allowed to be exported.\n\n3. Foreign equity participation up to 100% permissible.\n\n4. Assured power supply, preferential power connection.\n\nSelect the correct answer using the code given below:\n\n(a) 1, 2 and 4 only\n\n(b) 1, 2 and 3 only\n\n(c) 1, 3 and 4 only\n\n(d) 2, 3 and 4 only\n\n10. Which one of the following is NOT the purpose of the organization breakdown structure?\n\n(a) To provide a framework to summarize organization unit work performance\n\n(b) Do not tie the organizationl unit to cost control accounts\n\n(c) Identify organization units responsible for work packages\n\n(d) How the firm has organized to discharge work responsibility\n\n11. Phillip Kotler argues that the 4 Ps which represent the seller's thinking more than buyer's thinking can be translated into the 4 Cs. Match the following:\n\n<table>\n  <tr>\n    <th>4 Ps of Marketing Planning</th>\n    <th>4 Cs of Marketing Planning</th>\n  </tr>\n  <tr>\n    <td>A. Product</td>\n    <td>1. Customer communication</td>\n  </tr>\n  <tr>\n    <td>B. Price</td>\n    <td>2. Customer value</td>\n  </tr>\n  <tr>\n    <td>C. Place</td>\n    <td>3. Customer costs</td>\n  </tr>\n  <tr>\n    <td>D. Promotion</td>\n    <td>4. Customer convenience</td>\n  </tr>\n</table>\n\nSelect the correct matching using the code given below:\n\n<table>\n  <tr>\n    <th></th>\n    <th>A</th>\n    <th>B</th>\n    <th>C</th>\n    <th>D</th>\n  </tr>\n  <tr>\n    <td>(a)</td>\n    <td>2</td>\n    <td>3</td>\n    <td>4</td>\n    <td>1</td>\n  </tr>\n  <tr>\n    <td>(b)</td>\n    <td>2</td>\n    <td>3</td>\n    <td>1</td>\n    <td>4</td>\n  </tr>\n  <tr>\n    <td>(c)</td>\n    <td>1</td>\n    <td>4</td>\n    <td>3</td>\n    <td>2</td>\n  </tr>\n  <tr>\n    <td>(d)</td>\n    <td>1</td>\n    <td>4</td>\n    <td>2</td>\n    <td>3</td>\n  </tr>\n</table>\n\n12. The Boston Consulting Group matrix classifies business in four categories as \"STAR\", \"QUESTION MARK\", \"CASH COWS\". Which one of the following is the fourth one?\n\n(a) CATS\n\n(b) HORSES\n\n(c) DOGS\n\n(d) HENS"
+}

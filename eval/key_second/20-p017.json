@@ -1,0 +1,117 @@
+{
+ "page": "20-p017",
+ "questions": [
+  {
+   "n": 47,
+   "before": "",
+   "text": "What is the ratio of the greatest value of $\\sin^2 x + 2$ (where $0 \\leq x \\leq \\frac{\\pi}{2}$) to its least value ?",
+   "options": {
+    "a": "2",
+    "b": "$\\frac{3}{2}$",
+    "c": "2",
+    "d": "$\\frac{1}{2}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 48,
+   "before": "",
+   "text": "If $A + B + C = \\pi$ ($A, B, C > 0$) and the angle $C$ is obtuse, then which of the following is/are correct ?\nI. $\\sin A \\cdot \\sin B < 1$\nII. $\\tan A \\cdot \\tan B > 1$\nSelect the answer using the code given below :",
+   "options": {
+    "a": "I only",
+    "b": "II only",
+    "c": "Both I and II",
+    "d": "Neither I nor II"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 49,
+   "before": "",
+   "text": "If $(\\cos 35^\\circ + \\cos 55^\\circ) = p$, then what is $\\sin 35^\\circ \\cdot \\cos 35^\\circ$ equal to ?",
+   "options": {
+    "a": "$\\frac{(1 - p^2)}{2}$",
+    "b": "$\\frac{(p^2 - 1)}{2}$",
+    "c": "$\\frac{(1 + p^2)}{2}$",
+    "d": "$\\frac{(p - 1)}{2}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 50,
+   "before": "",
+   "text": "If $p = \\sec \\theta + \\tan \\theta$ and $q = \\operatorname{cosec} \\theta - \\cot \\theta$, then what is $(p - q - pq)$ equal to ?",
+   "options": {
+    "a": "$-1$",
+    "b": "0",
+    "c": "1",
+    "d": "2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 51,
+   "before": "",
+   "text": "In a cyclic quadrilateral ABCD, $\\angle A = (4x + 3)^\\circ$, $\\angle B = (3y + 9)^\\circ$, $\\angle C = (4y - 3)^\\circ$, $\\angle D = (5x - 10)^\\circ$. What is $\\angle A + \\angle B$ equal to ?",
+   "options": {
+    "a": "$200^\\circ$",
+    "b": "$190^\\circ$",
+    "c": "$180^\\circ$",
+    "d": "$170^\\circ$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 52,
+   "before": "",
+   "text": "The area of a rhombus is 720 $cm^2$ and the sum of its diagonals is 98 cm. What is the perimeter of the rhombus ?",
+   "options": {
+    "a": "160 cm",
+    "b": "164 cm",
+    "c": "168 cm",
+    "d": "172 cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 53,
+   "before": "",
+   "text": "A chord of a circle makes an angle of $90^\\circ$ at the centre of the circle. If the area of the major segment is $k$ times the area of the minor segment, then what is the value of $k$ ?\n(Take $\\pi = \\frac{22}{7}$)",
+   "options": {
+    "a": "8",
+    "b": "9",
+    "c": "10",
+    "d": "11"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 54,
+   "before": "",
+   "text": "ABC is a triangle in which $(AB + BC)$ exceeds CA by 10 cm, $(BC + CA)$ exceeds AB by 8 cm and $(CA + AB)$ exceeds BC by 72 cm. What is the area of the triangle ?",
+   "options": {
+    "a": "196 $cm^2$",
+    "b": "180 $cm^2$",
+    "c": "172 $cm^2$",
+    "d": "160 $cm^2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

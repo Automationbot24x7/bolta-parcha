@@ -1,0 +1,16 @@
+{
+"text": "58. The wrapping-up of data and functions into a single unit is known as\n\n(a) encapsulation\n(b) abstraction\n(c) inheritance\n(d) polymorphism\n\n59. Which one of the following file operations is used with random access files to first position read/write pointer to a specific place in file so that the data can be read from, or written to that position?\n\n(a) Read\n(b) Write\n(c) Seek\n(d) Set attribute\n\n60. Which one of the following not only translates the code into machine language but also executes it?\n\n(a) Interpreter\n(b) Linker\n(c) Loader\n(d) Compiler\n\n61. The leakage current \\( I_{CEO} \\) from collector to emitter with the base lead open in common-emitter configuration is\n\n(a) \\( I_{CO}(1 + \\beta_{DC}) \\)\n(b) \\( I_{CO}(1 + \\alpha_{DC}) \\)\n(c) \\( I_{CO}(1 - \\beta_{DC}) \\)\n(d) \\( I_{CO}(1 - \\alpha_{DC}) \\)\n\nwhere, \\( I_{CO} \\) is leakage current from collector to base with the emitter open\n\n\\( \\alpha_{DC} \\) is DC current gain in common-base configuration\n\n\\( \\beta_{DC} \\) is DC current gain in common-emitter configuration\n\n62. Which one of the following represents the level of energy of the valence electrons of an atom bound under the effect of electromagnetic force between the electrons and nucleus?\n\n(a) VB\n(b) CB\n(c) \\( E_C \\)\n(d) EB\n\n63. Ripple is the variation of output voltage about DC which is\n\n(a) quite small in a half-rectified wave\n(b) same in a half-rectified wave\n(c) quite large in a half-rectified wave\n(d) same in a full-rectified wave",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 427,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+805,
+" +",
+0.609
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n58. The wrapping-up of data and functions into a single unit is known as\n\n(a) encapsulation\n(b) abstraction\n(c) inheritance\n(d) polymorphism\n\n59. Which one of the following file operations is used with random access files to first position read/write pointer to a specific place in file so that the data can be read from, or written to that position?\n\n(a) Read\n(b) Write\n(c) Seek\n(d) Set attribute\n\n60. Which one of the following not only translates the code into machine language but also executes it?\n\n(a) Interpreter\n(b) Linker\n(c) Loader\n(d) Compiler\n\n61. The leakage current \\( I_{CEO} \\) from collector to emitter with the base lead open in common-emitter configuration is\n\n(a) \\( I_{CO}(1 + \\beta_{DC}) \\)\n(b) \\( I_{CO}(1 + \\alpha_{DC}) \\)\n(c) \\( I_{CO}(1 - \\beta_{DC}) \\)\n(d) \\( I_{CO}(1 - \\alpha_{DC}) \\)\n\nwhere, \\( I_{CO} \\) is leakage current from collector to base with the emitter open\n\n\\( \\alpha_{DC} \\) is DC current gain in common-base configuration\n\n\\( \\beta_{DC} \\) is DC current gain in common-emitter configuration\n\n62. Which one of the following represents the level of energy of the valence electrons of an atom bound under the effect of electromagnetic force between the electrons and nucleus?\n\n(a) VB\n(b) CB\n(c) \\( E_C \\)\n(d) EB\n\n63. Ripple is the variation of output voltage about DC which is\n\n(a) quite small in a half-rectified wave\n(b) same in a half-rectified wave\n(c) quite large in a half-rectified wave\n(d) same in a full-rectified wave"
+}

@@ -1,0 +1,84 @@
+140. Consider the following statements
+rectifier circuits :
+1.
+2.
+The transformer needed the
+bridge rectifier over the full-wave
+rectifier is lighter in weight.
+The Peak Inverse (PIV) of
+each diode used in the
+rectifier is Vmax. whereas it is
+2 V for the fun -wave rectifier.
+Which of the above statements i•/a.re
+correct?
+(a) I only
+(b) 2 only
+(c) Both I and 2
+(d) Neither 1 nor 2
+141. Consider the following statements
+transistors :
+I. FETs are less temperature stable
+compared to BJTs.
+2. FET is a current-controlled device
+whereas BJT is a voltarcontroUed
+3. PET has zero offset at rro
+drain current. hence it makes an
+excellent signal chopper.
+Which of the above statements are not
+corect?
+(a) 1 and 2 only
+(b) and 3 only
+(c) 2 and 3 only
+(d) 1, 2 and 3
+142. Consider the ßlbwing statements
+biasing in transistors :
+1.
+2.
+The DC analysis for FET is
+simple as compared to BJT due
+the linear relatkmship
+input and output quantities.
+Fixed arrangement of
+has the that it uses a
+separate supply biasing.
+RSPV-T-TLEE/64A
+3.
+It is essential to establish an
+appropriate DC operating point
+the BIT, when it is ued as an
+Which Of the above Statements are
+(a) I and 2 only
+(b) I and 3 only
+2 and 3 onw
+(d) 1.2 and 3
+143. Consider the 6tbwing statement'
+re\u2014rding field-effect transistor :
+1. MOSFETs provide very low input
+impedance compared to JFET.
+2. A depletion-type MOSFET can be
+used t»th with Vos positive and
+i.e., enhancement and
+depletion mode. respectiveb•.
+3. FET should be biased in the
+in order to be
+used as an amplifier.
+Which Of the at»ve statements are
+(a) 1 and 2 only
+(b) I and 3 only
+(c) 2 and 3 only
+1.2 and 3
+144. What is the cutoff frequency of a first-
+order Iow-pass filter RI • I •2 kQ
+and q • O.02gF?
+331 kHz
+(b) 663 kHz
+(c) 796 kHz
+13-26 kHz
+148. If a 6-bit DAC has a step sir or 50 mV.
+then the full-raJe output voltage and
+are. respectively
+300mVand 3-174%
+(b) 3 V and
+3•1SVand 1687%
+(d) 6•30V and 3-174%
+P.T.O.

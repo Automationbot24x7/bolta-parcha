@@ -1,0 +1,45 @@
+58. The wrapping-up of data and functions 61. The leakage current Icgo from collector
+
+into a single unit is known as to emitter with the base lead open in
+common-emitter configuration is
+
+(a) encapsulation (@) Ic¢o(1+Bpc)
+(b) abstraction (b) Ico(1+%pe)
+(c) inheritance () Ico(t-Bpc)
+
+(A) Igo (1-ap¢)
+(a) polymorphism co Dc
+
+where, Ing is leakage current from
+collector to base with the emitter
+
+59. Which one of the following file operations open
+is used with random access files to first Ape is DC current gain in
+position read/write pointer to a specific common-base configuration
+place in file so that the data can be read Bpc is DC current gain in
+from, or written to that position? common-emitter configuration
+(a) Read 62. Which one of the following represents
+the level of energy of the valence
+(b) Write electrons of an atom bound under the
+effect of electromagnetic force between
+(c) Seek the electrons and nucleus?
+: (a) VB
+(a) Set attribute
+(b) CB
+60. Which one of the following not only (c) Ec
+translates the code into machine (d) EB
+
+language but also executes it?
+63. Ripple is the variation of output voltage
+
+(a) Interpreter about DC which is
+
+(a) quite small in a half-rectified wave
+
+(b) Linker
+
+(b) same in a half-rectified wave
+fh : Lander (c) quite large in a half-rectified wave
+(da) Compiler (da) same in a full-rectified wave
+
+ASNP-T-ELEN/59A 12

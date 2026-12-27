@@ -1,0 +1,66 @@
+65. Let O be the centre of a circle. Let the
+chords AB z IO cm and CD = 24 cm be
+two parallel chords of the circle. The
+two chords are on opposite side of the
+centre and the distance between them
+is 17 cm. Let P be the midpoint of AB
+and Q be the midpoint of CD. Further,
+the points O and A, the points O and C,
+the points A and C are joined. Which
+of the statements given below is/are
+correct ?
+I. Area of triangle OAP is equal to
+area of triangle OCQ.
+II. Area of triangle OAC is equal to
+102 crn2.
+Select the answer using the code given
+below :
+(a) I only
+(b) II only
+(c) Both I and II
+(d) Neither J nor II
+66. A metallic sheet of rectangular shape is
+48 cm x 36 cm. From each comer a
+square of side x cm is cut off and an
+open box is made of the remaining
+sheet. If the box holds 5-12 litre of
+water, then what is the value of x ?
+(a) 6 cm
+(b) 7-5 cm
+(c) S cm
+(d) cm
+67. Two triangles ABC right-angled at A
+and DBC right-angled at D are drawn
+such that AC and DB intersect at P.
+If AP=x, pc=y and
+what is (AC + BD) equal to ?
+(XY+ yz + zx)
+z
+(b) (XY+yz+A+z2)
+z
+(xy + yz + zx + y2)
+(xy + yz + zx + x2)
+(d)
+x
+68. In a triangle ABC, AB = 18 cm, BC
+69.
+22 cm and AC = 15 cm. The bisector of
+ZBAC intersects BC at D. What is
+(BD x DC) equal to ?
+(a) 121 cm2
+(b) 120 cm2
+(c) 117 cm2
+(d) 96 cm2
+The volume of a cube is 8cm3 and
+is equal to the volume of a cuboid
+of length x, breadth y and height z,
+where x, y and z are natural numbers
+(x > y > z). Let n be the number of
+such cuboids with different dimen-
+sions. What is the value of n ?
+(a)
+(d)
+1
+More than 3
+27
+A - KPRS-T-MTE

@@ -1,0 +1,33 @@
+{
+ "page": "06-p025",
+ "questions": [
+  {
+   "n": 51,
+   "before": "Directions for the following 3 (three) items :\nRead the following three passages and answer the items that follow the passages. Your answers to these items should be based on the passages only.\nPassage\u20141\nWhen an international team of scientists pumped a carbon dioxide and water mix into underground basalt rocks, basic chemistry took over. The acidic mixture dissolved rocks' calcium and magnesium and formed limestone. Basically carbon dioxide is converted into stone, exclaimed the scientists.",
+   "text": "Which one of the following statements best reflects the most logical, rational and practical suggestion implied by the passage?",
+   "options": {
+    "a": "It is a cheap and practical method to produce limestone at commercial level for building purposes.",
+    "b": "This can be used as one of the methods of carbon sequestration.",
+    "c": "Basalt rock can be made a good source of calcium and magnesium minerals by this method.",
+    "d": "Good rock-dissolving acid can be produced by mixing carbon dioxide and water."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 52,
+   "before": "Passage\u20142\nGeographers analyzed 175 satellite images of ocean colour, which is an indicator of phytoplankton productivity at the ocean's surface, and found that giant icebergs are responsible for storing up to 20 percent of carbon in the Southern Ocean. The researchers discovered that melting water from giant icebergs which contains iron and other nutrients, supports hitherto unexpectedly high levels of phytoplankton growth.",
+   "text": "Based on the above passage, the following assumptions have been made :\n1. Giant icebergs have a bearing on primary productivity and food chains of the Southern Ocean.\n2. Melting of giant icebergs can produce climate change effects and impact world fisheries.\nWhich of the assumptions given above is/are valid?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

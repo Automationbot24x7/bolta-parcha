@@ -1,0 +1,61 @@
+{
+ "page": "31-p004",
+ "questions": [
+  {
+   "n": 9,
+   "before": "",
+   "text": "From the following, which facilities are provided for units in the export processing zone ?\n1. Developed plots/ready-buildings to suit project requirements.\n2. Second hand capital goods allowed to be exported.\n3. Foreign equity participation up to 100% permissible.\n4. Assured power supply, preferential power connection.\nSelect the correct answer using the code given below :",
+   "options": {
+    "a": "1, 2 and 4 only",
+    "b": "1, 2 and 3 only",
+    "c": "1, 3 and 4 only",
+    "d": "2, 3 and 4 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 10,
+   "before": "",
+   "text": "Which one of the following is NOT the purpose of the organization breakdown structure ?",
+   "options": {
+    "a": "To provide a framework to summarize organization unit work performance",
+    "b": "Do not tie the organizationl unit to cost control accounts",
+    "c": "Identify organization units responsible for work packages",
+    "d": "How the firm has organized to discharge work responsibility"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 11,
+   "before": "",
+   "text": "Phillip Kotler argues that the 4 Ps which represent the seller's thinking more than buyer's thinking can be translated into the 4 Cs. Match the following :\n4 Ps of Marketing Planning | 4 Cs of Marketing Planning\nA. Product | 1. Customer communication\nB. Price | 2. Customer value\nC. Place | 3. Customer costs\nD. Promotion | 4. Customer convenience\nSelect the correct matching using the code given below :",
+   "options": {
+    "a": "2 3 4 1",
+    "b": "2 3 1 4",
+    "c": "1 4 3 2",
+    "d": "1 4 2 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 12,
+   "before": "",
+   "text": "The Boston Consulting Group matrix classifies business in four categories as \"STAR\", \"QUESTION MARK\", \"CASH COWS\". Which one of the following is the fourth one ?",
+   "options": {
+    "a": "CATS",
+    "b": "HORSES",
+    "c": "DOGS",
+    "d": "HENS"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

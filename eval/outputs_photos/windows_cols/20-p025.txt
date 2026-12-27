@@ -1,0 +1,94 @@
+65.
+66.
+A Question is given followed by two
+Statements I and II. Consider the Question
+and the Statements and mark the correct
+option.
+Question : ABC is a triangle inscribed in a
+semi-circle such that AC coincides with the
+diameter of the semi-circle. Let P be any point
+on the arc of the semi-circle. What is
+AP2 + cp2 + AC2 equal to ?
+Statement I : The radius of the circle is
+5 cm.
+Statement II : AB = 6 cm and BC = 8 cm.
+Which one of the following is correct in respect
+of the above Question and Statements ?
+(a)
+(b)
+(c)
+The Question can be answered by using
+one of the Statements alone, but cannot
+be answered using the other Statement
+alone.
+The Question can be answered by using
+either Statement alone.
+The Question can be answered by using
+both the Statements together, but
+cannot be answered using either
+Statement alone.
+The Question can be answered even
+without using both the Statements.
+A thin metallic sheet, 1•92 rn2 in area, is cut
+into two equal pieces. One piece is used to
+make a hollow cube of volume P (in rn3) and
+the other is used to make a hollow cuboid of
+volume Q (in tn3) with dimensions in the ratio
+4 : 2 : I. If no sheet is wasted, which one of the
+following is correct ?
+(a)
+(d)
+343Q2 = 216P2
+343Q2 = 225P2
+49Q2 = 64P2
+49Q2 = 25P2
+BFVS-T-TME
+(25.
+$7. ABC is a triangle such that ABC = 1200. If
+BD is the bisector of Z B that meets AC at D,
+then what is the ratio of the area of A ABD to
+the area of CBD ?
+(a) AB:BC
+(b) BC:AB
+(c) AB2:BC2
+Consider the following statements :
+I.
+II.
+The areas of two similar triangles are in
+the ratio of the squares of the
+corresponding medians.
+The areas of two similar triangles are in
+the ratio of the squares of the
+corresponding heights.
+69.
+70.
+A)
+Which of the statements given above Ware
+correct ?
+(a) I only
+(b) II only
+(c) Both I and II
+(d) Neither I nor II
+If two similar scalene triangles ABC and PQR
+have the same area, then which of the
+following statements Ware correct ?
+I. Both the triangles are congruent.
+II. Both the triangles have equal
+perimeters.
+Select the answer using the code given below :
+(a) I only
+(b) Ilonly
+(c) Both I and II
+(d) Neither I nor II
+In a triangle ABC, AB 8 cm and D and E are
+points on AB and AC respectively such that
+DE is parallel to BC. If BC = 5DE, then what
+is AD x BD equal to ?
+(a)
+(b)
+(c)
+(d)
+IO cm2
+10-24 cm2
+IO•56cm2
+12 cm2

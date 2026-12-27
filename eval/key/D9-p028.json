@@ -1,0 +1,75 @@
+{
+ "page": "D9-p028",
+ "questions": [
+  {
+   "n": 110,
+   "before": "",
+   "text": "A plate, 75 mm wide and 10 mm thick, is joined with another steel plate by means of single transverse and double parallel fillet welds as shown in the figure. The joint is subjected to a maximum tensile force of 55 kN. The permissible tensile and shear stresses in the weld material are 70 $N/mm^2$ and 50 $N/mm^2$ respectively. What is the required length of each parallel fillet weld after adding 15 mm for starting and stopping of the weld run?\n[figure]",
+   "options": {
+    "a": "40.29 mm",
+    "b": "55.83 mm",
+    "c": "50.74 mm",
+    "d": "60.16 mm"
+   },
+   "figure": "Plan view of a narrow plate lying on a wider plate whose top and bottom edges are drawn as wavy break lines. Thick black lines mark the weld along the left end of the narrow plate, whose width is marked 75, and along its upper and lower edges, whose welded length is marked $l$. An arrow marked $P$ pulls the wide plate to the left and an arrow marked $P$ pulls the narrow plate to the right along a dash-dot centre line.",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 111,
+   "before": "",
+   "text": "A cylindrical pressure vessel with 1 m inner diameter is subjected to internal steam pressure of 1.5 MPa. The thickness of the plate is 14 mm and the diameter of rivets is 23 mm. The permissible stress for the cylinder plate and the rivets in shear is 60 $N/mm^2$. Find the total number of rivets.",
+   "options": {
+    "a": "23",
+    "b": "37",
+    "c": "48",
+    "d": "51"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 112,
+   "before": "",
+   "text": "Consider the following statements regarding bolt of uniform strength :\n1. Resilience is defined as the ability of the material to absorb energy when deformed elastically and to release this energy when unloaded.\n2. The shock-absorbing capacity of bolt can be decreased if the shank of bolt is turned down to a diameter equal to the root diameter of threads.\n3. The resilience of the bolt can also be increased by increasing its length.\nWhich of the above statements are correct?",
+   "options": {
+    "a": "1 and 2 only",
+    "b": "2 and 3 only",
+    "c": "1 and 3 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 113,
+   "before": "",
+   "text": "What is 'addendum' of a gear tooth?",
+   "options": {
+    "a": "The radial distance between pitch and dedendum circle",
+    "b": "The height of the tooth above the pitch circle",
+    "c": "The width of the tooth space at the pitch circle",
+    "d": "The size of the gear tooth's fillet radius"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 114,
+   "before": "",
+   "text": "What is the resulting mobility $m$ of a planar $n$-link mechanism, when we use $j_1$ to denote the number of single-degree-of-freedom pairs and $j_2$ for the number of two-degree-of-freedom pairs?",
+   "options": {
+    "a": "$3(n-1) - 2j_1 - j_2$",
+    "b": "$3(n-1) - j_1 - 2j_2$",
+    "c": "$3(n-2) - 2j_1 - j_2$",
+    "d": "$3(n-2) - j_1 - 2j_2$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+"text": "26. than interpreting it  combating poverty continues\n\nP        Q\nunderstanding poverty is more important  to elude humanity because\n\nR        S\n\n(a) QSRP\n(b) PRSQ\n(c) SRQP\n(d) RSPQ\n\n27. the National Education Policy-2020 envisages  and pedagogy in schools and colleges\n\nP        Q\nfollowing the liberal approach  a restructuring of existing curriculum\n\nR        S\n\n(a) SRQP\n(b) PQRS\n(c) RPSQ\n(d) RQSP\n\n28. the Amazon Basin in the central north  America's physiography is\n\nP        Q\nin the west and  dominated by the Andes Mountains\n\nR        S\n\n(a) RSPQ\n(b) SPRQ\n(c) QSRP\n(d) PQRS\n\n29. encompassing a great many  has been eclectic\n\nP        Q\nhistorically and culturally Indian society  differences and contradictions\n\nR        S\n\n(a) RQPS\n(b) RSQP\n(c) PQRS\n(d) PQSR\n\n30. systems of India and is considered  the Siddha system is\n\nP        Q\nto be a form of age-old experiential wisdom  one of the ancient comprehensive medical\n\nR        S\n\n(a) RPSQ\n(b) QSPR\n(c) PSQR\n(d) PRSQ",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 327,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+165,
+"P",
+0.372
+],
+[
+244,
+"R",
+0.759
+],
+[
+259,
+" Q",
+0.658
+],
+[
+1087,
+"<|im_end|>",
+0.853
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n26. than interpreting it  combating poverty continues\n\nP        Q\nunderstanding poverty is more important  to elude humanity because\n\nR        S\n\n(a) QSRP\n(b) PRSQ\n(c) SRQP\n(d) RSPQ\n\n27. the National Education Policy-2020 envisages  and pedagogy in schools and colleges\n\nP        Q\nfollowing the liberal approach  a restructuring of existing curriculum\n\nR        S\n\n(a) SRQP\n(b) PQRS\n(c) RPSQ\n(d) RQSP\n\n28. the Amazon Basin in the central north  America's physiography is\n\nP        Q\nin the west and  dominated by the Andes Mountains\n\nR        S\n\n(a) RSPQ\n(b) SPRQ\n(c) QSRP\n(d) PQRS\n\n29. encompassing a great many  has been eclectic\n\nP        Q\nhistorically and culturally Indian society  differences and contradictions\n\nR        S\n\n(a) RQPS\n(b) RSQP\n(c) PQRS\n(d) PQSR\n\n30. systems of India and is considered  the Siddha system is\n\nP        Q\nto be a form of age-old experiential wisdom  one of the ancient comprehensive medical\n\nR        S\n\n(a) RPSQ\n(b) QSPR\n(c) PSQR\n(d) PRSQ"
+}

@@ -1,0 +1,89 @@
+{
+ "page": "19-p019",
+ "questions": [
+  {
+   "n": 54,
+   "before": "",
+   "text": "If $\\tan 6\\theta = \\cot 2\\theta$, where $0 < 6\\theta < \\frac{\\pi}{2}$, then what is the value of $\\sec 4\\theta$ ?",
+   "options": {
+    "a": "$\\sqrt{2}$",
+    "b": "2",
+    "c": "$\\frac{2}{\\sqrt{3}}$",
+    "d": "$\\frac{4}{3}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 55,
+   "before": "",
+   "text": "A tree of height 15 m is broken by wind in such a way that its top touches the ground and makes an angle $30^\\circ$ with the ground. What is the height from the ground to the point where tree is broken ?",
+   "options": {
+    "a": "10 m",
+    "b": "7 m",
+    "c": "5 m",
+    "d": "3 m"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 56,
+   "before": "",
+   "text": "On a plane area there are two vertical towers separated by 100 feet apart. The shorter tower is 40 feet tall. A pole of length 6 feet stands on the line joining the base of two towers so that the tip of the towers and tip of the pole are also on the same line. If the distance of the pole from the shorter tower is 75 feet, then what is the height of the taller tower (approximately) ?",
+   "options": {
+    "a": "85 feet",
+    "b": "110 feet",
+    "c": "125 feet",
+    "d": "140 feet"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 57,
+   "before": "",
+   "text": "The angles of elevation of the top of a tower from two points at distances $p$ and $q$ from the base and on the same straight line are $27^\\circ$ and $63^\\circ$ respectively. What is the height of the tower ?",
+   "options": {
+    "a": "$pq$",
+    "b": "$\\sqrt{pq}$",
+    "c": "$\\frac{pq}{2}$",
+    "d": "$\\frac{\\sqrt{pq}}{2}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 58,
+   "before": "",
+   "text": "What is the value of\n$\\sin^2 6^\\circ+\\sin^2 12^\\circ+\\sin^2 18^\\circ+\\ldots+\\sin^2 84^\\circ+\\sin^2 90^\\circ$ ?",
+   "options": {
+    "a": "1",
+    "b": "2",
+    "c": "4",
+    "d": "8"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 59,
+   "before": "",
+   "text": "What is $\\frac{\\cos\\theta}{1+\\sin\\theta}+\\frac{1}{\\cot\\theta}$ equal to ?",
+   "options": {
+    "a": "$\\operatorname{cosec}\\theta$",
+    "b": "$\\sec\\theta$",
+    "c": "$\\sec\\theta+\\operatorname{cosec}\\theta$",
+    "d": "$\\operatorname{cosec}\\theta-\\cot\\theta$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+47. What is the ratio of the greatest value of
+sin? x + 2 (where 0<x< : ) to its least value ?
+(ayer 2
+3
+b be
+(b) 9
+(c) 2
+1
+d =
+(d) 5
+48. IfA+B+C=7(A,B, C > 0) and the angle C
+is obtuse, then which of the following is/are
+correct ?
+I. sinA.sinB<1
+Il. tanA.tanB>1
+Select the answer using the code given below :
+(a) Ionly
+(b) ILonly
+(c) BothI and II
+(d) Neither I nor II
+49. If (cos 35° + cos55°) = p, then what is
+sin 35°. cos 35° equal to ?
+Gp")
+(a) 5
+(p? \u20141)
+b SESS
+(b) 9
+(1 +p”)
+(c) 5
+(p-1)
+d See
+(d) 3
+50. If p = sec 80 + tan 9 and q = cosec 0 \u2014 cot 0,
+then what is (p \u2014 q \u2014 pq) equal to ?
+(a) -1l
+®)2=0
+CO)
+(d) 2
+BFVS-T-TME
+
+51.
+
+52.
+
+53.
+
+54.
+
+(17\u2014B)
+
+In a cyclic quadrilateral ABCD,
+ZA=(4x + 3)°, Z B= (8y + 9)°,
+
+ZC = (4y \u2014 3)°, Z D = (5x \u2014 10)°. What is
+ZA+ ZB equal to?
+
+(a) 200°
+ib): 190°
+(ey Te
+(d) 170°
+
+The area of a rhombus is 720 cm? and the
+sum of its diagonals is 98 cm. What is the
+
+perimeter of the rhombus ?
+
+(a) 160cm
+(b) 164cm
+(c) 168cm
+(d) 172cm
+
+A chord of a circle makes an angle of 90° at
+the centre of the circle. If the area of the
+major segment is k times the area of the
+
+minor segment, then what is the value of k ?
+
+(Take nt = =
+
+(a)
+
+we 9
+fe ~ 10
+wm ll
+
+ABC is a triangle in which (AB + BC) exceeds
+CA by 10 cm, (BC +CA) exceeds AB by
+8 cm and (CA + AB) exceeds BC by 72 cm.
+What is the area of the triangle ?
+
+(a) 196 cm?
+(b) 180 cm?
+(c) 172 cm?
+(d) 160 cm?

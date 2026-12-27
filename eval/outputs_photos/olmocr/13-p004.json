@@ -1,0 +1,61 @@
+{
+"text": "Selecting Words\n\nDirections: In the following passage, at certain points you are given a choice of four words marked (a), (b), (c) and (d), one of which fits the meaning of the passage. Choose the best word out of the four. Mark the letter, viz., (a), (b), (c) or (d), relating to this word on your Answer Sheet. Examples K and L have been solved for you.\n\nK\nThe (a) boy was in the school in Shimla.\n(b) horse\n(c) dog\n(d) cow\n\nL\n(a) She was homesick.\n(b) It\n(c) He\n(d) Her\n\nExplanation: Out of the list given in item K, only, 'boy' is the correct answer because usually, a boy, and not a horse, a dog or a cow, attends school. So '(a)' is to be marked on the Answer Sheet for item K. A boy is usually referred to as 'he', so for item L, '(c)' is the correct answer. Notice that to solve the first item K you have to read the rest of the sentence and then see what fits best.\n\nPassage\n\nAfter this incident I went to Nainital, and returned after nearly a month. I had\n\n21.\n(a) hardly\n(b) barely\n(c) merely\n(d) rarely\n\n22.\ntaken (a) out my clothes when I saw Gangu standing\n(b) away\n(c) off\n(d) on\n\n23.\n(a) by\n(b) near\n(c) with\n(d) at\n\n24.\na new baby. He was (a) jumping with joy. Even Nanda\n(b) bursting\n(c) dancing\n(d) singing\n\n25.\n(a) could not have\n(b) would\n(c) should\n(d) ought\n\n26.\n(a) experimented\n(b) shown\n(c) felt\n(d) heard\n\n27.\nsuch joy (a) at getting Krishna.\n(b) in\n(c) on\n(d) into\n\n28.\nHis face had the same (a) light that (a) comes\n(b) glow (b) appears\n(c) sense (c) rises\n(d) hope (d) shows\n\n29.\non the face of a (a) starved man after a full meal.\n(b) starving\n(c) hungry\n(d) satisfied",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 533,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+472,
+" (",
+0.82
+],
+[
+739,
+" '(",
+0.716
+],
+[
+1079,
+".\n",
+0.629
+],
+[
+1126,
+"2",
+0.613
+],
+[
+1128,
+".\n",
+0.886
+],
+[
+1143,
+" my",
+0.671
+],
+[
+1443,
+"2",
+0.648
+],
+[
+1544,
+" (",
+0.793
+],
+[
+1620,
+"on",
+0.384
+],
+[
+1636,
+" (",
+0.732
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\nSelecting Words\n\nDirections: In the following passage, at certain points you are given a choice of four words marked (a), (b), (c) and (d), one of which fits the meaning of the passage. Choose the best word out of the four. Mark the letter, viz., (a), (b), (c) or (d), relating to this word on your Answer Sheet. Examples K and L have been solved for you.\n\nK\nThe (a) boy was in the school in Shimla.\n(b) horse\n(c) dog\n(d) cow\n\nL\n(a) She was homesick.\n(b) It\n(c) He\n(d) Her\n\nExplanation: Out of the list given in item K, only, 'boy' is the correct answer because usually, a boy, and not a horse, a dog or a cow, attends school. So '(a)' is to be marked on the Answer Sheet for item K. A boy is usually referred to as 'he', so for item L, '(c)' is the correct answer. Notice that to solve the first item K you have to read the rest of the sentence and then see what fits best.\n\nPassage\n\nAfter this incident I went to Nainital, and returned after nearly a month. I had\n\n21.\n(a) hardly\n(b) barely\n(c) merely\n(d) rarely\n\n22.\ntaken (a) out my clothes when I saw Gangu standing\n(b) away\n(c) off\n(d) on\n\n23.\n(a) by\n(b) near\n(c) with\n(d) at\n\n24.\na new baby. He was (a) jumping with joy. Even Nanda\n(b) bursting\n(c) dancing\n(d) singing\n\n25.\n(a) could not have\n(b) would\n(c) should\n(d) ought\n\n26.\n(a) experimented\n(b) shown\n(c) felt\n(d) heard\n\n27.\nsuch joy (a) at getting Krishna.\n(b) in\n(c) on\n(d) into\n\n28.\nHis face had the same (a) light that (a) comes\n(b) glow (b) appears\n(c) sense (c) rises\n(d) hope (d) shows\n\n29.\non the face of a (a) starved man after a full meal.\n(b) starving\n(c) hungry\n(d) satisfied"
+}

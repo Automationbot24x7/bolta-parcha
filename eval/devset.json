@@ -1,0 +1,208 @@
+{
+ "papers": [
+  {
+   "id": "D1",
+   "file": "csp26_gs1.pdf",
+   "pages": 56,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 11,
+     "hi": 10
+    }
+   ],
+   "sha256": "d97caf47ee36f15ecb052e575b349f07483f3a7fa7db80680fa9650a5c9cac33",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
+   "exam": "Civil Services (Preliminary) Examination, 2026",
+   "title": "General Studies Paper - I",
+   "year": "2026",
+   "group": "Civil Services prelims, general studies"
+  },
+  {
+   "id": "D2",
+   "file": "csp26_gs2.pdf",
+   "pages": 48,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 9,
+     "hi": 8
+    },
+    {
+     "en": 25,
+     "hi": 24
+    }
+   ],
+   "sha256": "a89deb777b6a97cd16b9eb184a0659eb582bec5f9ce891f9e056b62b3adfd3ae",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-II_25052026.pdf",
+   "exam": "Civil Services (Preliminary) Examination, 2026",
+   "title": "General Studies Paper - II",
+   "year": "2026",
+   "group": "Civil Services prelims, aptitude (CSAT)"
+  },
+  {
+   "id": "D3",
+   "file": "nda26_math.pdf",
+   "pages": 48,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 11,
+     "hi": 10
+    },
+    {
+     "en": 35,
+     "hi": 34
+    },
+    {
+     "en": 37,
+     "hi": 36
+    }
+   ],
+   "sha256": "841b62c2447e4058b64f1fe6e3f6d7ab4f90dba0eb94706f04f70f53d87cab37",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-NDA-NA-I-26-MATHEMATICS-130426.pdf",
+   "exam": "National Defence Academy and Naval Academy Examination (I), 2026",
+   "title": "Mathematics",
+   "year": "2026",
+   "group": "NDA, mathematics"
+  },
+  {
+   "id": "D4",
+   "file": "QP-NDA-NA-I-26-GENERAL-ABILITY-TEST-130426.pdf",
+   "pages": 48,
+   "scripts": "heeee.ehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 5,
+     "hi": null
+    },
+    {
+     "en": 17,
+     "hi": 16
+    }
+   ],
+   "sha256": "1cbcd118d94cf5068d8e060a49b9e17609b4c2e533eaeaa245da69b6883bc930",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-NDA-NA-I-26-GENERAL-ABILITY-TEST-130426.pdf",
+   "exam": "National Defence Academy and Naval Academy Examination (I), 2026",
+   "title": "General Ability Test",
+   "year": "2026",
+   "group": "NDA, general ability"
+  },
+  {
+   "id": "D5",
+   "file": "QP-CDS-I-26-ELEMENTARY-MATHEMATICS-130426.pdf",
+   "pages": 48,
+   "scripts": ".hehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 15,
+     "hi": 14
+    },
+    {
+     "en": 27,
+     "hi": 26
+    }
+   ],
+   "sha256": "ff73f9185d1eb7d4da64e67f0c4f6ed77ce07298994ab260ee7dcea747a5d9fb",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-ELEMENTARY-MATHEMATICS-130426.pdf",
+   "exam": "Combined Defence Services Examination (I), 2026",
+   "title": "Elementary Mathematics",
+   "year": "2026",
+   "group": "CDS, elementary mathematics"
+  },
+  {
+   "id": "D6",
+   "file": "QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+   "pages": 48,
+   "scripts": ".hehehehehehehehehehehehehehehehehehehehehe....m",
+   "drawn": [
+    {
+     "en": 27,
+     "hi": 26
+    }
+   ],
+   "sha256": "6671f97485021a43c6d1e194cd02663e873b4aacf989a7478d9d43faa6723628",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-GENERAL-KNOWLEDGE-130426.pdf",
+   "exam": "Combined Defence Services Examination (I), 2026",
+   "title": "General Knowledge",
+   "year": "2026",
+   "group": "CDS, general knowledge"
+  },
+  {
+   "id": "D7",
+   "file": "QP-CDS-I-26-ENGLISH-130426.pdf",
+   "pages": 24,
+   "scripts": "meeee.eeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 5,
+     "hi": null
+    }
+   ],
+   "sha256": "448a3c97245b5c9a2b84bf6ccf118aea295726460d96ca3512c8dd90ab294d51",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CDS-I-26-ENGLISH-130426.pdf",
+   "exam": "Combined Defence Services Examination (I), 2026",
+   "title": "English",
+   "year": "2026",
+   "group": "CDS, English"
+  },
+  {
+   "id": "D8",
+   "file": "QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf",
+   "pages": 56,
+   "scripts": "hhehehehehehehehehehehehehehehehehehehehehehehehehe....e",
+   "drawn": [
+    {
+     "en": 15,
+     "hi": 14
+    }
+   ],
+   "sha256": "2478df52bdb36379b504dea4c3f343c4799fad22a6534775115b14a4592cbeff",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/QP-CAPF-Exam-2026-GENERAL-ABILITY-AND-INTELLIGENCE-200726.pdf",
+   "exam": "Central Armed Police Forces (ACs) Examination, 2026",
+   "title": "General Ability and Intelligence",
+   "year": "2026",
+   "group": "CAPF, general ability and intelligence"
+  },
+  {
+   "id": "D9",
+   "file": "paper-ii-mechanical-engineering-1-1.pdf",
+   "pages": 40,
+   "scripts": "meeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 28,
+     "hi": null
+    }
+   ],
+   "sha256": "85c776fec44c654bf831dbc8371754562dcf570baaaf8de7ad2e060231e6a901",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-ii-mechanical-engineering-1-1.pdf",
+   "exam": "Engineering Services (Preliminary) Examination, 2025",
+   "title": "Paper - II Mechanical Engineering",
+   "year": "2025",
+   "group": "Engineering Services prelims, engineering"
+  },
+  {
+   "id": "D10",
+   "file": "paper-ii-electronics-and-telecommunication-engineering.pdf",
+   "pages": 40,
+   "scripts": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee....",
+   "drawn": [
+    {
+     "en": 3,
+     "hi": null
+    },
+    {
+     "en": 35,
+     "hi": null
+    }
+   ],
+   "sha256": "a888a98e6cd8db7fe1b1a66876734dacc7042f8ce01209133b0952c4d2cd8eff",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/paper-ii-electronics-and-telecommunication-engineering.pdf",
+   "exam": "Engineering Services (Preliminary) Examination, 2026",
+   "title": "Paper - II Electronics and Telecommunication Engineering",
+   "year": "2026",
+   "group": "Engineering Services prelims, engineering"
+  }
+ ]
+}

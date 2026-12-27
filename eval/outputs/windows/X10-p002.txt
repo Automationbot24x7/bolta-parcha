@@ -1,0 +1,83 @@
+SECTION\u2014A
+Obtain the expressions for survival function and hazard rates for Weibull and
+1.
+2.
+(a)
+(b)
+(c)
+(d)
+(e)
+(a)
+Rayleigh distributions.
+Explain the following terms used in acceptance sampling
+(i) Average Sample Number (ASN)
+(ii) Operating Characteristic Curve
+Explain a double sampling inspection plan for attributes.
+(i) Show that a dual of a dual problem is primal.
+(ii) Construct the dual of the following problem
+Maximize Z = 4x1 + 2x2
+subject to the constraints
+-2X2 22
++2X2 = 8
+x1 \u2014x2 S 10
+x1 20, x2 unrestricted
+8
+4+4=8
+8
+8
+Two companies A and B are competing for the same product. Their different
+strategies are given in the following payoff matrix
+Company B
+2
+-3
+Company A
+-2
+5
+3
+-1
+Solve the above game graphically. What are the best strategies for both the
+companies? Also find out the value of the game.
+A machine was set to deliver packets of a given weight. Ten samples of size 5
+each were recorded. The relevant data are given below
+8
+Sample No.
+Mean (R)
+Range (R)
+1
+18
+12
+2
+17
+7
+3
+15
+4
+4
+18
+9
+5
+17
+8
+6
+14
+7
+7
+18
+12
+8
+15
+4
+9
+17
+11
+10
+16
+5
+Calculate the central line and control limits
+and then comment on the state of control.
+5 items, A2 -0-577, D3 -O, D4 =2-114.
+for the mean and range charts,
+Given that for subgroup of size
+15
+ARTV-B-STSC/50
+2

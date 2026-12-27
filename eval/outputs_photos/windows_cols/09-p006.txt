@@ -1,0 +1,62 @@
+Consider the information given below
+answer the two items (02) that follow :
+In a class, 54 students are good in Hindi only,
+63 students are good in Mathematics only and
+41 students are good in English only.
+are 18 students who are good in both Hindi
+and Mathematics. IO students are good in
+three subjects.
+What is the number of students who are good
+in either Hindi or Mathematics but not in
+English ?
+13.
+14.
+15.
+(a)
+(C)
+(d)
+99
+107
+125
+130
+What is the number of students who are good
+in Hindi and Mathematics but not in English ?
+(a)
+(b)
+(c)
+18
+12
+10
+8
+If a and ß are different complex numbers with
+= I, then what is
+equal to ?
+I-aß
+lßl
+2
+1
+(d)
+SRCY-S-ADN
+(6-
+(a)
+(b)
+(c)
+.7.
+The equation | 1 \u2014 x I + x2 5 has
+What is NOOO + ii001 + i1002 + ilooa equal to
+a rational root and an irrational root
+two rational roots
+two irrational roots
+no real roots
+The binary number expression of the decimal
+number 31 is
+(b)
+(d)
+10111
+11011
+8.
+(where i ) ?
+(a)
+(d)
+-i
+1

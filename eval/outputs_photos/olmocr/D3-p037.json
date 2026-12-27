@@ -1,0 +1,51 @@
+{
+"text": "100. If \\( q(x) = f \\circ g(x) \\), then which of the following statements is/are correct?\n\nI. \\( q(x) \\) is continuous at \\( x = 0 \\).\nII. \\( q(x) \\) is differentiable at \\( x = 0 \\).\n\nSelect the answer using the code given below:\n(a) I only\n(b) II only\n(c) Both I and II\n(d) Neither I nor II\n\nFor the next five (05) items that follow:\nA 4-digit number is selected at random formed by using the digits 0, 1, 2, 3 and 4 (where repetition of digits is not allowed).\n\n101. What is the probability that the number selected is divisible by 2?\n\n(a) \\( \\frac{5}{8} \\)\n(b) \\( \\frac{3}{8} \\)\n(c) \\( \\frac{1}{8} \\)\n(d) \\( \\frac{5}{24} \\)\n\n102. What is the probability that the number selected is divisible by 3?\n\n(a) \\( \\frac{9}{28} \\)\n(b) \\( \\frac{3}{8} \\)\n(c) \\( \\frac{3}{16} \\)\n(d) \\( \\frac{8}{25} \\)\n\n103. What is the probability that the number selected is divisible by 4?\n\n(a) \\( \\frac{1}{2} \\)\n(b) \\( \\frac{7}{16} \\)\n(c) \\( \\frac{9}{16} \\)\n(d) \\( \\frac{5}{16} \\)\n\n104. What is the probability that the number selected is divisible by 6?\n\n(a) \\( \\frac{7}{48} \\)\n(b) \\( \\frac{2}{3} \\)\n(c) \\( \\frac{1}{4} \\)\n(d) \\( \\frac{3}{8} \\)",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 451,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+198,
+"?\n\n",
+0.724
+],
+[
+242,
+").\n",
+0.629
+],
+[
+339,
+":\n",
+0.53
+],
+[
+404,
+"For",
+0.598
+],
+[
+416,
+" five",
+0.685
+],
+[
+444,
+":\n",
+0.511
+],
+[
+646,
+"?\n\n",
+0.526
+],
+[
+834,
+")\n",
+0.587
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n100. If \\( q(x) = f \\circ g(x) \\), then which of the following statements is/are correct?\n\nI. \\( q(x) \\) is continuous at \\( x = 0 \\).\nII. \\( q(x) \\) is differentiable at \\( x = 0 \\).\n\nSelect the answer using the code given below:\n(a) I only\n(b) II only\n(c) Both I and II\n(d) Neither I nor II\n\nFor the next five (05) items that follow:\nA 4-digit number is selected at random formed by using the digits 0, 1, 2, 3 and 4 (where repetition of digits is not allowed).\n\n101. What is the probability that the number selected is divisible by 2?\n\n(a) \\( \\frac{5}{8} \\)\n(b) \\( \\frac{3}{8} \\)\n(c) \\( \\frac{1}{8} \\)\n(d) \\( \\frac{5}{24} \\)\n\n102. What is the probability that the number selected is divisible by 3?\n\n(a) \\( \\frac{9}{28} \\)\n(b) \\( \\frac{3}{8} \\)\n(c) \\( \\frac{3}{16} \\)\n(d) \\( \\frac{8}{25} \\)\n\n103. What is the probability that the number selected is divisible by 4?\n\n(a) \\( \\frac{1}{2} \\)\n(b) \\( \\frac{7}{16} \\)\n(c) \\( \\frac{9}{16} \\)\n(d) \\( \\frac{5}{16} \\)\n\n104. What is the probability that the number selected is divisible by 6?\n\n(a) \\( \\frac{7}{48} \\)\n(b) \\( \\frac{2}{3} \\)\n(c) \\( \\frac{1}{4} \\)\n(d) \\( \\frac{3}{8} \\)"
+}

@@ -1,0 +1,26 @@
+{
+"text": "100. Consider the following statements relating to Coal India Limited:\n\n1. It is designated as a 'Maha Ratna' company under the Ministry of Coal.\n\n2. It is the single largest coal-producing company in the world.\n\n3. The Headquarters of Coal India Limited is located at Ranchi, Jharkhand.\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n\n(b) 1 and 2 only\n\n(c) 2 and 3 only\n\n(d) 1, 2 and 3\n\n101. Afro-Asian solidarity as a central element of India's foreign policy was initiated by which of the following Prime Ministers?\n\n(a) Narendra Modi\n\n(b) I. K. Gujral\n\n(c) J. L. Nehru\n\n(d) Manmohan Singh\n\n102. The Prime Minister's National Relief Fund is operated by which one of the following bodies?\n\n(a) The Prime Minister's Office (PMO)\n\n(b) The National Disaster Management Authority\n\n(c) The Ministry of Finance\n\n(d) The National Development Council (NDC)\n\n103. Which one of the following statements with regard to India's surgical strike mission inside Pakistan Occupied Kashmir is correct?\n\n(a) It was conducted in the year 2018.\n\n(b) It was led by the Indian Air Force.\n\n(c) It was not given any name.\n\n(d) It was sanctioned by the United Nations.\n\n104. Which one of the following statements about the National Green Tribunal is not correct?\n\n(a) It was set up in the year 2010.\n\n(b) It is involved in effective and expeditious disposal of cases relating to environmental protection and conservation of forests.\n\n(c) It may consider giving relief and compensation for damages to persons and property.\n\n(d) It is bound by the procedures laid down under the Code of Civil Procedure, 1908.\n\n105. Which one of the following statements about the provisions of the Constitution of India with regard to the State of Jammu and Kashmir is not correct?\n\n(a) The Directive Principles of State Policy do not apply.\n\n(b) Article 35A gives some special rights to the permanent residents of the State with regard to employment, settlement and property.\n\n(c) Article 19(1)(f) has been omitted.\n\n(d) Article 368 is not applicable for the amendment of Constitution of the State.",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 530,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+179,
+":\n\n",
+0.545
+],
+[
+254,
+".\n\n",
+0.547
+],
+[
+1354,
+" not",
+0.896
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n100. Consider the following statements relating to Coal India Limited:\n\n1. It is designated as a 'Maha Ratna' company under the Ministry of Coal.\n\n2. It is the single largest coal-producing company in the world.\n\n3. The Headquarters of Coal India Limited is located at Ranchi, Jharkhand.\n\nWhich of the statements given above is/are correct?\n\n(a) 1 only\n\n(b) 1 and 2 only\n\n(c) 2 and 3 only\n\n(d) 1, 2 and 3\n\n101. Afro-Asian solidarity as a central element of India's foreign policy was initiated by which of the following Prime Ministers?\n\n(a) Narendra Modi\n\n(b) I. K. Gujral\n\n(c) J. L. Nehru\n\n(d) Manmohan Singh\n\n102. The Prime Minister's National Relief Fund is operated by which one of the following bodies?\n\n(a) The Prime Minister's Office (PMO)\n\n(b) The National Disaster Management Authority\n\n(c) The Ministry of Finance\n\n(d) The National Development Council (NDC)\n\n103. Which one of the following statements with regard to India's surgical strike mission inside Pakistan Occupied Kashmir is correct?\n\n(a) It was conducted in the year 2018.\n\n(b) It was led by the Indian Air Force.\n\n(c) It was not given any name.\n\n(d) It was sanctioned by the United Nations.\n\n104. Which one of the following statements about the National Green Tribunal is not correct?\n\n(a) It was set up in the year 2010.\n\n(b) It is involved in effective and expeditious disposal of cases relating to environmental protection and conservation of forests.\n\n(c) It may consider giving relief and compensation for damages to persons and property.\n\n(d) It is bound by the procedures laid down under the Code of Civil Procedure, 1908.\n\n105. Which one of the following statements about the provisions of the Constitution of India with regard to the State of Jammu and Kashmir is not correct?\n\n(a) The Directive Principles of State Policy do not apply.\n\n(b) Article 35A gives some special rights to the permanent residents of the State with regard to employment, settlement and property.\n\n(c) Article 19(1)(f) has been omitted.\n\n(d) Article 368 is not applicable for the amendment of Constitution of the State."
+}

@@ -1,0 +1,61 @@
+{
+ "page": "01-p025",
+ "questions": [
+  {
+   "n": 55,
+   "before": "",
+   "text": "Consider the following information :\n | Archaeological Site | State | Description\n1. | Chandraketugarh | Odisha | Trading Port town\n2. | Inamgaon | Maharashtra | Chalcolithic site\n3. | Mangadu | Kerala | Megalithic site\n4. | Salihundam | Andhra Pradesh | Rock-cut cave shrines\nIn which of the above rows is the given information correctly matched ?",
+   "options": {
+    "a": "1 and 2",
+    "b": "2 and 3",
+    "c": "3 and 4",
+    "d": "1 and 4"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 56,
+   "before": "",
+   "text": "Who of the following rulers of medieval India gave permission to the Portuguese to build a fort at Bhatkal ?",
+   "options": {
+    "a": "Krishnadevaraya",
+    "b": "Narasimha Saluva",
+    "c": "Muhammad Shah III",
+    "d": "Yusuf Adil Shah"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 57,
+   "before": "",
+   "text": "With reference to revenue collection by Cornwallis, consider the following statements :\n1. Under the Ryotwari Settlement of revenue collection, the peasants were exempted from revenue payment in case of bad harvests or natural calamities.\n2. Under the Permanent Settlement in Bengal, if the Zamindar failed to pay his revenues to the state, on or before the fixed date, he would be removed from his Zamindari.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 58,
+   "before": "",
+   "text": "Consider the following statements :\n1. There are no parables in Upanishads.\n2. Upanishads were composed earlier than the Puranas.\nWhich of the statements given above is/are correct ?",
+   "options": {
+    "a": "1 only",
+    "b": "2 only",
+    "c": "Both 1 and 2",
+    "d": "Neither 1 nor 2"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "page": "X05-p002",
+ "questions": [
+  {
+   "n": 1,
+   "letter": "a",
+   "before": "SECTION\u2014A",
+   "text": "Write down the symmetry elements required for different crystallographic systems. Corresponding to each system, give suitable examples of minerals.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "b",
+   "before": "",
+   "text": "For mafic igneous rocks, draw labelled sketches for corona structure and porphyritic texture. Comment briefly on their petrogenetic significance.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "c",
+   "before": "",
+   "text": "What do you mean by birefringence and twinning in minerals? Give some common examples of twinning found in quartz.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "d",
+   "before": "",
+   "text": "Write briefly on retrograde metamorphism.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "e",
+   "before": "",
+   "text": "What are turbidites? Give the sequence of bed-forms produced by turbidity currents.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "a",
+   "before": "",
+   "text": "Give a systematic account of the pyroxene group of minerals highlighting their types, crystal structure, mineralogy, composition, physical and optical characters.",
+   "marks": "15",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "b",
+   "before": "",
+   "text": "Draw a neat labelled sketch of the Diopside-Anorthite phase diagram (1 atm; dry). Trace the course of crystallization in this system for an initial liquid ($P$) having a composition $Di_{80}An_{20}$. For this system, deduce the degree of freedom ($F$) at the eutectic point. Comment on the petrogenetic significance of this system.",
+   "marks": "15",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "c",
+   "before": "",
+   "text": "Define a sedimentary facies model. Illustrate with neat sketches the sedimentary facies likely to develop in a meandering fluvial depositional environment.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "a",
+   "before": "",
+   "text": "Give a detailed petrogenetic account of anorthosites. Give any two well-known examples of anorthosite occurrences of India.",
+   "marks": "15",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "b",
+   "before": "",
+   "text": "Write short notes on the following :\n(i) Poikilitic texture\n(ii) Intergranular texture\n(iii) Pleochroism",
+   "marks": "15",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 3,
+   "letter": "c",
+   "before": "",
+   "text": "Which factors control the composition and texture of sandstones? Give the classification of sandstone.",
+   "marks": "10",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 4,
+   "letter": "a",
+   "before": "",
+   "text": "(i) Write down the diagnostic physical properties of the following minerals :\nSphalerite, Dolomite, Stibnite 9\n(ii) Give the characteristic optical properties for the following minerals :\nGarnet, Hornblende 6",
+   "marks": "",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

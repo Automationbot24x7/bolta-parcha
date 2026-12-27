@@ -1,0 +1,26 @@
+{
+"text": "135. Statement (I): In linear commutation, the magnitude of the current in the coils under each pole in a DC generator on a given load remains constant.\n\nStatement(II): The magnitude of the emfs induced in the coils under each pole of a DC generator on load remains constant.\n\n136. Statement (I): A very efficient method of speed control of an induction motor is to vary both \\( V \\) and \\( f \\) in such a way that \\( \\frac{V}{f} \\) ratio remains constant.\n\nStatement(II): Keeping \\( \\frac{V}{f} \\) constant allows the magnetic flux to remain constant and a reduced \\( V \\) reduces the inrush of starting current.\n\n137. Statement (I): Windings of most power transformers are immersed in a tank of oil.\n\nStatement(II): Convection currents in the insulating oil help carry the heat away from the windings and the core.\n\n138. Statement (I): A large gate pulse is required to turn on a GTO thyristor.\n\nStatement(II): This thyristor does not need a commutation circuit.\n\n139. Statement (I): The decimal-to-BCD encoder digital logic circuit chip IC 74147, is a priority encoder.\n\nStatement(II): In this circuit, priority is given to the lowest-order input.\n\n140. Statement (I): Analog to digital conversion is essentially a sampling process.\n\nStatement(II): A hold element is digital to analog converter.\n\n141. Statement (I): High-level programming languages preferred by the scientific community as they are user friendly.\n\nStatement(II): High level programming languages provide ways of detailing instruction for problem-solving that are translated into low-level language via compilers and interpreters before being executed by the computer.\n\n142. Statement (I): The conductivity of an intrinsic semi-conductor increases exponentially with temperature.\n\nStatement(II): As the temperature rises, more and more covalent bonds are broken resulting in more electron hole pairs.",
+"stop": "stop",
+"tokens_in": 1648,
+"tokens_out": 452,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+127,
+"):",
+0.508
+],
+[
+273,
+"(",
+0.817
+],
+[
+485,
+" \\(",
+0.844
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n135. Statement (I): In linear commutation, the magnitude of the current in the coils under each pole in a DC generator on a given load remains constant.\n\nStatement(II): The magnitude of the emfs induced in the coils under each pole of a DC generator on load remains constant.\n\n136. Statement (I): A very efficient method of speed control of an induction motor is to vary both \\( V \\) and \\( f \\) in such a way that \\( \\frac{V}{f} \\) ratio remains constant.\n\nStatement(II): Keeping \\( \\frac{V}{f} \\) constant allows the magnetic flux to remain constant and a reduced \\( V \\) reduces the inrush of starting current.\n\n137. Statement (I): Windings of most power transformers are immersed in a tank of oil.\n\nStatement(II): Convection currents in the insulating oil help carry the heat away from the windings and the core.\n\n138. Statement (I): A large gate pulse is required to turn on a GTO thyristor.\n\nStatement(II): This thyristor does not need a commutation circuit.\n\n139. Statement (I): The decimal-to-BCD encoder digital logic circuit chip IC 74147, is a priority encoder.\n\nStatement(II): In this circuit, priority is given to the lowest-order input.\n\n140. Statement (I): Analog to digital conversion is essentially a sampling process.\n\nStatement(II): A hold element is digital to analog converter.\n\n141. Statement (I): High-level programming languages preferred by the scientific community as they are user friendly.\n\nStatement(II): High level programming languages provide ways of detailing instruction for problem-solving that are translated into low-level language via compilers and interpreters before being executed by the computer.\n\n142. Statement (I): The conductivity of an intrinsic semi-conductor increases exponentially with temperature.\n\nStatement(II): As the temperature rises, more and more covalent bonds are broken resulting in more electron hole pairs."
+}

@@ -1,0 +1,71 @@
+{
+ "page": "X10-p002",
+ "questions": [
+  {
+   "n": 1,
+   "letter": "a",
+   "before": "SECTION\u2014A",
+   "text": "Obtain the expressions for survival function and hazard rates for Weibull and Rayleigh distributions.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "b",
+   "before": "",
+   "text": "Explain the following terms used in acceptance sampling :\n(i) Average Sample Number (ASN)\n(ii) Operating Characteristic Curve",
+   "marks": "4+4=8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "c",
+   "before": "",
+   "text": "Explain a double sampling inspection plan for attributes.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "d",
+   "before": "",
+   "text": "(i) Show that a dual of a dual problem is primal.\n(ii) Construct the dual of the following problem :\nMaximize $Z = 4x_1 + 2x_2$\nsubject to the constraints\n$x_1 - 2x_2 \\ge 2$\n$x_1 + 2x_2 = 8$\n$x_1 - x_2 \\le 10$\n$x_1 \\ge 0$, $x_2$ unrestricted",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 1,
+   "letter": "e",
+   "before": "",
+   "text": "Two companies $A$ and $B$ are competing for the same product. Their different strategies are given in the following payoff matrix :\nCompany $A$\n | | $A_1$ | $A_2$ | $A_3$\nCompany $B$ | $B_1$ | 2 | -2 | 3\n | $B_2$ | -3 | 5 | -1\nSolve the above game graphically. What are the best strategies for both the companies? Also find out the value of the game.",
+   "marks": "8",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 2,
+   "letter": "a",
+   "before": "",
+   "text": "A machine was set to deliver packets of a given weight. Ten samples of size 5 each were recorded. The relevant data are given below :\nSample No. | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\nMean ($\\bar{X}$) | 18 | 17 | 15 | 18 | 17 | 14 | 18 | 15 | 17 | 16\nRange ($R$) | 12 | 7 | 4 | 9 | 8 | 7 | 12 | 4 | 11 | 5\nCalculate the central line and control limits for the mean and range charts, and then comment on the state of control. Given that for subgroup of size 5 items, $A_2 = 0.577$, $D_3 = 0$, $D_4 = 2.114$.",
+   "marks": "15",
+   "options": {},
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

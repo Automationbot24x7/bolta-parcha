@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en-IN" data-theme="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolta Parcha: make an old question paper speak</title>
+<style>{{style}}
+#new,#run-title,#made-title{font-size:1.9rem;margin:3.2rem 0 .8rem}
+#form p{margin:1.3rem 0}
+#form label{font-weight:700}
+#form .hint{display:block;font-weight:500;margin:.1rem 0 .4rem}
+input[type=file]{width:min(100%,40rem);padding:.8rem!important;border-style:dashed!important}
+::file-selector-button{font:inherit;font-weight:700;color:inherit;background:var(--bg);border:2px solid var(--rule);border-radius:0;padding:.35em .8em;margin-right:1rem;cursor:pointer}
+::file-selector-button:hover{background:var(--ink);color:var(--bg)}
+input[type=text]{width:min(100%,40rem)}
+.go{font-size:1.5rem;padding:.7em 1.4em;background:var(--ink);color:var(--bg)}
+.go:hover{background:var(--tile);color:var(--on-tile)}
+.go[disabled]{opacity:.5;cursor:default}
+#walk{height:3rem;margin:1.4rem 0 .8rem;position:relative;border:3px solid var(--rule);overflow:hidden}
+#walk i{position:absolute;inset:0 auto 0 0;width:0;overflow:hidden;transition:width .6s}
+#walk i::before{content:"";position:absolute;left:0;top:0;width:3rem;height:200vw;background:var(--bars);background-size:3rem 3rem;transform-origin:0 0;transform:rotate(-90deg) translateX(-3rem)}
+#says{font-size:1.35rem;font-weight:700}
+.made{list-style:none;padding:0;margin:1rem 0}
+.made li{border-top:2px solid var(--rule);padding:.8rem 0;display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;align-items:baseline}
+.made li:last-child{border-bottom:2px solid var(--rule)}
+.made a{font-weight:700;color:var(--ink);text-underline-offset:.2em}
+.made a.open{font-size:1.45rem;font-weight:800}
+.made span{color:var(--quiet)}
+#start h1{max-width:16ch}
+.name{font-weight:800;font-size:1.35rem}
+</style>
+</head>
+<body>
+<main>
+<section id="start" aria-labelledby="title">
+  <div class="path" aria-hidden="true"></div>
+  <p class="name"><span lang="hi">बोलता पर्चा</span> <span aria-hidden="true">/</span> Bolta Parcha</p>
+  <h1 id="title" tabindex="-1">Make an old question paper speak</h1>
+  <p class="facts">Give a scanned question paper. You get one file: a practice exam that works with a screen reader, and that can also read itself to you.</p>
+</section>
+
+<section aria-labelledby="new">
+  <h2 id="new">A new paper</h2>
+  <form id="form">
+    <p><label for="file">Scanned question paper</label><span class="hint" id="file-hint">A PDF, or pictures of the pages in their order. A phone photo of each page will do.</span>
+      <input type="file" id="file" multiple accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff,.webp" aria-describedby="file-hint" aria-invalid="false" required></p>
+    <p><label for="name">Name of the paper</label><br><input type="text" id="name" maxlength="120" aria-invalid="false" required></p>
+    <p><label for="minutes">Official time in minutes</label> <input id="minutes" inputmode="numeric" value="120" size="5"></p>
+    <p><label for="minus">Marks taken off for a wrong answer, as a part of the marks for a right one</label> <input id="minus" value="1/3" size="6"></p>
+    <p><button class="go" id="go">Make the practice exam</button></p>
+  </form>
+</section>
+
+<section id="run" aria-labelledby="run-title" hidden>
+  <h2 id="run-title" tabindex="-1">Reading</h2>
+  <div id="walk" aria-hidden="true"><i></i></div>
+  <p id="says" role="status"></p>
+  <div id="ready"></div>
+</section>
+
+<section aria-labelledby="made-title">
+  <h2 id="made-title">Papers made here</h2>
+  <ul class="made" id="made"></ul>
+</section>
+</main>
+<footer>{{footer}}</footer>
+<script>
+const $ = s => document.querySelector(s), esc = t => { const e = document.createElement("i"); e.textContent = t; return e.innerHTML; };
+let named = false, last = "";
+$("#name").oninput = () => { named = true; };
+$("#file").onchange = () => { const f = $("#file").files[0]; if (f && !named) $("#name").value = f.name.replace(/\.\w+$/, "").replace(/[_-]+/g, " "); };
+const say = t => { if (t !== last) { last = t; $("#says").textContent = t; } };
+const row = p => `<li><a class="open" href="/papers/${p.id}.html">${esc(p.title)}</a> <span>${esc(p.facts)}</span> <a href="/papers/${p.id}.html?save" download="${p.id}.html" aria-label="Save as a file: ${esc(p.title)}">Save as a file</a></li>`;
+async function list() { const l = await (await fetch("/papers")).json(); $("#made").innerHTML = l.length ? l.map(row).join("") : "<li>None yet.</li>"; }
+$("#form").onsubmit = async e => {
+  e.preventDefault(); $("#go").disabled = true; $("#run").hidden = false; $("#ready").innerHTML = ""; $("#walk i").style.width = "0"; last = ""; $("#run-title").textContent = "Reading"; $("#run-title").focus();
+  try {
+    const ask = (path, o) => fetch(path, o).then(async r => { if (!r.ok) throw Error(await r.text()); return r.json(); });
+    const { job } = await ask("/new?" + new URLSearchParams({ title: $("#name").value, minutes: $("#minutes").value, minus: $("#minus").value }), { method: "POST" });
+    const files = [...$("#file").files];
+    for (const [i, f] of files.entries()) { say(`Sending file ${i + 1} of ${files.length}.`); await ask(`/file?${new URLSearchParams({ job, name: f.name })}`, { method: "POST", body: f }); }
+    let s = await ask(`/go?job=${job}`, { method: "POST" });
+    while (!s.done) { say(s.says); $("#walk i").style.width = s.part + "%"; await new Promise(r => setTimeout(r, 1500)); s = await ask(`/job?job=${job}`); }
+    if (s.error) throw Error(s.error);
+    $("#walk i").style.width = "100%"; last = ""; $("#says").textContent = ""; $("#run-title").textContent = `Ready: ${s.paper.title}`;
+    $("#ready").innerHTML = `<p class="facts">${esc(s.says)}</p><ul class="made">${row(s.paper)}</ul>`; $("#run-title").focus(); list();
+  } catch (x) { $("#run-title").textContent = "This did not work"; say(x.message); $("#run-title").focus(); }
+  $("#go").disabled = false;
+};
+list();
+</script>
+</body>
+</html>

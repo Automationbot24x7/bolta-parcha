@@ -1,0 +1,11 @@
+{"page": "11-p007",
+ "questions": [
+  {"n": 16, "before": "", "text": "Under which one of the following conditions will the quadratic equation $x^2 + mx + 2 = 0$ always have real roots ?", "options": {"a": "$2\\sqrt{3} \\le m^2 < 8$", "b": "$\\sqrt{3} \\le m^2 < 4$", "c": "$m^2 \\ge 8$", "d": "$m^2 \\le \\sqrt{3}$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 17, "before": "", "text": "What is the value of $\\left[\\frac{i + \\sqrt{3}}{2}\\right]^{2019} + \\left[\\frac{i - \\sqrt{3}}{2}\\right]^{2019}$ ?", "options": {"a": "1", "b": "-1", "c": "$2i$", "d": "$-2i$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 18, "before": "", "text": "If $\\alpha$ and $\\beta$ are the roots of $x^2 + x + 1 = 0$, then what is $\\sum_{j=0}^{3} \\left(\\alpha^j + \\beta^j\\right)$ equal to ?", "options": {"a": "8", "b": "6", "c": "4", "d": "2"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 19, "before": "", "text": "In a school, 50% students play cricket and 40% play football. If 10% of students play both the games, then what per cent of students play neither cricket nor football ?", "options": {"a": "10%", "b": "15%", "c": "20%", "d": "25%"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 20, "before": "", "text": "If $A = \\{x : 0 \\le x \\le 2\\}$ and $B = \\{y; y \\text{ is a prime number}\\}$, then what is $A \\cap B$ equal to ?", "options": {"a": "$\\emptyset$", "b": "$\\{1\\}$", "c": "$\\{2\\}$", "d": "$\\{1, 2\\}$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 21, "before": "", "text": "If $x = 1 + i$, then what is the value of $x^6 + x^4 + x^2 + 1$ ?", "options": {"a": "$6i - 3$", "b": "$-6i + 3$", "c": "$-6i - 3$", "d": "$6i + 3$"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 22, "before": "", "text": "What is the value of $2 + \\frac{1}{2 + \\frac{1}{2 + \\frac{1}{2 + \\dots \\infty}}}$ ?", "options": {"a": "$\\sqrt{2} - 1$", "b": "$\\sqrt{2} + 1$", "c": "3", "d": "4"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 23, "before": "", "text": "If $P(n, r) = 2520$ and $C(n, r) = 21$, then what is the value of $C(n + 1, r + 1)$ ?", "options": {"a": "7", "b": "14", "c": "28", "d": "56"}, "figure": "", "part": "whole", "unsure": ""}
+ ]}

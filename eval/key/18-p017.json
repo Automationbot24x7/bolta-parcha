@@ -1,0 +1,89 @@
+{
+ "page": "18-p017",
+ "questions": [
+  {
+   "n": 59,
+   "before": "Consider the following for the next two (02) items that follow :\nA pot is made from a hollow sphere of inner radius 20 cm by cutting its upper portion horizontally. The height of the pot is 30 cm.",
+   "text": "What is the inner radius of the circular opening of the pot so formed ?",
+   "options": {
+    "a": "$10\\sqrt{2}$ cm",
+    "b": "15 cm",
+    "c": "$10\\sqrt{3}$ cm",
+    "d": "12 cm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 60,
+   "before": "",
+   "text": "What is the angle made by the line joining the centre of the sphere and any point on the rim of the circular opening with a vertical line passing through the centre ?",
+   "options": {
+    "a": "$\\pi/3$",
+    "b": "$\\pi/4$",
+    "c": "$\\pi/6$",
+    "d": "$\\pi/12$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 61,
+   "before": "Consider the following for the next two (02) items that follow :\nA hall is of length $l$, breadth $b$ and height $h$. The maximum distance between any two points (say P and Q) inside the hall is 14 m, whereas the maximum distance between two points (say P and R) on the floor is $6\\sqrt{5}$ m.",
+   "text": "What is $h$ equal to ?",
+   "options": {
+    "a": "3.5 m",
+    "b": "4 m",
+    "c": "4.5 m",
+    "d": "5 m"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 62,
+   "before": "",
+   "text": "If $\\alpha$ is the angle between the line joining P and Q, and the line joining P and R, then what is $\\cos\\alpha$ equal to ?",
+   "options": {
+    "a": "$\\frac{2\\sqrt{5}}{7}$",
+    "b": "$\\frac{3\\sqrt{5}}{7}$",
+    "c": "$\\frac{1}{3}$",
+    "d": "$\\frac{2}{3}$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 63,
+   "before": "Consider the following for the next two (02) items that follow :\nThe sides of an open box are 0.5 cm thick and bottom is 1 cm thick. The internal length, breadth and depth are respectively 14 cm, 10 cm and 8 cm. It is completely filled with water.",
+   "text": "If the material weighs 2000 kg per cubic metre, then what is the weight of the material used in the construction of the box ?",
+   "options": {
+    "a": "360 gm",
+    "b": "365 gm",
+    "c": "720 gm",
+    "d": "730 gm"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 64,
+   "before": "",
+   "text": "If water weighs 1000 kg per cubic metre, then what is the weight of the box with water ?",
+   "options": {
+    "a": "1.850 kg",
+    "b": "1.900 kg",
+    "c": "2.050 kg",
+    "d": "2.100 kg"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

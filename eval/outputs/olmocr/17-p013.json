@@ -1,0 +1,6 @@
+{
+ "text": "45. How many quadratic equations have the sum of their roots equal to the product of their roots?\n\n(a) Zero\n(b) One\n(c) Two\n(d) Infinitely many\n\n46. If\n\\[\nx = \\frac{1 - \\cos \\theta + \\sin \\theta}{1 + \\sin \\theta}\n\\]\nthen what is \\(\\frac{\\sin \\theta + \\cos \\theta - 1}{\\cos \\theta}\\) equal to?\n\n(a) \\(\\frac{1}{x}\\)\n(b) \\(x\\)\n(c) \\(1 + x\\)\n(d) \\(x - 1\\)\n\n47. If \\(\\cos(x + y) = 0\\) and \\(\\sin(x - y) = \\frac{1}{2}\\), where \\(x, y \\in \\left[0, \\frac{\\pi}{2}\\right]\\), then what is the value of \\(\\cot(2x - y)\\)?\n\n(a) 0\n(b) \\(\\frac{1}{2}\\)\n(c) 1\n(d) 2\n\n48. What is the minimum value of \\(\\sin^4 \\theta + \\cos^4 \\theta - 2 \\sin^2 \\theta \\cos^2 \\theta\\)?\n\n(a) 0\n(b) 1\n(c) 2\n(d) Minimum value does not exist\n\n49. If \\(\\cos \\theta + \\sec \\theta - 2 = 0\\), where \\(0 \\leq \\theta < \\frac{\\pi}{2}\\), then what is the value of \\(\\cos^4 \\theta + \\sec^4 \\theta - 2\\)?\n\n(a) -2\n(b) -1\n(c) 0\n(d) 2\n\n50. If \\(y = \\cos^2 x + \\sec^2 x\\), where \\(0 \\leq x < \\frac{\\pi}{2}\\), then which one of the following is correct?\n\n(a) \\(0 < y < 0.5\\)\n(b) \\(0.5 \\leq y < 1\\)\n(c) \\(1 \\leq y < 2\\)\n(d) \\(y \\geq 2\\)",
+ "stop": "stop",
+ "tokens_in": 1786,
+ "tokens_out": 504
+}

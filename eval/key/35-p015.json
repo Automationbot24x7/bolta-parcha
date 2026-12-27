@@ -1,0 +1,61 @@
+{
+ "page": "35-p015",
+ "questions": [
+  {
+   "n": 66,
+   "before": "",
+   "text": "Consider the following statements :\n1. Flash type ADCs are considered the fastest\n2. In successive approximation type ADCs, conversion time depends upon the magnitude of the analog voltage\n3. Counter-type ADCs work with fixed conversion time\n4. Dual slope ADCs are considered the slowest\nWhich of the above statements are correct ?",
+   "options": {
+    "a": "2 and 3 only",
+    "b": "2 and 4 only",
+    "c": "1 and 4 only",
+    "d": "1 and 3 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 67,
+   "before": "",
+   "text": "[figure]\nFor the feedback control system shown, if the steady state error is 20% for the unit step input signal, then the value of $K$ must be",
+   "options": {
+    "a": "80",
+    "b": "40",
+    "c": "20",
+    "d": "4"
+   },
+   "figure": "Block diagram: the input $R(s)$ enters the + side of a summing point, whose output goes through a block $\\frac{K}{1+4s}$ and then a block $\\frac{1}{1+s}$ to the output $C(s)$. The output is fed back directly to the - side of the summing point.",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 68,
+   "before": "",
+   "text": "[figure]\nThe closed-loop transfer function $\\frac{C(s)}{R(s)}$ of the system represented by the signal flow graph as shown in figure is",
+   "options": {
+    "a": "$\\frac{G_1G_2G_3G_4}{(1+G_1+G_2)}$",
+    "b": "$\\frac{G_1G_2G_3G_4}{(1+G_3+G_4)}$",
+    "c": "$\\frac{G_1G_2G_3G_4}{(1+G_1+G_2)(1+G_3+G_4)}$",
+    "d": "$\\frac{G_1G_2G_3G_4}{(1+G_1G_2)(1+G_3G_4)}$"
+   },
+   "figure": "Signal flow graph on one line from node $R(s)$ to node $C(s)$ with forward branches 1, $G_1(s)$, $G_2(s)$, 1, $G_3(s)$, $G_4(s)$, 1 in that order. Under each of the branches $G_1(s)$, $G_2(s)$, $G_3(s)$ and $G_4(s)$ a separate return branch of gain $-1$ runs from the end of the branch back to its start.",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 69,
+   "before": "",
+   "text": "[figure]\nFor the block diagram as shown in figure, the overall transfer function $\\frac{C}{R}$ is",
+   "options": {
+    "a": "$\\frac{G_1G_2H_1}{(1-G_1H_1-G_2H_2)}$",
+    "b": "$\\frac{G_1G_2}{(1-G_1H_1+G_2H_2)}$",
+    "c": "$\\frac{G_1G_2H_2}{(1+G_1H_1+G_2H_2)}$",
+    "d": "$\\frac{G_1G_2}{(1+G_1H_1-G_2H_2)}$"
+   },
+   "figure": "Block diagram: the input $R$ enters the + side of a first summing point, followed by block $G_1$, a second summing point with two + signs, and block $G_2$ giving the output $C$. The output $C$ is fed back through block $H_2$ to the second summing point. The signal between the second summing point and $G_2$ is fed back through block $H_1$ to the - side of the first summing point.",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

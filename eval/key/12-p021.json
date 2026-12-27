@@ -1,0 +1,9 @@
+{"page": "12-p021",
+ "questions": [
+  {"n": 51, "before": "", "text": "If $(a, b)$ is the centre and $c$ is the radius of the circle $x^2 + y^2 + 2x + 6y + 1 = 0$, then what is the value of $a^2 + b^2 + c^2$ ?", "options": {"a": "19", "b": "18", "c": "17", "d": "11"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 52, "before": "", "text": "If (1, -1, 2) and (2, 1, -1) are the end points of a diameter of a sphere $x^2 + y^2 + z^2 + 2ux + 2vy + 2wz - 1 = 0$, then what is $u + v + w$ equal to ?", "options": {"a": "-2", "b": "-1", "c": "1", "d": "2"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 53, "before": "", "text": "The number of points represented by the equation $x = 5$ on the $xy$-plane is", "options": {"a": "Zero", "b": "One", "c": "Two", "d": "Infinitely many"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 54, "before": "", "text": "If $< l, m, n >$ are the direction cosines of a normal to the plane $2x - 3y + 6z + 4 = 0$, then what is the value of $49(7l^2 + m^2 - n^2)$ ?", "options": {"a": "0", "b": "1", "c": "3", "d": "71"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 55, "before": "", "text": "A line through (1, -1, 2) with direction ratios $< 3, 2, 2 >$ meets the plane $x + 2y + 3z = 18$. What is the point of intersection of line and plane ?", "options": {"a": "(4, 4, 1)", "b": "(2, 4, 1)", "c": "(4, 1, 4)", "d": "(3, 4, 7)"}, "figure": "", "part": "whole", "unsure": ""},
+  {"n": 56, "before": "", "text": "If $p$ is the perpendicular distance from origin to the plane passing through (1, 0, 0), (0, 1, 0) and (0, 0, 1), then what is $3p^2$ equal to ?", "options": {"a": "4", "b": "3", "c": "2", "d": "1"}, "figure": "", "part": "whole", "unsure": ""}
+ ]}

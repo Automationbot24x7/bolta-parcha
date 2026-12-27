@@ -1,0 +1,119 @@
+24. A hemispherical furnace of radius 1:0 m
+
+has a roof temperature of T, = 800 K and
+emissivity ¢; = 0-8. The flat floor of the
+furnace has a temperature T, = 600K
+and emissivity £2 = 0-5. The view factor
+F, from surface 1 to 2 will be
+
+(a) 03 (b) 0-4
+
+(c) O05 (d) 06
+
+25. Consider the following statements :
+
+Combustion chamber is
+
+1. the volume between TDC and BDC
+during the combustion process
+
+2. the space enclosed between the
+upper part of the cylinder and the
+top of the piston during the
+combustion process
+
+3. the space enclosed between TDC
+and the top of the piston during the
+combustion process
+
+Which of the above statements is/are
+correct?
+
+(a) 1 only
+
+(b) 2 only
+
+(c) 3 only
+
+(d) 1, 2 and 3
+
+26. A 4-stroke diesel engine has length of
+
+20cm and diameter of 16cm. The
+engine is producing power of 25 kW
+when it is running at 2500 r.p.m. The
+mean effective pressure of the engine
+will be nearly
+
+(a) 5:32 bar (b) 454 bar
+
+(c) 3-76 bar (a) 2-98 bar
+
+27. A 4-stroke, 6-cylinder gas engine with a
+
+stroke volume of 1-75 litres develops
+26°25 kW at 506 r.p.m. and the MEP is
+600 kN/m?. The number of misfires per
+minute per cylinder will be
+
+(a) 3 (b) 4
+
+(c) 5 (d) 6
+
+VBY-S-MCH/50A
+
+Which one of the following compressors
+will be used in vapour compression
+refrigerator for plants up to 100 tonnes
+capacity?
+
+(a) Reciprocating compressor
+(b) Rotary compressor
+(c) Centrifugal compressor
+
+(d) Double-acting compressor
+
+29. A cold storage is to be maintained at
+
+-5 °C while the surroundings are at
+35°C. The heat leakage from the
+surroundings into the cold storage is
+estimated to be 29 kW. The actual COP
+of the refrigeration plant used is 4rd
+
+that of an ideal plant working between
+the same temperatures. The power
+required to drive the plant will be
+
+(a) 13 kW
+
+(b) 14 kw
+(c) 15 kw
+(d) 16 kw
+
+30. Consider the following statements :
+
+An expansion device in a refrigeration
+system
+
+1. reduces the pressure from the
+condenser to the evaporator
+
+2. regulates the flow of the refrigerant
+to the evaporator depending on the
+load
+
+3. is essentially a restriction offering
+resistance to flow
+
+Which of the above statements are
+
+correct?
+
+(a) 1 and 2 only
+
+(b) 1 and 3 only
+
+(c) 2 and 3 only
+
+(a) 1,2 and 3

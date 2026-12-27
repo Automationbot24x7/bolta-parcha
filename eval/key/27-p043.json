@@ -1,0 +1,61 @@
+{
+ "page": "27-p043",
+ "questions": [
+  {
+   "n": 102,
+   "before": "",
+   "text": "Which of the following triads was not given by Dobereiner?",
+   "options": {
+    "a": "Ca, Sr, Ba",
+    "b": "Cl, Br, I",
+    "c": "N, P, As",
+    "d": "Be, Mg, Ca"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 103,
+   "before": "",
+   "text": "Consider the following statements :\n1. The circulation of nitrogen from the inorganic compounds in the soil to form protein in plants and animals and back again is known as the nitrogen cycle.\n2. The preparation of ammonia by Haber process is an endothermic reaction.\n3. Urea is synthetically made by the action of ammonia and carbon dioxide under high temperature and high pressure.\nWhich of the statements given above is/are not correct?",
+   "options": {
+    "a": "1 and 3",
+    "b": "2 and 3",
+    "c": "2 only",
+    "d": "1 only"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 104,
+   "before": "",
+   "text": "Match List–I with List–II and select the answer using the code given below the Lists :\nList–I | List–II\n(Reaction) | (Type of Reaction)\nA. $CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O$ + heat and light | 1. Combustion\nB. $Mg + H_2SO_4 \\rightarrow MgSO_4 + H_2$ | 2. Double displacement\nC. $2NaOH + H_2SO_4 \\rightarrow Na_2SO_4 + 2H_2O$ | 3. Displacement\nD. $NaCl + AgNO_3 \\rightarrow NaNO_3 + AgCl$ | 4. Neutralization\nCode :",
+   "options": {
+    "a": "1 3 4 2",
+    "b": "1 4 3 2",
+    "c": "2 3 4 1",
+    "d": "2 4 3 1"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 105,
+   "before": "",
+   "text": "Consider the following statements :\n1. Potassium carbonate is a salt of a weak acid and a weak base.\n2. Ammonium nitrate is a salt of a strong acid and a weak base.\n3. Ammonium acetate is a salt of a weak acid and a weak base.\nWhich of the statements given above are correct?",
+   "options": {
+    "a": "1 and 3 only",
+    "b": "2 and 3 only",
+    "c": "1 and 2 only",
+    "d": "1, 2 and 3"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+"text": "65. A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\nQuestion : ABC is a triangle inscribed in a semi-circle such that AC coincides with the diameter of the semi-circle. Let P be any point on the arc of the semi-circle. What is AP^2 + CP^2 + AC^2 equal to?\n\nStatement I : The radius of the circle is 5 cm.\n\nStatement II : AB = 6 cm and BC = 8 cm.\n\nWhich one of the following is correct in respect of the above Question and Statements?\n\n(a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.\n\n(b) The Question can be answered by using either Statement alone.\n\n(c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.\n\n(d) The Question can be answered even without using both the Statements.\n\n66. A thin metallic sheet, 1.92 m^2 in area, is cut into two equal pieces. One piece is used to make a hollow cube of volume P (in m^3) and the other is used to make a hollow cuboid of volume Q (in m^3) with dimensions in the ratio 4 : 2 : 1. If no sheet is wasted, which one of the following is correct?\n\n(a) 343Q^2 = 216P^2\n\n(b) 343Q^2 = 225P^2\n\n(c) 49Q^2 = 64P^2\n\n(d) 49Q^2 = 25P^2\n\n67. ABC is a triangle such that \\( \\angle ABC = 120^\\circ \\). If BD is the bisector of \\( \\angle B \\) that meets AC at D, then what is the ratio of the area of \\( \\triangle ABD \\) to the area of \\( \\triangle CBD \\)?\n\n(a) AB : BC\n\n(b) BC : AB\n\n(c) AB^2 : BC^2\n\n(d) 1 : 1\n\n68. Consider the following statements:\n\nI. The areas of two similar triangles are in the ratio of the squares of the corresponding medians.\n\nII. The areas of two similar triangles are in the ratio of the squares of the corresponding heights.\n\nWhich of the statements given above is/are correct?\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II\n\n69. If two similar scalene triangles ABC and PQR have the same area, then which of the following statements is/are correct?\n\nI. Both the triangles are congruent.\n\nII. Both the triangles have equal perimeters.\n\nSelect the answer using the code given below:\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II\n\n70. In a triangle ABC, AB = 8 cm and D and E are points on AB and AC respectively such that DE is parallel to BC. If BC = 5DE, then what is AD \\( \\times \\) BD equal to?\n\n(a) 10 cm^2\n\n(b) 10.24 cm^2\n\n(c) 10.56 cm^2\n\n(d) 12 cm^2",
+"stop": "stop",
+"tokens_in": 1694,
+"tokens_out": 746,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+250,
+" :",
+0.523
+],
+[
+416,
+" AP",
+0.839
+],
+[
+419,
+"^",
+0.837
+],
+[
+444,
+"?\n\n",
+0.733
+],
+[
+622,
+"?\n\n",
+0.871
+],
+[
+1048,
+".",
+0.511
+],
+[
+1253,
+" :",
+0.869
+],
+[
+1437,
+" \\(",
+0.844
+],
+[
+1457,
+"^\\",
+0.875
+],
+[
+1570,
+"triangle",
+0.755
+],
+[
+1626,
+" AB",
+0.867
+],
+[
+1652,
+" AB",
+0.757
+],
+[
+1714,
+":\n\n",
+0.661
+],
+[
+2504,
+" \\(",
+0.666
+],
+[
+2551,
+".",
+0.491
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n65. A Question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.\n\nQuestion : ABC is a triangle inscribed in a semi-circle such that AC coincides with the diameter of the semi-circle. Let P be any point on the arc of the semi-circle. What is AP^2 + CP^2 + AC^2 equal to?\n\nStatement I : The radius of the circle is 5 cm.\n\nStatement II : AB = 6 cm and BC = 8 cm.\n\nWhich one of the following is correct in respect of the above Question and Statements?\n\n(a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.\n\n(b) The Question can be answered by using either Statement alone.\n\n(c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.\n\n(d) The Question can be answered even without using both the Statements.\n\n66. A thin metallic sheet, 1.92 m^2 in area, is cut into two equal pieces. One piece is used to make a hollow cube of volume P (in m^3) and the other is used to make a hollow cuboid of volume Q (in m^3) with dimensions in the ratio 4 : 2 : 1. If no sheet is wasted, which one of the following is correct?\n\n(a) 343Q^2 = 216P^2\n\n(b) 343Q^2 = 225P^2\n\n(c) 49Q^2 = 64P^2\n\n(d) 49Q^2 = 25P^2\n\n67. ABC is a triangle such that \\( \\angle ABC = 120^\\circ \\). If BD is the bisector of \\( \\angle B \\) that meets AC at D, then what is the ratio of the area of \\( \\triangle ABD \\) to the area of \\( \\triangle CBD \\)?\n\n(a) AB : BC\n\n(b) BC : AB\n\n(c) AB^2 : BC^2\n\n(d) 1 : 1\n\n68. Consider the following statements:\n\nI. The areas of two similar triangles are in the ratio of the squares of the corresponding medians.\n\nII. The areas of two similar triangles are in the ratio of the squares of the corresponding heights.\n\nWhich of the statements given above is/are correct?\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II\n\n69. If two similar scalene triangles ABC and PQR have the same area, then which of the following statements is/are correct?\n\nI. Both the triangles are congruent.\n\nII. Both the triangles have equal perimeters.\n\nSelect the answer using the code given below:\n\n(a) I only\n\n(b) II only\n\n(c) Both I and II\n\n(d) Neither I nor II\n\n70. In a triangle ABC, AB = 8 cm and D and E are points on AB and AC respectively such that DE is parallel to BC. If BC = 5DE, then what is AD \\( \\times \\) BD equal to?\n\n(a) 10 cm^2\n\n(b) 10.24 cm^2\n\n(c) 10.56 cm^2\n\n(d) 12 cm^2"
+}

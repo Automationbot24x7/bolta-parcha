@@ -1,0 +1,63 @@
+For the next two (02) items that
+follow :
+ax(x \u2014 1),
+Let f (x) = x\u2014l,
+px +qx+2, x>3
+Given thatf(x) is continuous for all x
+but not differentiable at x = 1. Further
+f '(x) is continuous at x = 3.
+95. What is the value of p ?
+1
+(b)
+3
+1
+(c)
+3
+96. What is the value of q ?
+1
+(b)
+3
+1
+(c)
+3
+For the
+follow :
+Consider
+dx
+2
+d2y dx
+97. What is
+equal to ?
+dx2 dy
+What is the solution of the differential
+98.
+equation with y(0) = 0 ?
+(a) y=ln(2x+ 1)
+(b) y = In (2x\u2014 1)
+(c) 2y=ln (2x+ 1)
+For the next two (02) items that
+follow :
+Let f (x) = tan (x2) and
+g(x) = XIXI for IXI <
+2
+99. If p(x) = f(x)g(x), then which of the
+following statements is/are correct ?
+I. p(x) is continuous at x = 0.
+II. p(x) is differentiable at x = 0.
+Select the answer using the code given
+below :
+next
+the
+x\u2014Y
+two (02) items that
+differential equation
+(a)
+(b)
+(c)
+(d)
+35
+I only
+II only
+Both 1 and 11
+Neither I nor II
+A - NPSS-A-HMT

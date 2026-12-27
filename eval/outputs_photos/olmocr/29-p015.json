@@ -1,0 +1,56 @@
+{
+"text": "39. Which one among the following statements about 'Drumlin' is correct?\n\n(a) It is a streamlined hill moulded in glacial drift on the till plains.\n(b) It is a city located in central Europe.\n(c) It is a river.\n(d) It is a narrow road in Tibet.\n\n40. Which one of the following is the busiest sea route and links two industrially developed regions of the world?\n\n(a) Mediterranean – Indian Ocean sea route\n(b) The Northern Atlantic sea route\n(c) Cape of Good Hope sea route\n(d) The North Pacific sea route\n\n41. Using the code given below identify the type of farming on the basis of given characteristics:\n\n1. The produce is consumed entirely or mainly by the family who work the land or tend the livestock.\n2. If a small surplus is produced, it may be sold or bartered.\n3. It is generally small scale and labour intensive with little or no technological input.\n\nCode:\n(a) Extensive farming\n(b) Intensive farming\n(c) Subsistence farming\n(d) Commercial farming\n\n42. Car A takes 1 hour more than car B, which travels at a speed of 60 km per hour, to cover some fixed distance. If car A had doubled its speed, it could cover the distance in 1 hour less time than car B travelling at 60 km per hour. What is the original speed of car A in km per hour?\n(a) 30\n(b) 40\n(c) 45\n(d) 50\n\n43. Suppose A, B and C are three taps fixed to the bottom of a tank with draining capacity 1 : 2 : 3. When all three of them are on, it takes 1 hour to drain out the full tank. If A and C are on but B is off, then how much time, in minutes, will it take to empty out a full tank of water?\n(a) 75\n(b) 90\n(c) 105\n(d) 120\n\n44. Assume that the Earth is a spherical ball of radius x km with a smooth surface so that one can travel along any direction. If you have travelled from point P on the Earth's surface along the East direction a distance of \\( \\pi x \\) km, which direction do you have to travel to return to P so that the distance required to travel is minimum?\n(a) East only\n(b) West only\n(c) East or West but not any other direction\n(d) Any fixed direction\n\n45. If x and y are two-digit prime numbers such that y is obtained from x by interchanging its digits and \\( x - y = 36 \\), then what is the value of xy?\n(a) 1611\n(b) 2701\n(c) 4031\n(d) 5603",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 640,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+181,
+"?\n\n",
+0.563
+],
+[
+256,
+".\n",
+0.539
+],
+[
+713,
+":\n\n",
+0.853
+],
+[
+976,
+":\n",
+0.519
+],
+[
+1355,
+"?\n",
+0.82
+],
+[
+1478,
+" :",
+0.699
+],
+[
+1880,
+"'s",
+0.863
+],
+[
+1929,
+" \\(",
+0.532
+],
+[
+2298,
+" xy",
+0.864
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n39. Which one among the following statements about 'Drumlin' is correct?\n\n(a) It is a streamlined hill moulded in glacial drift on the till plains.\n(b) It is a city located in central Europe.\n(c) It is a river.\n(d) It is a narrow road in Tibet.\n\n40. Which one of the following is the busiest sea route and links two industrially developed regions of the world?\n\n(a) Mediterranean – Indian Ocean sea route\n(b) The Northern Atlantic sea route\n(c) Cape of Good Hope sea route\n(d) The North Pacific sea route\n\n41. Using the code given below identify the type of farming on the basis of given characteristics:\n\n1. The produce is consumed entirely or mainly by the family who work the land or tend the livestock.\n2. If a small surplus is produced, it may be sold or bartered.\n3. It is generally small scale and labour intensive with little or no technological input.\n\nCode:\n(a) Extensive farming\n(b) Intensive farming\n(c) Subsistence farming\n(d) Commercial farming\n\n42. Car A takes 1 hour more than car B, which travels at a speed of 60 km per hour, to cover some fixed distance. If car A had doubled its speed, it could cover the distance in 1 hour less time than car B travelling at 60 km per hour. What is the original speed of car A in km per hour?\n(a) 30\n(b) 40\n(c) 45\n(d) 50\n\n43. Suppose A, B and C are three taps fixed to the bottom of a tank with draining capacity 1 : 2 : 3. When all three of them are on, it takes 1 hour to drain out the full tank. If A and C are on but B is off, then how much time, in minutes, will it take to empty out a full tank of water?\n(a) 75\n(b) 90\n(c) 105\n(d) 120\n\n44. Assume that the Earth is a spherical ball of radius x km with a smooth surface so that one can travel along any direction. If you have travelled from point P on the Earth's surface along the East direction a distance of \\( \\pi x \\) km, which direction do you have to travel to return to P so that the distance required to travel is minimum?\n(a) East only\n(b) West only\n(c) East or West but not any other direction\n(d) Any fixed direction\n\n45. If x and y are two-digit prime numbers such that y is obtained from x by interchanging its digits and \\( x - y = 36 \\), then what is the value of xy?\n(a) 1611\n(b) 2701\n(c) 4031\n(d) 5603"
+}

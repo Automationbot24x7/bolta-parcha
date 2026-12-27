@@ -1,0 +1,75 @@
+{
+ "page": "38-p024",
+ "questions": [
+  {
+   "n": 111,
+   "before": "",
+   "text": "For the Newton's laws to hold true at the Earth's equator, if $c$ is the value of correction to the gravitational acceleration ($g$) that should be subtracted from $g$, then which one of the following is correct?",
+   "options": {
+    "a": "$c = 0$",
+    "b": "$0.01 < c < 0.02$",
+    "c": "$0.02 < c < 0.03$",
+    "d": "$c > 0.03$"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 112,
+   "before": "",
+   "text": "Which one of the following materials is strongly paramagnetic due to the presence of unpaired $f$-electrons and is widely used in MRI contrast agents?",
+   "options": {
+    "a": "Lead",
+    "b": "Gadolinium",
+    "c": "Bismuth",
+    "d": "Platinum"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 113,
+   "before": "",
+   "text": "In which one of the following regions of electromagnetic spectrum, LASER is most difficult to achieve?",
+   "options": {
+    "a": "Microwave",
+    "b": "Infrared",
+    "c": "Visible",
+    "d": "Ultraviolet"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 114,
+   "before": "",
+   "text": "Which one among the following is the primary reason of microwave heating of water?",
+   "options": {
+    "a": "Microwaves ionize water molecules.",
+    "b": "Water dipoles undergo rotational resonance at microwave frequencies.",
+    "c": "Microwaves produce standing waves in solids and liquids.",
+    "d": "Heating occurs due to induced currents only."
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  },
+  {
+   "n": 115,
+   "before": "",
+   "text": "If the electric conductivity of the Earth's outer core is slightly decreased, then which one of the following is the most immediate effect?",
+   "options": {
+    "a": "Stronger geomagnetic field",
+    "b": "Weaker geomagnetic field",
+    "c": "Reversal of magnetic field",
+    "d": "Disappearance of declination"
+   },
+   "figure": "",
+   "part": "whole",
+   "unsure": ""
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+"text": "140. Consider the following statements regarding rectifier circuits:\n1. The transformer needed for the bridge rectifier over the full-wave rectifier is lighter in weight.\n2. The Peak Inverse Voltage (PIV) of each diode used in the bridge rectifier is \\( V_{\\text{max}} \\), whereas it is \\( 2V_{\\text{max}} \\) for the full-wave rectifier.\n\nWhich of the above statements is/are correct?\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n141. Consider the following statements regarding transistors:\n1. FETs are less temperature stable compared to BJTs.\n2. FET is a current-controlled device whereas BJT is a voltage-controlled device.\n3. FET has zero offset voltage at zero drain current, hence it makes an excellent signal chopper.\n\nWhich of the above statements are not correct?\n(a) 1 and 2 only\n(b) 1 and 3 only\n(c) 2 and 3 only\n(d) 1, 2 and 3\n\n142. Consider the following statements regarding biasing in transistors:\n1. The DC analysis for FET is slightly simple as compared to BJT due to the linear relationship between input and output quantities.\n2. Fixed bias arrangement of JFET has the disadvantage that it uses a separate supply for biasing.\n3. It is essential to establish an appropriate DC operating point for the BJT, when it is used as an amplifier.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 1 and 3 only\n(c) 2 and 3 only\n(d) 1, 2 and 3\n\n143. Consider the following statements regarding field-effect transistor:\n1. MOSFETs provide very low input impedance compared to JFET.\n2. A depletion-type MOSFET can be used both with \\( V_{GS} \\) positive and negative, i.e., enhancement and depletion mode, respectively.\n3. FET should be biased in the saturation region in order to be used as an amplifier.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 1 and 3 only\n(c) 2 and 3 only\n(d) 1, 2 and 3\n\n144. What is the cutoff frequency of a first-order low-pass filter for \\( R_1 = 1.2 \\) k\\( \\Omega \\) and \\( C_1 = 0.02 \\) \\( \\mu \\)F?\n(a) 3.31 kHz\n(b) 6.63 kHz\n(c) 7.96 kHz\n(d) 13.26 kHz\n\n145. If a 6-bit DAC has a step size of 50 mV, then the full-scale output voltage and percentage resolution are, respectively\n(a) 300 mV and 3.174%\n(b) 3 V and 1.587%\n(c) 3.15 V and 1.587%\n(d) 6.30 V and 3.174%",
+"stop": "stop",
+"tokens_in": 1740,
+"tokens_out": 725,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+179,
+"1",
+0.826
+],
+[
+367,
+"\\",
+0.742
+],
+[
+368,
+"text",
+0.759
+],
+[
+446,
+".\n\n",
+0.523
+],
+[
+2039,
+"_",
+0.893
+],
+[
+2047,
+" \\",
+0.507
+],
+[
+2049,
+")",
+0.351
+],
+[
+2052,
+"\\(",
+0.614
+],
+[
+2092,
+" \\",
+0.869
+],
+[
+2103,
+".",
+0.85
+],
+[
+2293,
+".",
+0.858
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n140. Consider the following statements regarding rectifier circuits:\n1. The transformer needed for the bridge rectifier over the full-wave rectifier is lighter in weight.\n2. The Peak Inverse Voltage (PIV) of each diode used in the bridge rectifier is \\( V_{\\text{max}} \\), whereas it is \\( 2V_{\\text{max}} \\) for the full-wave rectifier.\n\nWhich of the above statements is/are correct?\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n141. Consider the following statements regarding transistors:\n1. FETs are less temperature stable compared to BJTs.\n2. FET is a current-controlled device whereas BJT is a voltage-controlled device.\n3. FET has zero offset voltage at zero drain current, hence it makes an excellent signal chopper.\n\nWhich of the above statements are not correct?\n(a) 1 and 2 only\n(b) 1 and 3 only\n(c) 2 and 3 only\n(d) 1, 2 and 3\n\n142. Consider the following statements regarding biasing in transistors:\n1. The DC analysis for FET is slightly simple as compared to BJT due to the linear relationship between input and output quantities.\n2. Fixed bias arrangement of JFET has the disadvantage that it uses a separate supply for biasing.\n3. It is essential to establish an appropriate DC operating point for the BJT, when it is used as an amplifier.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 1 and 3 only\n(c) 2 and 3 only\n(d) 1, 2 and 3\n\n143. Consider the following statements regarding field-effect transistor:\n1. MOSFETs provide very low input impedance compared to JFET.\n2. A depletion-type MOSFET can be used both with \\( V_{GS} \\) positive and negative, i.e., enhancement and depletion mode, respectively.\n3. FET should be biased in the saturation region in order to be used as an amplifier.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 1 and 3 only\n(c) 2 and 3 only\n(d) 1, 2 and 3\n\n144. What is the cutoff frequency of a first-order low-pass filter for \\( R_1 = 1.2 \\) k\\( \\Omega \\) and \\( C_1 = 0.02 \\) \\( \\mu \\)F?\n(a) 3.31 kHz\n(b) 6.63 kHz\n(c) 7.96 kHz\n(d) 13.26 kHz\n\n145. If a 6-bit DAC has a step size of 50 mV, then the full-scale output voltage and percentage resolution are, respectively\n(a) 300 mV and 3.174%\n(b) 3 V and 1.587%\n(c) 3.15 V and 1.587%\n(d) 6.30 V and 3.174%"
+}

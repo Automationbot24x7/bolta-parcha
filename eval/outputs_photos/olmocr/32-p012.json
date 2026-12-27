@@ -1,0 +1,26 @@
+{
+"text": "56. Which one of the following is formed due to large friction and stronger adhesion between chips and tool face?\n(a) Continuous chip\n(b) Discontinuous chip\n(c) Continuous chip with built-up edge\n(d) Discontinuous chip with built-up edge\n\n57. Total Quality Management (TQM) and Quality assurance are the responsibility of everyone involved in designing and manufacturing of the product. Who among the following pioneers has NOT been quality control heightened?\n(a) Deming\n(b) Taguchi\n(c) Juran\n(d) B. F. Skinner\n\n58. Which one of the following is the angle between the planes of end flank immediately below the end cutting edge and line perpendicular to the base and right angle to the axis?\n(a) Back rake angle\n(b) Side rake angle\n(c) End relief angle\n(d) Side relief angle\n\n59. Consider the following statements related to stepless drive of machine tools:\n1. The spindle speeds available are fixed, it is not possible to use optimum cutting speeds with any of the workpiece diameters.\n2. Charging the axial distance of the discs will vary the point of contact between the belt and disc.\n3. The surface finish achieved will not be uniform.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3\n\n60. Consider the following statements regarding machine vibration:\n1. If the mechanical stresses are below the acceptable safe working stress levels of the materials involved, no direct protection methods are required.\n2. If the stresses exceed the safe levels, corrective measures such as stiffening, reduction of inertia and bending moment effects, and incorporation of further support members, as well as possible uses of isolators, may be required.\n3. Shock isolators differ from vibration isolators in that shock requires a stiffer spring and a higher natural frequency for the resilient element.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3",
+"stop": "stop",
+"tokens_in": 1786,
+"tokens_out": 483,
+"batch_seconds": 567.32,
+"batch_size": 96,
+"low": [
+[
+222,
+"?\n",
+0.541
+],
+[
+609,
+".",
+0.752
+],
+[
+1249,
+".\n\n",
+0.523
+]
+],
+"raw": "---\nprimary_language: en\nis_rotation_valid: True\nrotation_correction: 0\nis_table: False\nis_diagram: False\n---\n56. Which one of the following is formed due to large friction and stronger adhesion between chips and tool face?\n(a) Continuous chip\n(b) Discontinuous chip\n(c) Continuous chip with built-up edge\n(d) Discontinuous chip with built-up edge\n\n57. Total Quality Management (TQM) and Quality assurance are the responsibility of everyone involved in designing and manufacturing of the product. Who among the following pioneers has NOT been quality control heightened?\n(a) Deming\n(b) Taguchi\n(c) Juran\n(d) B. F. Skinner\n\n58. Which one of the following is the angle between the planes of end flank immediately below the end cutting edge and line perpendicular to the base and right angle to the axis?\n(a) Back rake angle\n(b) Side rake angle\n(c) End relief angle\n(d) Side relief angle\n\n59. Consider the following statements related to stepless drive of machine tools:\n1. The spindle speeds available are fixed, it is not possible to use optimum cutting speeds with any of the workpiece diameters.\n2. Charging the axial distance of the discs will vary the point of contact between the belt and disc.\n3. The surface finish achieved will not be uniform.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3\n\n60. Consider the following statements regarding machine vibration:\n1. If the mechanical stresses are below the acceptable safe working stress levels of the materials involved, no direct protection methods are required.\n2. If the stresses exceed the safe levels, corrective measures such as stiffening, reduction of inertia and bending moment effects, and incorporation of further support members, as well as possible uses of isolators, may be required.\n3. Shock isolators differ from vibration isolators in that shock requires a stiffer spring and a higher natural frequency for the resilient element.\n\nWhich of the above statements are correct?\n(a) 1 and 2 only\n(b) 2 and 3 only\n(c) 1 and 3 only\n(d) 1, 2 and 3"
+}

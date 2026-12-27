@@ -1,0 +1,67 @@
+96. Rearrange the following steps involved
+in construction of pareto diagram in the
+l. Determine how relative impor-
+tance is to be judged.
+2. Decide on the data categorization
+3. Rank the categories from most
+important to least important.
+4. Plot a bar graph.
+5. Compute the cumulative frequency
+of the data categories in their
+chosen order.
+Select the correct answer using the code
+given below :
+Direcdons :
+Each of the next Four (04) items consists
+of two statements, one labelled as the
+'Statement (I)' and the other as 'Statement
+(II)'. You are to examine these two
+statements carefully and select the answers
+to these items using the codes given below :
+(a) Both Statement (I) and Statement
+(II) are individually true and
+Statement (II) is the correct
+explanation of Statement (I)
+(b) Both Statement (I) and
+(II) are individually true
+Statement (11) is NOT the
+explanation of Statement (I)
+(c) Statement (I) is true but
+(11) is
+(d) Statement (I) is false but State
+ment (II) is true
+19
+97. Statement (I) : Issue of shares is the
+most common method
+especially to raise long-
+term funds.
+Statement(ll) : The equity shareholders
+are residual owners who
+have restricted claim on
+incorrr as dividend.
+98. Statement (I) : The slip mode of defor-
+mation is the common
+mode in only one crystal
+at ambient and elevated
+Statement(ll) : A slip plane and a slip
+direction that lies on it
+together constitute a slip
+99. Statement (I) : Major e-Governance
+projects bear fruit only
+when application of IT
+is preceded by process
+Staternent(ll) : Initiatives which save
+the citizens' time,
+money and effort are
+able to succeed even
+when back-end compu-
+terization is not done.
+100. Statement (I) : Moral pluralists main-
+tain that there are moral
+truths, but they do not
+form a body of coherent
+and consistent truths in
+the way that one finds in
+science or mathematics.
+Statement(ll) : Moral truth are real, but
+A - FGT-G-KBX

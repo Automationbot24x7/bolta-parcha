@@ -1,0 +1,76 @@
+110.
+111.
+A plate, 75 mm wide and IO mm thick, is
+joined with another steel plate by means
+of single transverse and double parallel
+fillet welds as shown in the figure.
+The joint is subjected to a maximum
+tensile force of 55 kN. The permissible
+tensile and shear stresses in the weld
+material are 70 N/mm2 and 50 N/mm
+2
+respectively. What is the required length
+of each parallel fillet weld after adding
+15 mm for starting and stopping of the
+weld run?
+75
+(a) 40•29 mm
+(b) 55•83 mm
+(c) 5074 mm
+(d) 60•16 mm
+A cylindrical pressure vessel with 1 m
+inner diameter is subjected to internal
+steam pressure Of MPa. The
+thickness of the plate is 14 mm and the
+diameter of rivets is 23 mm. The
+permissible stress for the cylinder plate
+2
+and the rivets in shear is 60 N/mm .
+Find the total number of rivets.
+(a) 23
+(b) 37
+(c) 48
+(d) 51
+ASNP-T-MCHE/S8A
+112. Consider the following statements
+regarding bolt of uniform strength :
+1.
+2.
+3.
+Resilience is defined as the ability
+of the material to . absorb enerw
+when deformed elastically and to
+release this enero when unloaded.
+The shock-absorbing capacity of
+bolt can be decreased if the shank
+of bolt is turned down to a diameter
+equal to the root diameter of
+threads.
+The resilience Of the bolt can also
+be increased by increasing its
+length.
+Which of the above statements are
+correct?
+(a) I and 2 only
+(b) 2 and 3 only
+(c) I and 3 only
+(d) I, 2 and 3
+113. What is 'addendum' of a gear tooth?
+(a) The radial distance between pitch
+and dedendum circle
+(b) The height of the tooth above the
+pitch circle
+(c) The width of the tooth space at the
+pitch circle
+(d) The size of the gear tooth's fillet
+radius
+114. What is the resulting mobility m of a
+planar n-link mechanism, when we use
+ji to denote the number Of single-
+degree-of-freedom pairs and j2 for the
+number of two-degree-of-freedom pairs?
+(b)
+(c)
+(d)
+3(n-
+-2j2
